@@ -173,6 +173,22 @@
       ],
       "heldAt": "2026-11-14T16:31:08.799Z",
       "status": "editorial_review"
+    },
+    {
+      "slug": "qr-donner-forlorn-hope",
+      "title": "The Forlorn Hope: The Donner Party’s Desperate Snowshoe Party",
+      "format": "quick-read",
+      "action": "block",
+      "queueId": "qr-donner-forlorn-hope",
+      "blocks": [
+        {
+          "code": "event_year_absent",
+          "message": "Declared eventYear 1846 does not appear in article body."
+        }
+      ],
+      "holds": [],
+      "heldAt": "2026-11-28T21:35:56.993Z",
+      "status": "editorial_review"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T18:04:02.647Z",
-  "publishedCount": 168,
-  "queueCount": 52,
+  "generatedAt": "2026-11-28T21:36:13.203Z",
+  "publishedCount": 169,
+  "queueCount": 50,
   "entries": [
     {
       "slug": "able-archer-83",
@@ -4437,6 +4437,35 @@
       "contentChars": 10632
     },
     {
+      "slug": "washington-crossing-delaware-1776",
+      "title": "Washington’s Crossing: The Christmas Night That Saved the Revolution",
+      "excerpt": "On Christmas night 1776, Washington’s army crossed an ice-choked Delaware River for a dawn attack that reversed the war’s momentum.",
+      "format": "full",
+      "source": "published",
+      "eventYear": 1776,
+      "publishedAt": "2026-11-28T18:03:12.171Z",
+      "parentArticleSlug": null,
+      "editorialAngle": null,
+      "canonicalEventId": "washington-crossing-delaware-1776",
+      "titleEventKey": "washington-crossing-christmas-night-saved-revolution::1776",
+      "places": [
+        "washington",
+        "delaware",
+        "new jersey",
+        "new york"
+      ],
+      "namedHints": [
+        "washingtons",
+        "crossing",
+        "christmas",
+        "night",
+        "saved",
+        "revolution"
+      ],
+      "opening": "On Christmas night in 1776, General George Washington led his beleaguered Continental Army across the icy Delaware River. This daring maneuver took place amidst a fierce nor’easter, with the goal of launching a surprise attack on the Hessian forces stationed in Trenton, New Jersey.",
+      "contentChars": 12340
+    },
+    {
       "slug": "watergate-break-in-1972",
       "title": "Watergate: From a ‘Third-Rate Burglary’ to a Presidential Resignation",
       "excerpt": "A bungled break-in at Democratic headquarters unraveled into wiretaps, hush money, and the only U.S. presidential resignation. (Watergate scandal)",
@@ -5740,30 +5769,6 @@
       "contentChars": 250
     },
     {
-      "slug": "qr-hartford-waterproofing",
-      "title": "The Waterproofing That Helped the Hartford Circus Tent Burn",
-      "excerpt": "Paraffin and gasoline waterproofing made the big top shed rain — and turned it into fuel when fire started.",
-      "format": "quick-read",
-      "source": "queue-quick-read",
-      "eventYear": 1944,
-      "publishedAt": null,
-      "parentArticleSlug": "hartford-circus-fire-1944",
-      "editorialAngle": "Paraffin-gasoline waterproofing of Hartford circus tent",
-      "canonicalEventId": "hartford-waterproofing::1944",
-      "titleEventKey": "waterproofing-helped-hartford-circus-tent-burn::1944",
-      "places": [],
-      "namedHints": [
-        "waterproofing",
-        "helped",
-        "hartford",
-        "circus",
-        "tent",
-        "burn"
-      ],
-      "opening": "Paraffin and gasoline waterproofing made the big top shed rain — and turned it into fuel when fire started. Tent waterproofing chemistry/practice as fire accelerant — not the full victim list.",
-      "contentChars": 252
-    },
-    {
       "slug": "qr-eastland-stability",
       "title": "Why Eastland Rolled Over at the Dock",
       "excerpt": "SS Eastland capsized in the Chicago River while still tied up — a stability failure, not a storm at sea.",
@@ -5855,31 +5860,6 @@
       "contentChars": 241
     },
     {
-      "slug": "qr-donner-forlorn-hope",
-      "title": "The Forlorn Hope: The Donner Party’s Desperate Snowshoe Party",
-      "excerpt": "Fifteen people left the stranded Donner camps on snowshoes — a desperate breakout that cost most of their lives.",
-      "format": "quick-read",
-      "source": "queue-quick-read",
-      "eventYear": 1846,
-      "publishedAt": null,
-      "parentArticleSlug": "donner-party-1846",
-      "editorialAngle": "Forlorn Hope snowshoe party from Donner camps",
-      "canonicalEventId": "donner-forlorn-hope::1846",
-      "titleEventKey": "forlorn-hope-donner-party-desperate-snowshoe-party::1846",
-      "places": [],
-      "namedHints": [
-        "forlorn",
-        "hope",
-        "donner",
-        "partys",
-        "desperate",
-        "snowshoe",
-        "party"
-      ],
-      "opening": "Fifteen people left the stranded Donner camps on snowshoes — a desperate breakout that cost most of their lives. The snowshoe party’s departure and losses — not the full Donner winter narrative.",
-      "contentChars": 242
-    },
-    {
       "slug": "qr-triangle-fire-escape",
       "title": "The Fire Escape That Collapsed at Triangle",
       "excerpt": "At Triangle Shirtwaist, a rear fire escape peeled away from the building — dropping workers into the courtyard.",
@@ -5928,33 +5908,30 @@
       "contentChars": 251
     },
     {
-      "slug": "washington-crossing-delaware-1776",
-      "title": "Washington’s Crossing: The Christmas Night That Saved the Revolution",
-      "excerpt": "On Christmas night 1776, Washington’s army crossed an ice-choked Delaware River for a dawn attack that reversed the war’s momentum.",
-      "format": "full",
+      "slug": "qr-hartford-waterproofing",
+      "title": "The Waterproofing That Helped the Hartford Circus Tent Burn",
+      "excerpt": "Paraffin and gasoline waterproofing made the big top shed rain — and turned it into fuel when fire started. (Hartford circus tent waterproofing)",
+      "format": "quick-read",
       "source": "published",
-      "eventYear": 1776,
-      "publishedAt": "2026-11-28T18:03:12.171Z",
-      "parentArticleSlug": null,
-      "editorialAngle": null,
-      "canonicalEventId": "washington-crossing-delaware-1776",
-      "titleEventKey": "washington-crossing-christmas-night-saved-revolution::1776",
+      "eventYear": 1944,
+      "publishedAt": "2026-11-28T21:36:13.065Z",
+      "parentArticleSlug": "hartford-circus-fire-1944",
+      "editorialAngle": "Paraffin-gasoline waterproofing of Hartford circus tent",
+      "canonicalEventId": "hartford-waterproofing::1944",
+      "titleEventKey": "waterproofing-helped-hartford-circus-tent-burn::1944",
       "places": [
-        "washington",
-        "delaware",
-        "new jersey",
-        "new york"
+        "connecticut"
       ],
       "namedHints": [
-        "washingtons",
-        "crossing",
-        "christmas",
-        "night",
-        "saved",
-        "revolution"
+        "waterproofing",
+        "helped",
+        "hartford",
+        "circus",
+        "tent",
+        "burn"
       ],
-      "opening": "On Christmas night in 1776, General George Washington led his beleaguered Continental Army across the icy Delaware River. This daring maneuver took place amidst a fierce nor’easter, with the goal of launching a surprise attack on the Hessian forces stationed in Trenton, New Jersey.",
-      "contentChars": 12340
+      "opening": "On July 6, 1944, a fire erupted during a performance of the Ringling Bros. and Barnum & Bailey Circus in Hartford, Connecticut, killing 168 people and injuring over 700.",
+      "contentChars": 2357
     }
   ]
 }

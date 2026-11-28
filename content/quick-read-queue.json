@@ -724,11 +724,14 @@
       "imageSearchTerms": [
         "Hartford circus fire waterproofing"
       ],
-      "status": "pending",
+      "status": "published",
       "format": "quick-read",
       "eventYear": 1944,
       "historicalEra": "world-war-ii",
-      "canonicalEventId": "hartford-waterproofing::1944"
+      "canonicalEventId": "hartford-waterproofing::1944",
+      "publishedSlug": "qr-hartford-waterproofing",
+      "publishedAt": "2026-11-28T21:36:13.065Z",
+      "seasonalPick": true
     },
     {
       "id": "qr-eastland-stability",
@@ -929,11 +932,23 @@
       "imageSearchTerms": [
         "Donner Party Forlorn Hope"
       ],
-      "status": "pending",
+      "status": "editorial_review",
       "format": "quick-read",
       "eventYear": 1846,
       "historicalEra": "antebellum-civil-war",
-      "canonicalEventId": "donner-forlorn-hope::1846"
+      "canonicalEventId": "donner-forlorn-hope::1846",
+      "editorialHold": {
+        "action": "block",
+        "at": "2026-11-28T21:35:56.993Z",
+        "blocks": [
+          {
+            "code": "event_year_absent",
+            "message": "Declared eventYear 1846 does not appear in article body."
+          }
+        ],
+        "holds": [],
+        "conflictSlug": null
+      }
     },
     {
       "id": "qr-triangle-fire-escape",
