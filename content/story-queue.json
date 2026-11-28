@@ -8857,13 +8857,14 @@
       "imageSearchTerms": [
         "Washington Crossing Delaware Christmas 1776"
       ],
-      "status": "pending",
-      "publishedSlug": null,
-      "publishedAt": null,
+      "status": "published",
+      "publishedSlug": "washington-crossing-delaware-1776",
+      "publishedAt": "2026-11-28T18:04:02.567Z",
       "seasonal": true,
       "eventYear": 1776,
       "historicalEra": "revolution-early-republic",
-      "canonicalEventId": "washington-crossing-delaware-1776"
+      "canonicalEventId": "washington-crossing-delaware-1776",
+      "seasonalPick": true
     },
     {
       "id": "battle-of-trenton-1776",

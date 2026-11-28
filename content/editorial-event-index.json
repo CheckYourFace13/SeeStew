@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-27T19:25:55.580Z",
-  "publishedCount": 167,
-  "queueCount": 47,
+  "generatedAt": "2026-11-28T18:04:02.647Z",
+  "publishedCount": 168,
+  "queueCount": 52,
   "entries": [
     {
       "slug": "able-archer-83",
@@ -2339,7 +2339,7 @@
         "secret"
       ],
       "opening": "The Birth of the Atomic Bomb: The Manhattan Project In the early 1940s, as World War II raged across Europe and Asia, the United States embarked on a secretive and ambitious endeavor known as the Manhattan Project. This massive research and development project aimed to create the first atomic bomb, fundamentally altering the course of warfare and international relations.",
-      "contentChars": 12962
+      "contentChars": 13678
     },
     {
       "slug": "march-on-washington-1963",
@@ -4128,6 +4128,35 @@
       "contentChars": 13512
     },
     {
+      "slug": "titanic-us-senate-hearings-1912",
+      "title": "The Titanic Senate Hearings: How America Interrogated a Disaster at Sea",
+      "excerpt": "After Titanic sank, a U.S. Senate inquiry grilled White Star officers — and rewrote safety rules. (Titanic Senate inquiry)",
+      "format": "full",
+      "source": "published",
+      "eventYear": 1912,
+      "publishedAt": "2026-11-27T19:25:10.698Z",
+      "parentArticleSlug": null,
+      "editorialAngle": null,
+      "canonicalEventId": "titanic-us-senate-hearings::1912",
+      "titleEventKey": "titanic-senate-hearings-america-interrogated-disaster-sea::1912",
+      "places": [
+        "new york",
+        "washington",
+        "michigan"
+      ],
+      "namedHints": [
+        "titanic",
+        "senate",
+        "hearings",
+        "america",
+        "interrogated",
+        "disaster",
+        "sea"
+      ],
+      "opening": "The Titanic Senate Hearings of 1912: A National Inquiry into Maritime Safety On April 15, 1912, the RMS Titanic sank after hitting an iceberg on its maiden voyage, resulting in the deaths of over 1,500 passengers and crew [1]. This catastrophic event shocked the world and prompted immediate calls for accountability.",
+      "contentChars": 11942
+    },
+    {
       "slug": "trail-of-tears",
       "title": "The Trail of Tears: Forced Removal of the Cherokee and the Human Cost of Indian Removal",
       "excerpt": "Thousands of Cherokee were marched west under federal policy — and thousands died along the way. (Trail of Tears)",
@@ -5526,6 +5555,143 @@
       "contentChars": 229
     },
     {
+      "slug": "battle-of-trenton-1776",
+      "title": "The Battle of Trenton: How a Dawn Raid After Christmas Shocked the Hessians",
+      "excerpt": "Hours after the Delaware crossing, Washington’s exhausted troops overran a Hessian garrison at Trenton — a tactical win that revived Patriot enlistments.",
+      "format": "full",
+      "source": "queue-full",
+      "eventYear": 1776,
+      "publishedAt": null,
+      "parentArticleSlug": null,
+      "editorialAngle": "What the Hessian garrison expected on December 26, how the American columns arrived, casualties and prisoners, and how Trenton plus Princeton changed winter recruiting.",
+      "canonicalEventId": "battle-of-trenton-1776",
+      "titleEventKey": "battle-trenton-dawn-raid-christmas-shocked-hessians::1776",
+      "places": [
+        "delaware",
+        "washington"
+      ],
+      "namedHints": [
+        "battle",
+        "trenton",
+        "dawn",
+        "raid",
+        "christmas",
+        "shocked",
+        "hessians"
+      ],
+      "opening": "Hours after the Delaware crossing, Washington’s exhausted troops overran a Hessian garrison at Trenton — a tactical win that revived Patriot enlistments. What the Hessian garrison expected on December 26, how the American columns arrived, casualties and prisoners, and how Trenton plus Princeton changed winter recruiting.",
+      "contentChars": 412
+    },
+    {
+      "slug": "valley-forge-winter-1777",
+      "title": "Valley Forge: The Winter Camp That Remade the Continental Army",
+      "excerpt": "At Valley Forge in 1777–78, hunger, disease, and drill under von Steuben turned a fraying army into a force that could fight the British in open field.",
+      "format": "full",
+      "source": "queue-full",
+      "eventYear": 1777,
+      "publishedAt": null,
+      "parentArticleSlug": null,
+      "editorialAngle": "Why Washington chose the Schuylkill camp, what supply failures and disease did to the ranks, how Baron von Steuben’s training changed drill, and what left the camp in June 1778.",
+      "canonicalEventId": "valley-forge-winter-1777",
+      "titleEventKey": "valley-forge-winter-camp-remade-continental-army::1777",
+      "places": [
+        "washington"
+      ],
+      "namedHints": [
+        "valley",
+        "forge",
+        "winter",
+        "camp",
+        "remade",
+        "continental",
+        "army"
+      ],
+      "opening": "At Valley Forge in 1777–78, hunger, disease, and drill under von Steuben turned a fraying army into a force that could fight the British in open field. Why Washington chose the Schuylkill camp, what supply failures and disease did to the ranks, how Baron von Steuben’s training changed drill, and what left the camp in June 1778.",
+      "contentChars": 427
+    },
+    {
+      "slug": "eggnog-riot-west-point-1826",
+      "title": "The Eggnog Riot: When West Point Cadets Turned Christmas Into a Barracks Brawl",
+      "excerpt": "On Christmas 1826, alcohol-smuggling cadets at West Point assaulted officers, smashed barracks, and triggered courts-martial that expelled a tenth of the corps.",
+      "format": "full",
+      "source": "queue-full",
+      "eventYear": 1826,
+      "publishedAt": null,
+      "parentArticleSlug": null,
+      "editorialAngle": "Why Sylvanus Thayer’s liquor ban collided with Christmas eggnog tradition, how cadets smuggled whiskey across the Hudson, what happened in North Barracks before dawn, and how the 1827 courts-martial reshaped Academy discipline — including Jefferson Davis’s near-miss.",
+      "canonicalEventId": "eggnog-riot-west-point-1826",
+      "titleEventKey": "eggnog-riot-west-point-cadets-turned-christmas-barracks::1826",
+      "places": [
+        "west point"
+      ],
+      "namedHints": [
+        "eggnog",
+        "riot",
+        "west",
+        "point",
+        "cadets",
+        "turned",
+        "christmas",
+        "barracks",
+        "brawl"
+      ],
+      "opening": "On Christmas 1826, alcohol-smuggling cadets at West Point assaulted officers, smashed barracks, and triggered courts-martial that expelled a tenth of the corps. Why Sylvanus Thayer’s liquor ban collided with Christmas eggnog tradition, how cadets smuggled whiskey across the Hudson, what happened in North Barracks before dawn, and how the 1827 courts-martial reshaped Academy discipline — including Jefferson Davis’s near-miss.",
+      "contentChars": 513
+    },
+    {
+      "slug": "battle-of-the-bulge-1944",
+      "title": "The Battle of the Bulge: Hitler’s Last Gamble in the Frozen Ardennes",
+      "excerpt": "In December 1944, a surprise German offensive smashed through the Ardennes in bitter cold — and American units at Bastogne and elsewhere held the line.",
+      "format": "full",
+      "source": "queue-full",
+      "eventYear": 1944,
+      "publishedAt": null,
+      "parentArticleSlug": null,
+      "editorialAngle": "Why German planners chose the Ardennes, how weather grounded Allied air power, what Bastogne’s siege meant, and how the counterattack restored the front by January 1945.",
+      "canonicalEventId": "battle-of-the-bulge-1944",
+      "titleEventKey": "battle-bulge-hitler-last-gamble-frozen-ardennes::1944",
+      "places": [],
+      "namedHints": [
+        "battle",
+        "bulge",
+        "hitlers",
+        "last",
+        "gamble",
+        "frozen",
+        "ardennes"
+      ],
+      "opening": "In December 1944, a surprise German offensive smashed through the Ardennes in bitter cold — and American units at Bastogne and elsewhere held the line. Why German planners chose the Ardennes, how weather grounded Allied air power, what Bastogne’s siege meant, and how the counterattack restored the front by January 1945.",
+      "contentChars": 401
+    },
+    {
+      "slug": "knickerbocker-theatre-collapse-1922",
+      "title": "The Knickerbocker Theatre Collapse: When a Roof Full of Snow Killed 98 in Washington",
+      "excerpt": "On January 28, 1922, the roof of Washington’s Knickerbocker Theatre failed under a record snow load during a silent-film showing — one of the capital’s deadliest disasters.",
+      "format": "full",
+      "source": "queue-full",
+      "eventYear": 1922,
+      "publishedAt": null,
+      "parentArticleSlug": null,
+      "editorialAngle": "How the Knickerbocker Storm loaded the roof, why the steel-and-concrete design failed, how rescue and identification unfolded, and what building-code changes followed in the District.",
+      "canonicalEventId": "knickerbocker-theatre-collapse-1922",
+      "titleEventKey": "knickerbocker-theatre-collapse-roof-full-snow-killed-washington::1922",
+      "places": [
+        "washington"
+      ],
+      "namedHints": [
+        "knickerbocker",
+        "theatre",
+        "collapse",
+        "roof",
+        "full",
+        "snow",
+        "killed",
+        "washington"
+      ],
+      "opening": "On January 28, 1922, the roof of Washington’s Knickerbocker Theatre failed under a record snow load during a silent-film showing — one of the capital’s deadliest disasters. How the Knickerbocker Storm loaded the roof, why the steel-and-concrete design failed, how rescue and identification unfolded, and what building-code changes followed in the District.",
+      "contentChars": 451
+    },
+    {
       "slug": "qr-three-mile-hydrogen-bubble",
       "title": "The Hydrogen Bubble Scare Inside Three Mile Island",
       "excerpt": "During TMI, engineers feared a hydrogen bubble could explode inside the reactor vessel — a crisis within the crisis.",
@@ -5762,33 +5928,33 @@
       "contentChars": 251
     },
     {
-      "slug": "titanic-us-senate-hearings-1912",
-      "title": "The Titanic Senate Hearings: How America Interrogated a Disaster at Sea",
-      "excerpt": "After Titanic sank, a U.S. Senate inquiry grilled White Star officers — and rewrote safety rules. (Titanic Senate inquiry)",
+      "slug": "washington-crossing-delaware-1776",
+      "title": "Washington’s Crossing: The Christmas Night That Saved the Revolution",
+      "excerpt": "On Christmas night 1776, Washington’s army crossed an ice-choked Delaware River for a dawn attack that reversed the war’s momentum.",
       "format": "full",
       "source": "published",
-      "eventYear": 1912,
-      "publishedAt": "2026-11-27T19:25:10.698Z",
+      "eventYear": 1776,
+      "publishedAt": "2026-11-28T18:03:12.171Z",
       "parentArticleSlug": null,
       "editorialAngle": null,
-      "canonicalEventId": "titanic-us-senate-hearings::1912",
-      "titleEventKey": "titanic-senate-hearings-america-interrogated-disaster-sea::1912",
+      "canonicalEventId": "washington-crossing-delaware-1776",
+      "titleEventKey": "washington-crossing-christmas-night-saved-revolution::1776",
       "places": [
-        "new york",
         "washington",
-        "michigan"
+        "delaware",
+        "new jersey",
+        "new york"
       ],
       "namedHints": [
-        "titanic",
-        "senate",
-        "hearings",
-        "america",
-        "interrogated",
-        "disaster",
-        "sea"
+        "washingtons",
+        "crossing",
+        "christmas",
+        "night",
+        "saved",
+        "revolution"
       ],
-      "opening": "The Titanic Senate Hearings of 1912: A National Inquiry into Maritime Safety On April 15, 1912, the RMS Titanic sank after hitting an iceberg on its maiden voyage, resulting in the deaths of over 1,500 passengers and crew [1]. This catastrophic event shocked the world and prompted immediate calls for accountability.",
-      "contentChars": 11942
+      "opening": "On Christmas night in 1776, General George Washington led his beleaguered Continental Army across the icy Delaware River. This daring maneuver took place amidst a fierce nor’easter, with the goal of launching a surprise attack on the Hessian forces stationed in Trenton, New Jersey.",
+      "contentChars": 12340
     }
   ]
 }
