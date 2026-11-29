@@ -1413,6 +1413,166 @@
       ],
       "fullPending": 43,
       "qrPending": 10
+    },
+    {
+      "at": "2026-11-29T14:54:38.471Z",
+      "dryRun": false,
+      "discover": true,
+      "seasonal": [
+        {
+          "id": "thanksgiving",
+          "daysUntilPeak": -3,
+          "discoveryActive": false,
+          "publishActive": false,
+          "featureActive": true
+        },
+        {
+          "id": "fall-history",
+          "daysUntilPeak": -23,
+          "discoveryActive": false,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "christmas",
+          "daysUntilPeak": 26,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "new-years",
+          "daysUntilPeak": 33,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "mlk-day",
+          "daysUntilPeak": 50,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": false
+        },
+        {
+          "id": "winter-history",
+          "daysUntilPeak": 67,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": false
+        }
+      ],
+      "seededFull": 0,
+      "seededQr": 0,
+      "discoveredFull": [],
+      "discoveredQr": [],
+      "rejected": [
+        {
+          "id": "west-point-eggnog-riot",
+          "reasons": [
+            "overlap hold_for_review vs eggnog-riot-west-point-1826: ambiguous_overlap"
+          ]
+        },
+        {
+          "id": "winter-war-of-1812",
+          "reasons": [
+            "source URL probe failed: https://www.archives.gov/education/lessons/war-1812 → HTTP 404; https://www.ametsoc.org/ams/index.cfm/about-ams/ams-history/impact-of-weather-on-the-war-of-1812/ → HTTP 403; https://www.loc.gov/rr/program/bib/war1812/1812.html → HTTP 403; https://history.army.mil/html/bookshelves/resmat/ColdWeather.html → HTTP 404"
+          ]
+        },
+        {
+          "id": "great-blizzard-1888",
+          "reasons": [
+            "source URL probe failed: https://www.weather.gov/okx/Blizzard1888 → HTTP 404; https://www.smithsonianmag.com/history/the-great-blizzard-of-1888-180968278/ → HTTP 403; https://www.nyhistory.org/exhibitions/great-blizzard-1888 → HTTP 403"
+          ]
+        },
+        {
+          "id": "qr-001",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-002",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-003",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-004",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-005",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        }
+      ],
+      "fullPending": 42,
+      "qrPending": 8
     }
   ]
 }
