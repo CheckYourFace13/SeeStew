@@ -7281,11 +7281,12 @@
       "imageSearchTerms": [
         "Bay of Pigs invasion 1961"
       ],
-      "status": "pending",
-      "publishedSlug": null,
-      "publishedAt": null,
+      "status": "published",
+      "publishedSlug": "bay-of-pigs-1961",
+      "publishedAt": "2026-11-29T18:44:30.078Z",
       "eventYear": 1961,
-      "historicalEra": "postwar-cold-war"
+      "historicalEra": "postwar-cold-war",
+      "seasonalPick": false
     },
     {
       "id": "freedom-riders-1961",

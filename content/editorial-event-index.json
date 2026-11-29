@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T21:36:13.203Z",
-  "publishedCount": 169,
-  "queueCount": 50,
+  "generatedAt": "2026-11-29T18:44:30.209Z",
+  "publishedCount": 170,
+  "queueCount": 49,
   "entries": [
     {
       "slug": "able-archer-83",
@@ -3320,6 +3320,32 @@
       "contentChars": 2311
     },
     {
+      "slug": "qr-hartford-waterproofing",
+      "title": "The Waterproofing That Helped the Hartford Circus Tent Burn",
+      "excerpt": "Paraffin and gasoline waterproofing made the big top shed rain — and turned it into fuel when fire started. (Hartford circus tent waterproofing)",
+      "format": "quick-read",
+      "source": "published",
+      "eventYear": 1944,
+      "publishedAt": "2026-11-28T21:36:13.065Z",
+      "parentArticleSlug": "hartford-circus-fire-1944",
+      "editorialAngle": "Paraffin-gasoline waterproofing of Hartford circus tent",
+      "canonicalEventId": "hartford-waterproofing::1944",
+      "titleEventKey": "waterproofing-helped-hartford-circus-tent-burn::1944",
+      "places": [
+        "connecticut"
+      ],
+      "namedHints": [
+        "waterproofing",
+        "helped",
+        "hartford",
+        "circus",
+        "tent",
+        "burn"
+      ],
+      "opening": "On July 6, 1944, a fire erupted during a performance of the Ringling Bros. and Barnum & Bailey Circus in Hartford, Connecticut, killing 168 people and injuring over 700.",
+      "contentChars": 2357
+    },
+    {
       "slug": "qr-indianapolis-delayed-rescue",
       "title": "Why Help Took So Long After Indianapolis Sank",
       "excerpt": "Survivors of USS Indianapolis drifted for days — because the Navy did not know the cruiser was overdue. (USS Indianapolis delayed rescue)",
@@ -4762,31 +4788,6 @@
       "contentChars": 323
     },
     {
-      "slug": "bay-of-pigs-1961",
-      "title": "The Bay of Pigs: A CIA Invasion That Collapsed in Three Days",
-      "excerpt": "CIA-trained Cuban exiles landed at the Bay of Pigs in 1961 — and Castro’s forces crushed the invasion.",
-      "format": "full",
-      "source": "queue-full",
-      "eventYear": 1961,
-      "publishedAt": null,
-      "parentArticleSlug": null,
-      "editorialAngle": "Planning under Eisenhower/Kennedy, the landing failure, air cover decisions as declassified, prisoners, and the political fallout.",
-      "canonicalEventId": "bay-of-pigs::1961",
-      "titleEventKey": "bay-pigs-cia-invasion-collapsed-three-days::1961",
-      "places": [],
-      "namedHints": [
-        "bay",
-        "pigs",
-        "cia",
-        "invasion",
-        "collapsed",
-        "three",
-        "days"
-      ],
-      "opening": "CIA-trained Cuban exiles landed at the Bay of Pigs in 1961 — and Castro’s forces crushed the invasion. Planning under Eisenhower/Kennedy, the landing failure, air cover decisions as declassified, prisoners, and the political fallout.",
-      "contentChars": 289
-    },
-    {
       "slug": "freedom-riders-1961",
       "title": "The Freedom Rides: Testing Supreme Court Rulings on Interstate Buses",
       "excerpt": "Interracial teams rode buses into the Deep South in 1961 — and met firebombs, beatings, and federal intervention.",
@@ -5908,30 +5909,29 @@
       "contentChars": 251
     },
     {
-      "slug": "qr-hartford-waterproofing",
-      "title": "The Waterproofing That Helped the Hartford Circus Tent Burn",
-      "excerpt": "Paraffin and gasoline waterproofing made the big top shed rain — and turned it into fuel when fire started. (Hartford circus tent waterproofing)",
-      "format": "quick-read",
+      "slug": "bay-of-pigs-1961",
+      "title": "The Bay of Pigs: A CIA Invasion That Collapsed in Three Days",
+      "excerpt": "CIA-trained Cuban exiles landed at the Bay of Pigs in 1961 — and Castro’s forces crushed the invasion.",
+      "format": "full",
       "source": "published",
-      "eventYear": 1944,
-      "publishedAt": "2026-11-28T21:36:13.065Z",
-      "parentArticleSlug": "hartford-circus-fire-1944",
-      "editorialAngle": "Paraffin-gasoline waterproofing of Hartford circus tent",
-      "canonicalEventId": "hartford-waterproofing::1944",
-      "titleEventKey": "waterproofing-helped-hartford-circus-tent-burn::1944",
-      "places": [
-        "connecticut"
-      ],
+      "eventYear": 1961,
+      "publishedAt": "2026-11-29T18:37:03.605Z",
+      "parentArticleSlug": null,
+      "editorialAngle": null,
+      "canonicalEventId": "bay-of-pigs::1961",
+      "titleEventKey": "bay-pigs-cia-invasion-collapsed-three-days::1961",
+      "places": [],
       "namedHints": [
-        "waterproofing",
-        "helped",
-        "hartford",
-        "circus",
-        "tent",
-        "burn"
+        "bay",
+        "pigs",
+        "cia",
+        "invasion",
+        "collapsed",
+        "three",
+        "days"
       ],
-      "opening": "On July 6, 1944, a fire erupted during a performance of the Ringling Bros. and Barnum & Bailey Circus in Hartford, Connecticut, killing 168 people and injuring over 700.",
-      "contentChars": 2357
+      "opening": "The Bay of Pigs Invasion: A Failed CIA Operation in Cuba, 1961 In April 1961, a group of CIA-trained Cuban exiles landed at the Bay of Pigs on Cuba's southern coast, aiming to overthrow Fidel Castro's communist government. The operation, which had been planned under the Eisenhower administration and executed during John F.",
+      "contentChars": 11600
     }
   ]
 }
