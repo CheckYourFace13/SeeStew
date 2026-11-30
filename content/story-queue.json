@@ -8909,13 +8909,14 @@
       "imageSearchTerms": [
         "Battle of Trenton December 1776"
       ],
-      "status": "pending",
-      "publishedSlug": null,
-      "publishedAt": null,
+      "status": "published",
+      "publishedSlug": "battle-of-trenton-1776",
+      "publishedAt": "2026-11-30T23:14:23.017Z",
       "seasonal": true,
       "eventYear": 1776,
       "historicalEra": "revolution-early-republic",
-      "canonicalEventId": "battle-of-trenton-1776"
+      "canonicalEventId": "battle-of-trenton-1776",
+      "seasonalPick": true
     },
     {
       "id": "valley-forge-winter-1777",

@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T18:44:30.209Z",
-  "publishedCount": 170,
-  "queueCount": 49,
+  "generatedAt": "2026-11-30T23:14:23.099Z",
+  "publishedCount": 171,
+  "queueCount": 48,
   "entries": [
     {
       "slug": "able-archer-83",
@@ -249,6 +249,31 @@
       ],
       "opening": "The Siege of the Alamo: A Closer Look at the 1836 Battle In February 1836, a small force of Texian defenders occupied the Alamo, a former Spanish mission in San Antonio, Texas. This group, numbering around 180 to 250 men, faced a much larger Mexican army led by General Antonio López de Santa Anna.",
       "contentChars": 11617
+    },
+    {
+      "slug": "bay-of-pigs-1961",
+      "title": "The Bay of Pigs: A CIA Invasion That Collapsed in Three Days",
+      "excerpt": "CIA-trained Cuban exiles landed at the Bay of Pigs in 1961 — and Castro’s forces crushed the invasion.",
+      "format": "full",
+      "source": "published",
+      "eventYear": 1961,
+      "publishedAt": "2026-11-29T18:37:03.605Z",
+      "parentArticleSlug": null,
+      "editorialAngle": null,
+      "canonicalEventId": "bay-of-pigs::1961",
+      "titleEventKey": "bay-pigs-cia-invasion-collapsed-three-days::1961",
+      "places": [],
+      "namedHints": [
+        "bay",
+        "pigs",
+        "cia",
+        "invasion",
+        "collapsed",
+        "three",
+        "days"
+      ],
+      "opening": "The Bay of Pigs Invasion: A Failed CIA Operation in Cuba, 1961 In April 1961, a group of CIA-trained Cuban exiles landed at the Bay of Pigs on Cuba's southern coast, aiming to overthrow Fidel Castro's communist government. The operation, which had been planned under the Eisenhower administration and executed during John F.",
+      "contentChars": 11600
     },
     {
       "slug": "benedict-arnold-west-point-1780",
@@ -5585,34 +5610,6 @@
       "contentChars": 229
     },
     {
-      "slug": "battle-of-trenton-1776",
-      "title": "The Battle of Trenton: How a Dawn Raid After Christmas Shocked the Hessians",
-      "excerpt": "Hours after the Delaware crossing, Washington’s exhausted troops overran a Hessian garrison at Trenton — a tactical win that revived Patriot enlistments.",
-      "format": "full",
-      "source": "queue-full",
-      "eventYear": 1776,
-      "publishedAt": null,
-      "parentArticleSlug": null,
-      "editorialAngle": "What the Hessian garrison expected on December 26, how the American columns arrived, casualties and prisoners, and how Trenton plus Princeton changed winter recruiting.",
-      "canonicalEventId": "battle-of-trenton-1776",
-      "titleEventKey": "battle-trenton-dawn-raid-christmas-shocked-hessians::1776",
-      "places": [
-        "delaware",
-        "washington"
-      ],
-      "namedHints": [
-        "battle",
-        "trenton",
-        "dawn",
-        "raid",
-        "christmas",
-        "shocked",
-        "hessians"
-      ],
-      "opening": "Hours after the Delaware crossing, Washington’s exhausted troops overran a Hessian garrison at Trenton — a tactical win that revived Patriot enlistments. What the Hessian garrison expected on December 26, how the American columns arrived, casualties and prisoners, and how Trenton plus Princeton changed winter recruiting.",
-      "contentChars": 412
-    },
-    {
       "slug": "valley-forge-winter-1777",
       "title": "Valley Forge: The Winter Camp That Remade the Continental Army",
       "excerpt": "At Valley Forge in 1777–78, hunger, disease, and drill under von Steuben turned a fraying army into a force that could fight the British in open field.",
@@ -5909,29 +5906,33 @@
       "contentChars": 251
     },
     {
-      "slug": "bay-of-pigs-1961",
-      "title": "The Bay of Pigs: A CIA Invasion That Collapsed in Three Days",
-      "excerpt": "CIA-trained Cuban exiles landed at the Bay of Pigs in 1961 — and Castro’s forces crushed the invasion.",
+      "slug": "battle-of-trenton-1776",
+      "title": "The Battle of Trenton: How a Dawn Raid After Christmas Shocked the Hessians",
+      "excerpt": "Hours after the Delaware crossing, Washington’s exhausted troops overran a Hessian garrison at Trenton — a tactical win that revived Patriot enlistments.",
       "format": "full",
       "source": "published",
-      "eventYear": 1961,
-      "publishedAt": "2026-11-29T18:37:03.605Z",
+      "eventYear": 1776,
+      "publishedAt": "2026-11-30T23:13:38.891Z",
       "parentArticleSlug": null,
       "editorialAngle": null,
-      "canonicalEventId": "bay-of-pigs::1961",
-      "titleEventKey": "bay-pigs-cia-invasion-collapsed-three-days::1961",
-      "places": [],
-      "namedHints": [
-        "bay",
-        "pigs",
-        "cia",
-        "invasion",
-        "collapsed",
-        "three",
-        "days"
+      "canonicalEventId": "battle-of-trenton-1776",
+      "titleEventKey": "battle-trenton-dawn-raid-christmas-shocked-hessians::1776",
+      "places": [
+        "delaware",
+        "washington",
+        "new jersey"
       ],
-      "opening": "The Bay of Pigs Invasion: A Failed CIA Operation in Cuba, 1961 In April 1961, a group of CIA-trained Cuban exiles landed at the Bay of Pigs on Cuba's southern coast, aiming to overthrow Fidel Castro's communist government. The operation, which had been planned under the Eisenhower administration and executed during John F.",
-      "contentChars": 11600
+      "namedHints": [
+        "battle",
+        "trenton",
+        "dawn",
+        "raid",
+        "christmas",
+        "shocked",
+        "hessians"
+      ],
+      "opening": "The Battle of Trenton: A Tactical Surprise on December 26, 1776 On the morning of December 26, 1776, General George Washington led a daring surprise attack against a Hessian garrison in Trenton, New Jersey. This bold maneuver came just hours after his troops crossed the icy Delaware River, an act that would become a pivotal moment in the American Revolutionary War.",
+      "contentChars": 13070
     }
   ]
 }
