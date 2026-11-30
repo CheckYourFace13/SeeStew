@@ -1573,6 +1573,172 @@
       ],
       "fullPending": 42,
       "qrPending": 8
+    },
+    {
+      "at": "2026-11-30T18:04:54.498Z",
+      "dryRun": false,
+      "discover": true,
+      "seasonal": [
+        {
+          "id": "thanksgiving",
+          "daysUntilPeak": -4,
+          "discoveryActive": false,
+          "publishActive": false,
+          "featureActive": true
+        },
+        {
+          "id": "fall-history",
+          "daysUntilPeak": -25,
+          "discoveryActive": false,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "christmas",
+          "daysUntilPeak": 25,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "new-years",
+          "daysUntilPeak": 32,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "mlk-day",
+          "daysUntilPeak": 49,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": false
+        },
+        {
+          "id": "winter-history",
+          "daysUntilPeak": 65,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": false
+        }
+      ],
+      "seededFull": 0,
+      "seededQr": 0,
+      "discoveredFull": [],
+      "discoveredQr": [],
+      "rejected": [
+        {
+          "id": "winter-war-1776",
+          "reasons": [
+            "source URL probe failed: https://www.nps.gov/inde/learn/historyculture/trenton.htm → HTTP 404; https://www.amrevmuseum.org/explore/washingtons-crossing/ → HTTP 403; https://history.army.mil/html/bookshelves/resmat/revwar.html → HTTP 404; https://www.gilderlehrman.org/history-resources/lesson-plan/battle-trenton-new-look-revolutionary-war → HTTP 403"
+          ]
+        },
+        {
+          "id": "chicago-blizzard-1979",
+          "reasons": [
+            "source URL probe failed: https://www.weather.gov/lot/1979Blizzard → HTTP 404; https://www.chicagohistory.org/research/chicagos-great-blizzard-of-1979/ → HTTP 403; https://www.isws.illinois.edu/pubdoc/P/ISWS-2005-03.pdf → HTTP 404; https://wgntv.com/news/the-blizzard-of-1979-a-look-back/ → HTTP 403"
+          ]
+        },
+        {
+          "id": "winter-civil-rights-1964",
+          "reasons": [
+            "source URL probe failed: https://www.nps.gov/articles/freedom-schools.htm → HTTP 404; https://www.loc.gov/exhibits/civilrights/freedomschools.html → HTTP 404; https://www.crmvet.org/docs/freedomschools.htm → HTTP 404; https://www.usm.edu/archives/freedom-schools.php → HTTP 404"
+          ]
+        },
+        {
+          "id": "new-york-fire-1845",
+          "reasons": [
+            "source URL probe failed: https://www.nysm.nysed.gov/research-collections/archives/great-fire-1845 → fetch failed; https://www.fdnyfoundation.org/firefighting-history → HTTP 404; https://www.columbia.edu/cu/libraries/inside/archives/1845fire.html → HTTP 403"
+          ]
+        },
+        {
+          "id": "qr-001",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-002",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-003",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-004",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-005",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        }
+      ],
+      "fullPending": 41,
+      "qrPending": 8
     }
   ]
 }
