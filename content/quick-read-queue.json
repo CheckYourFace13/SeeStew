@@ -642,11 +642,14 @@
       "imageSearchTerms": [
         "Three Mile Island hydrogen bubble"
       ],
-      "status": "pending",
+      "status": "published",
       "format": "quick-read",
       "eventYear": 1979,
       "historicalEra": "postwar-cold-war",
-      "canonicalEventId": "tmi-hydrogen-bubble::1979"
+      "canonicalEventId": "tmi-hydrogen-bubble::1979",
+      "publishedSlug": "qr-three-mile-hydrogen-bubble",
+      "publishedAt": "2026-12-02T12:18:19.420Z",
+      "seasonalPick": false
     },
     {
       "id": "qr-exxon-valdez-response-delay",

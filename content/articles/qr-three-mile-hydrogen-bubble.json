@@ -1,0 +1,45 @@
+{
+  "slug": "qr-three-mile-hydrogen-bubble",
+  "title": "The Hydrogen Bubble Scare Inside Three Mile Island",
+  "excerpt": "During TMI, engineers feared a hydrogen bubble could explode inside the reactor vessel — a crisis within the crisis. (Three Mile Island hydrogen bubble)",
+  "seoTitle": "Three Mile Island hydrogen bubble",
+  "seoDescription": "During TMI, engineers feared a hydrogen bubble could explode inside the reactor vessel — a crisis within the crisis. (Three Mile Island hydrogen bubble)",
+  "readMinutes": 2,
+  "category": "Weird America",
+  "format": "quick-read",
+  "eventYear": 1979,
+  "historicalEra": "postwar-cold-war",
+  "parentArticleSlug": "three-mile-island-1979",
+  "editorialAngle": "Hydrogen bubble concern during Three Mile Island accident",
+  "canonicalEventId": "tmi-hydrogen-bubble::1979",
+  "relatedArticleSlugs": [
+    "three-mile-island-1979"
+  ],
+  "content": "During the early hours of March 28, 1979, operators at the Three Mile Island nuclear power plant in Pennsylvania faced a critical situation when a cooling system failure led to a partial meltdown of reactor number two. Amidst the chaos, engineers were particularly alarmed by the potential formation of a hydrogen bubble within the reactor vessel, which posed a significant risk of explosion — a crisis within a crisis.\n\nThe concern over hydrogen bubbles stemmed from the chemical reaction between zirconium cladding and water at high temperatures. As the reactor core overheated, the cladding began to react with steam, producing hydrogen gas. This gas could accumulate in pockets, and if ignited, it could lead to a catastrophic explosion. The fear was not unfounded; similar scenarios had occurred in other nuclear incidents, raising alarms among engineers and safety officials.\n\nIn the days following the incident, the Nuclear Regulatory Commission (NRC) and plant operators worked tirelessly to assess the situation. They had to determine whether the hydrogen had indeed formed and, if so, how much was present. Engineers utilized a variety of methods to monitor the reactor's conditions, including temperature readings and pressure measurements. They also relied on the expertise of scientists and engineers from other facilities to evaluate the risks associated with the hydrogen bubble.\n\nOne surprising detail that emerged during this assessment was the sheer volume of hydrogen that could potentially accumulate. Estimates suggested that if the hydrogen bubble reached a critical size, it could lead to a violent explosion. Fortunately, the situation was ultimately stabilized, and the hydrogen did not ignite, but the fear of an explosion lingered throughout the incident. The NRC later acknowledged that the hydrogen bubble was a significant factor in the overall risk assessment during the crisis, highlighting the complexities of nuclear safety management [1][2].\n\nThe Three Mile Island incident led to sweeping changes in nuclear regulatory practices and safety protocols. The lessons learned from the hydrogen bubble scare emphasized the need for improved monitoring systems and emergency response strategies in the nuclear industry. This incident not only reshaped public perception of nuclear energy but also underscored the importance of preparedness in the face of unexpected challenges.\n\n## Sources\n\n1. Three Mile Island — *NRC*. [Link](https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/3mile-isle.html)\n2. TMI accident — *NRC historical*. [Link](https://www.nrc.gov/)\n3. Three Mile Island — *National Archives*. [Link](https://www.archives.gov/)",
+  "references": [
+    {
+      "title": "Three Mile Island",
+      "publisher": "NRC",
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/3mile-isle.html"
+    },
+    {
+      "title": "TMI accident",
+      "publisher": "NRC historical",
+      "url": "https://www.nrc.gov/"
+    },
+    {
+      "title": "Three Mile Island",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/"
+    }
+  ],
+  "image": {
+    "card": "/stories/qr-three-mile-hydrogen-bubble/card.jpg",
+    "hero": "/stories/qr-three-mile-hydrogen-bubble/card.jpg",
+    "alt": "The Hydrogen Bubble Scare Inside Three Mile Island",
+    "credit": "Library of Congress",
+    "sourcePageUrl": "https://www.loc.gov/item/2012645394/"
+  },
+  "relatedVideoId": null,
+  "createdAt": "2026-12-02T12:18:19.420Z"
+}

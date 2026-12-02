@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T07:47:15.528Z",
-  "publishedCount": 172,
-  "queueCount": 48,
+  "generatedAt": "2026-12-02T12:18:19.539Z",
+  "publishedCount": 173,
+  "queueCount": 47,
   "entries": [
     {
       "slug": "able-archer-83",
@@ -4571,6 +4571,33 @@
       "contentChars": 12238
     },
     {
+      "slug": "watts-rebellion-1965",
+      "title": "The Watts Rebellion of 1965: Six Days That Shook Los Angeles",
+      "excerpt": "A traffic stop in Watts ignited six days of uprising — leaving 34 dead and a city transformed. (Watts riots 1965)",
+      "format": "full",
+      "source": "published",
+      "eventYear": 1965,
+      "publishedAt": "2026-12-02T07:44:27.485Z",
+      "parentArticleSlug": null,
+      "editorialAngle": null,
+      "canonicalEventId": "watts-rebellion::1965",
+      "titleEventKey": "watts-rebellion-six-days-shook-los-angeles::1965",
+      "places": [
+        "los angeles"
+      ],
+      "namedHints": [
+        "watts",
+        "rebellion",
+        "six",
+        "days",
+        "shook",
+        "los",
+        "angeles"
+      ],
+      "opening": "The Traffic Stop that Sparked the Watts Rebellion of 1965 On August 11, 1965, a routine traffic stop in the Watts neighborhood of Los Angeles escalated into a six-day uprising that would leave 34 people dead and transform the city. The incident began when Marquette Frye, a 21-year-old African American man, was pulled over by the police for reckless driving.",
+      "contentChars": 12602
+    },
+    {
       "slug": "whiskey-rebellion-1794",
       "title": "The Whiskey Rebellion: When George Washington Led an Army Against Tax Protesters",
       "excerpt": "Frontier distillers resisted Hamilton’s tax — and the President marched 13,000 troops into Pennsylvania.",
@@ -5746,31 +5773,6 @@
       "contentChars": 318
     },
     {
-      "slug": "qr-three-mile-hydrogen-bubble",
-      "title": "The Hydrogen Bubble Scare Inside Three Mile Island",
-      "excerpt": "During TMI, engineers feared a hydrogen bubble could explode inside the reactor vessel — a crisis within the crisis.",
-      "format": "quick-read",
-      "source": "queue-quick-read",
-      "eventYear": 1979,
-      "publishedAt": null,
-      "parentArticleSlug": "three-mile-island-1979",
-      "editorialAngle": "Hydrogen bubble concern during Three Mile Island accident",
-      "canonicalEventId": "tmi-hydrogen-bubble::1979",
-      "titleEventKey": "hydrogen-bubble-scare-inside-three-mile-island::1979",
-      "places": [],
-      "namedHints": [
-        "hydrogen",
-        "bubble",
-        "scare",
-        "inside",
-        "three",
-        "mile",
-        "island"
-      ],
-      "opening": "During TMI, engineers feared a hydrogen bubble could explode inside the reactor vessel — a crisis within the crisis. Hydrogen bubble concern and how it was assessed — not the full accident timeline.",
-      "contentChars": 245
-    },
-    {
       "slug": "qr-exxon-valdez-response-delay",
       "title": "The Hours That Mattered After Exxon Valdez Grounded",
       "excerpt": "After the tanker hit Bligh Reef, critics said containment boom and response came too slowly to limit the oil’s spread.",
@@ -5933,31 +5935,31 @@
       "contentChars": 251
     },
     {
-      "slug": "watts-rebellion-1965",
-      "title": "The Watts Rebellion of 1965: Six Days That Shook Los Angeles",
-      "excerpt": "A traffic stop in Watts ignited six days of uprising — leaving 34 dead and a city transformed. (Watts riots 1965)",
-      "format": "full",
+      "slug": "qr-three-mile-hydrogen-bubble",
+      "title": "The Hydrogen Bubble Scare Inside Three Mile Island",
+      "excerpt": "During TMI, engineers feared a hydrogen bubble could explode inside the reactor vessel — a crisis within the crisis. (Three Mile Island hydrogen bubble)",
+      "format": "quick-read",
       "source": "published",
-      "eventYear": 1965,
-      "publishedAt": "2026-12-02T07:44:27.485Z",
-      "parentArticleSlug": null,
-      "editorialAngle": null,
-      "canonicalEventId": "watts-rebellion::1965",
-      "titleEventKey": "watts-rebellion-six-days-shook-los-angeles::1965",
+      "eventYear": 1979,
+      "publishedAt": "2026-12-02T12:18:19.420Z",
+      "parentArticleSlug": "three-mile-island-1979",
+      "editorialAngle": "Hydrogen bubble concern during Three Mile Island accident",
+      "canonicalEventId": "tmi-hydrogen-bubble::1979",
+      "titleEventKey": "hydrogen-bubble-scare-inside-three-mile-island::1979",
       "places": [
-        "los angeles"
+        "pennsylvania"
       ],
       "namedHints": [
-        "watts",
-        "rebellion",
-        "six",
-        "days",
-        "shook",
-        "los",
-        "angeles"
+        "hydrogen",
+        "bubble",
+        "scare",
+        "inside",
+        "three",
+        "mile",
+        "island"
       ],
-      "opening": "The Traffic Stop that Sparked the Watts Rebellion of 1965 On August 11, 1965, a routine traffic stop in the Watts neighborhood of Los Angeles escalated into a six-day uprising that would leave 34 people dead and transform the city. The incident began when Marquette Frye, a 21-year-old African American man, was pulled over by the police for reckless driving.",
-      "contentChars": 12602
+      "opening": "During the early hours of March 28, 1979, operators at the Three Mile Island nuclear power plant in Pennsylvania faced a critical situation when a cooling system failure led to a partial meltdown of reactor number two. Amidst the chaos, engineers were particularly alarmed by the potential formation of a hydrogen bubble within the reactor vessel, which posed a significant risk of explosion — a crisis within a crisis.",
+      "contentChars": 2402
     }
   ]
 }
