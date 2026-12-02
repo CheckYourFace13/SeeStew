@@ -7470,11 +7470,12 @@
       "imageSearchTerms": [
         "Watts rebellion 1965"
       ],
-      "status": "pending",
-      "publishedSlug": null,
-      "publishedAt": null,
+      "status": "published",
+      "publishedSlug": "watts-rebellion-1965",
+      "publishedAt": "2026-12-02T07:47:15.444Z",
       "eventYear": 1965,
-      "historicalEra": "postwar-cold-war"
+      "historicalEra": "postwar-cold-war",
+      "seasonalPick": false
     },
     {
       "id": "detroit-uprising-1967",
