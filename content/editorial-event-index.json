@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T12:18:19.539Z",
-  "publishedCount": 173,
-  "queueCount": 47,
+  "generatedAt": "2026-12-03T12:26:00.488Z",
+  "publishedCount": 174,
+  "queueCount": 46,
   "entries": [
     {
       "slug": "able-archer-83",
@@ -3529,6 +3529,33 @@
       "contentChars": 2338
     },
     {
+      "slug": "qr-three-mile-hydrogen-bubble",
+      "title": "The Hydrogen Bubble Scare Inside Three Mile Island",
+      "excerpt": "During TMI, engineers feared a hydrogen bubble could explode inside the reactor vessel — a crisis within the crisis. (Three Mile Island hydrogen bubble)",
+      "format": "quick-read",
+      "source": "published",
+      "eventYear": 1979,
+      "publishedAt": "2026-12-02T12:18:19.420Z",
+      "parentArticleSlug": "three-mile-island-1979",
+      "editorialAngle": "Hydrogen bubble concern during Three Mile Island accident",
+      "canonicalEventId": "tmi-hydrogen-bubble::1979",
+      "titleEventKey": "hydrogen-bubble-scare-inside-three-mile-island::1979",
+      "places": [
+        "pennsylvania"
+      ],
+      "namedHints": [
+        "hydrogen",
+        "bubble",
+        "scare",
+        "inside",
+        "three",
+        "mile",
+        "island"
+      ],
+      "opening": "During the early hours of March 28, 1979, operators at the Three Mile Island nuclear power plant in Pennsylvania faced a critical situation when a cooling system failure led to a partial meltdown of reactor number two. Amidst the chaos, engineers were particularly alarmed by the potential formation of a hydrogen bubble within the reactor vessel, which posed a significant risk of explosion — a crisis within a crisis.",
+      "contentChars": 2402
+    },
+    {
       "slug": "qr-triangle-locked-door",
       "title": "Why the Triangle Shirtwaist Exit Was Locked",
       "excerpt": "Managers said theft prevention — survivors and investigators said the lock trapped workers in the fire. (Triangle Shirtwaist locked door)",
@@ -4897,32 +4924,6 @@
       "contentChars": 313
     },
     {
-      "slug": "birmingham-church-bombing-1963",
-      "title": "The 16th Street Baptist Church Bombing: Four Girls Murdered in Birmingham",
-      "excerpt": "A Ku Klux Klan bomb killed four girls in a Birmingham church in 1963 — a atrocity that shocked the nation.",
-      "format": "full",
-      "source": "queue-full",
-      "eventYear": 1963,
-      "publishedAt": null,
-      "parentArticleSlug": null,
-      "editorialAngle": "The September 15 bombing, the victims, FBI investigation timeline, delayed prosecutions, and how the crime shaped the civil rights struggle.",
-      "canonicalEventId": "birmingham-church-bombing::1963",
-      "titleEventKey": "16th-street-baptist-church-bombing-four-girls-murdered::1963",
-      "places": [],
-      "namedHints": [
-        "street",
-        "baptist",
-        "church",
-        "bombing",
-        "four",
-        "girls",
-        "murdered",
-        "birmingham"
-      ],
-      "opening": "A Ku Klux Klan bomb killed four girls in a Birmingham church in 1963 — a atrocity that shocked the nation. The September 15 bombing, the victims, FBI investigation timeline, delayed prosecutions, and how the crime shaped the civil rights struggle.",
-      "contentChars": 331
-    },
-    {
       "slug": "freedom-summer-1964",
       "title": "Freedom Summer 1964: Voter Registration, Murder, and a National Awakening",
       "excerpt": "Volunteers flooded Mississippi to register Black voters — and three civil rights workers were murdered.",
@@ -5935,31 +5936,32 @@
       "contentChars": 251
     },
     {
-      "slug": "qr-three-mile-hydrogen-bubble",
-      "title": "The Hydrogen Bubble Scare Inside Three Mile Island",
-      "excerpt": "During TMI, engineers feared a hydrogen bubble could explode inside the reactor vessel — a crisis within the crisis. (Three Mile Island hydrogen bubble)",
-      "format": "quick-read",
+      "slug": "birmingham-church-bombing-1963",
+      "title": "The 16th Street Baptist Church Bombing: Four Girls Murdered in Birmingham",
+      "excerpt": "A Ku Klux Klan bomb killed four girls in a Birmingham church in 1963 — a atrocity that shocked the nation. (16th Street Baptist Church bombing)",
+      "format": "full",
       "source": "published",
-      "eventYear": 1979,
-      "publishedAt": "2026-12-02T12:18:19.420Z",
-      "parentArticleSlug": "three-mile-island-1979",
-      "editorialAngle": "Hydrogen bubble concern during Three Mile Island accident",
-      "canonicalEventId": "tmi-hydrogen-bubble::1979",
-      "titleEventKey": "hydrogen-bubble-scare-inside-three-mile-island::1979",
+      "eventYear": 1963,
+      "publishedAt": "2026-12-03T12:25:21.359Z",
+      "parentArticleSlug": null,
+      "editorialAngle": null,
+      "canonicalEventId": "birmingham-church-bombing::1963",
+      "titleEventKey": "16th-street-baptist-church-bombing-four-girls-murdered::1963",
       "places": [
-        "pennsylvania"
+        "alabama"
       ],
       "namedHints": [
-        "hydrogen",
-        "bubble",
-        "scare",
-        "inside",
-        "three",
-        "mile",
-        "island"
+        "street",
+        "baptist",
+        "church",
+        "bombing",
+        "four",
+        "girls",
+        "murdered",
+        "birmingham"
       ],
-      "opening": "During the early hours of March 28, 1979, operators at the Three Mile Island nuclear power plant in Pennsylvania faced a critical situation when a cooling system failure led to a partial meltdown of reactor number two. Amidst the chaos, engineers were particularly alarmed by the potential formation of a hydrogen bubble within the reactor vessel, which posed a significant risk of explosion — a crisis within a crisis.",
-      "contentChars": 2402
+      "opening": "The 16th Street Baptist Church Bombing: A Tragedy in Birmingham On September 15, 1963, a bomb exploded at the 16th Street Baptist Church in Birmingham, Alabama, killing four young girls and injuring more than twenty others [1]. This horrific act, perpetrated by members of the Ku Klux Klan, shocked the nation and became a pivotal moment in the American civil rights movement [2].",
+      "contentChars": 12094
     }
   ]
 }

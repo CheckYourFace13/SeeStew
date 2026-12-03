@@ -7376,11 +7376,12 @@
       "imageSearchTerms": [
         "16th Street Baptist Church bombing 1963"
       ],
-      "status": "pending",
-      "publishedSlug": null,
-      "publishedAt": null,
+      "status": "published",
+      "publishedSlug": "birmingham-church-bombing-1963",
+      "publishedAt": "2026-12-03T12:26:00.400Z",
       "eventYear": 1963,
-      "historicalEra": "postwar-cold-war"
+      "historicalEra": "postwar-cold-war",
+      "seasonalPick": true
     },
     {
       "id": "freedom-summer-1964",
