@@ -1907,6 +1907,178 @@
       ],
       "fullPending": 41,
       "qrPending": 8
+    },
+    {
+      "at": "2026-12-03T06:03:36.897Z",
+      "dryRun": false,
+      "discover": true,
+      "seasonal": [
+        {
+          "id": "thanksgiving",
+          "daysUntilPeak": -7,
+          "discoveryActive": false,
+          "publishActive": false,
+          "featureActive": true
+        },
+        {
+          "id": "christmas",
+          "daysUntilPeak": 22,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "fall-history",
+          "daysUntilPeak": -27,
+          "discoveryActive": false,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "new-years",
+          "daysUntilPeak": 29,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "mlk-day",
+          "daysUntilPeak": 46,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": false
+        },
+        {
+          "id": "winter-history",
+          "daysUntilPeak": 63,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": false
+        }
+      ],
+      "seededFull": 0,
+      "seededQr": 0,
+      "discoveredFull": [],
+      "discoveredQr": [],
+      "rejected": [
+        {
+          "id": "winter-war-1776",
+          "reasons": [
+            "source URL probe failed: https://www.nps.gov/revwar/index.html → HTTP 404; https://www.nps.gov/vafo/learn/historyculture/winter-at-valley-forge.htm → HTTP 404; https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/george-washingtons-winter-encampment/ → HTTP 403; https://www.loc.gov/exhibits/american-revolution/american-revolution-timeline.html → HTTP 404"
+          ]
+        },
+        {
+          "id": "new-york-blizzard-1888",
+          "reasons": [
+            "source URL probe failed: https://www.weather.gov/okx/BlizzardOf1888 → HTTP 404; https://www.nyhistory.org/exhibitions/great-blizzard-1888 → HTTP 403; https://www.smithsonianmag.com/history/blizzard-of-1888-the-storm-of-the-century-180968400/ → HTTP 404; https://www.nps.gov/articles/the-great-blizzard-of-1888.htm → HTTP 404"
+          ]
+        },
+        {
+          "id": "new-year-1919-industrial-accidents",
+          "reasons": [
+            "source URL probe failed: https://www.cyberdriveillinois.com/departments/archives/press_releases/1919_disasters.html → HTTP 404; https://www.dol.gov/general/aboutdol/history/laborhistory → HTTP 404; https://www.archives.nysed.gov/exhibits/1919-industrial-accident → fetch failed; https://www.archives.gov/exhibits/labor/labor_movement.html → HTTP 404"
+          ]
+        },
+        {
+          "id": "winter-civil-rights-1960s",
+          "reasons": [
+            "source URL probe failed: https://www.nps.gov/subjects/civilrights/timeline.htm → HTTP 404; https://www.justice.gov/crt/civil-rights-movement-1960-1969 → HTTP 404; https://www.splcenter.org/20170119/winter-protests-and-civil-rights-movement → HTTP 403; https://www.historians.org/publications-and-directories/perspectives-on-history/december-2014/civil-rights-organizing-a-historical-overview → HTTP 403"
+          ]
+        },
+        {
+          "id": "christmas-truce-1914",
+          "reasons": [
+            "only 1 credible sources (need 2+)"
+          ]
+        },
+        {
+          "id": "qr-001",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-002",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-003",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-004",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-005",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        }
+      ],
+      "fullPending": 40,
+      "qrPending": 7
     }
   ]
 }
