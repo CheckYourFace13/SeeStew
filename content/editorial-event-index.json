@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T08:28:52.973Z",
-  "publishedCount": 175,
-  "queueCount": 45,
+  "generatedAt": "2026-12-04T18:53:45.985Z",
+  "publishedCount": 176,
+  "queueCount": 44,
   "entries": [
     {
       "slug": "able-archer-83",
@@ -3610,6 +3610,28 @@
       "contentChars": 2461
     },
     {
+      "slug": "qr-tulsa-airplanes",
+      "title": "Airplanes Over Greenwood: What Witnesses Reported in 1921",
+      "excerpt": "During the Tulsa Race Massacre, survivors described aircraft over Greenwood — a detail still debated in scope. (Tulsa Race Massacre airplanes)",
+      "format": "quick-read",
+      "source": "published",
+      "eventYear": 1921,
+      "publishedAt": "2026-12-04T08:28:52.827Z",
+      "parentArticleSlug": "tulsa-race-massacre-1921",
+      "editorialAngle": "Aircraft over Greenwood during Tulsa Race Massacre",
+      "canonicalEventId": "tulsa-airplanes::1921",
+      "titleEventKey": "airplanes-greenwood-witnesses-reported::1921",
+      "places": [],
+      "namedHints": [
+        "airplanes",
+        "greenwood",
+        "witnesses",
+        "reported"
+      ],
+      "opening": "During the Tulsa Race Massacre on June 1, 1921, witnesses reported seeing aircraft flying over the Greenwood District, a detail that has sparked debate among historians and researchers. Eyewitness accounts describe planes dropping what appeared to be bombs on the prosperous African American community, contributing to the chaos and destruction that unfolded during the 18-hour assault [1][2].",
+      "contentChars": 2451
+    },
+    {
       "slug": "radium-girls-1920s",
       "title": "Radium Girls: Dial Painters Poisoned by Glow-in-the-Dark Paint",
       "excerpt": "In the 1920s, young women painting watch dials with radium were told to lick their brushes. Their employer knew the paint was deadly. They found out when their bones started crumbling.",
@@ -5006,29 +5028,6 @@
       "contentChars": 301
     },
     {
-      "slug": "tet-offensive-1968",
-      "title": "The Tet Offensive and the American Home Front",
-      "excerpt": "Communist forces struck across South Vietnam in 1968 — and U.S. public confidence in the war cracked.",
-      "format": "full",
-      "source": "queue-full",
-      "eventYear": 1968,
-      "publishedAt": null,
-      "parentArticleSlug": null,
-      "editorialAngle": "What Tet was militarily, Saigon and Hue coverage Americans saw, the credibility gap, and Johnson’s decision not to seek reelection — grounded in contemporary reporting and official histories.",
-      "canonicalEventId": "tet-offensive::1968",
-      "titleEventKey": "tet-offensive-american-home-front::1968",
-      "places": [],
-      "namedHints": [
-        "tet",
-        "offensive",
-        "american",
-        "home",
-        "front"
-      ],
-      "opening": "Communist forces struck across South Vietnam in 1968 — and U.S. public confidence in the war cracked.",
-      "contentChars": 355
-    },
-    {
       "slug": "iran-hostage-crisis-1979",
       "title": "The Iran Hostage Crisis: 444 Days That Gripped America",
       "excerpt": "Militants seized the U.S. Embassy in Tehran in 1979 — holding Americans hostage for 444 days.",
@@ -5942,26 +5941,27 @@
       "contentChars": 251
     },
     {
-      "slug": "qr-tulsa-airplanes",
-      "title": "Airplanes Over Greenwood: What Witnesses Reported in 1921",
-      "excerpt": "During the Tulsa Race Massacre, survivors described aircraft over Greenwood — a detail still debated in scope. (Tulsa Race Massacre airplanes)",
-      "format": "quick-read",
+      "slug": "tet-offensive-1968",
+      "title": "The Tet Offensive and the American Home Front",
+      "excerpt": "Communist forces struck across South Vietnam in 1968 — and U.S. public confidence in the war cracked. (Tet Offensive 1968)",
+      "format": "full",
       "source": "published",
-      "eventYear": 1921,
-      "publishedAt": "2026-12-04T08:28:52.827Z",
-      "parentArticleSlug": "tulsa-race-massacre-1921",
-      "editorialAngle": "Aircraft over Greenwood during Tulsa Race Massacre",
-      "canonicalEventId": "tulsa-airplanes::1921",
-      "titleEventKey": "airplanes-greenwood-witnesses-reported::1921",
+      "eventYear": 1968,
+      "publishedAt": "2026-12-04T18:51:37.359Z",
+      "parentArticleSlug": null,
+      "editorialAngle": null,
+      "canonicalEventId": "tet-offensive::1968",
+      "titleEventKey": "tet-offensive-american-home-front::1968",
       "places": [],
       "namedHints": [
-        "airplanes",
-        "greenwood",
-        "witnesses",
-        "reported"
+        "tet",
+        "offensive",
+        "american",
+        "home",
+        "front"
       ],
-      "opening": "During the Tulsa Race Massacre on June 1, 1921, witnesses reported seeing aircraft flying over the Greenwood District, a detail that has sparked debate among historians and researchers. Eyewitness accounts describe planes dropping what appeared to be bombs on the prosperous African American community, contributing to the chaos and destruction that unfolded during the 18-hour assault [1][2].",
-      "contentChars": 2451
+      "opening": "The Tet Offensive: A Turning Point in Vietnam, 1968 In the early hours of January 31, 1968, the Vietnam War took a dramatic turn. Communist forces launched the Tet Offensive, a coordinated series of attacks across South Vietnam.",
+      "contentChars": 12626
     }
   ]
 }

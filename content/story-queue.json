@@ -7566,11 +7566,12 @@
       "imageSearchTerms": [
         "Tet Offensive 1968"
       ],
-      "status": "pending",
-      "publishedSlug": null,
-      "publishedAt": null,
+      "status": "published",
+      "publishedSlug": "tet-offensive-1968",
+      "publishedAt": "2026-12-04T18:53:45.838Z",
       "eventYear": 1968,
-      "historicalEra": "postwar-cold-war"
+      "historicalEra": "postwar-cold-war",
+      "seasonalPick": false
     },
     {
       "id": "iran-hostage-crisis-1979",
