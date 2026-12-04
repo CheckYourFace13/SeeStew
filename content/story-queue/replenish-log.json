@@ -2079,6 +2079,198 @@
       ],
       "fullPending": 40,
       "qrPending": 7
+    },
+    {
+      "at": "2026-12-04T14:13:02.474Z",
+      "dryRun": false,
+      "discover": true,
+      "seasonal": [
+        {
+          "id": "christmas",
+          "daysUntilPeak": 21,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "new-years",
+          "daysUntilPeak": 28,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "fall-history",
+          "daysUntilPeak": -28,
+          "discoveryActive": false,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "mlk-day",
+          "daysUntilPeak": 45,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": false
+        },
+        {
+          "id": "winter-history",
+          "daysUntilPeak": 62,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": false
+        },
+        {
+          "id": "black-history-month",
+          "daysUntilPeak": 73,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": false
+        }
+      ],
+      "seededFull": 0,
+      "seededQr": 0,
+      "discoveredFull": [],
+      "discoveredQr": [],
+      "rejected": [
+        {
+          "id": "winter-soldiers-1776",
+          "reasons": [
+            "overlap hold_for_review vs valley-forge-winter-1777: ambiguous_overlap"
+          ]
+        },
+        {
+          "id": "great-blizzard-1888",
+          "reasons": [
+            "source URL probe failed: https://www.weather.gov/okx/GreatBlizzard → HTTP 404; https://www.ametsoc.org/ams/index.cfm/publications/bulletin-of-the-american-meteorological-society/bams-archive/ → HTTP 403; https://www.nysm.nysed.gov/research-collections/research-topics/blizzard-1888 → fetch failed"
+          ]
+        },
+        {
+          "id": "the-egg-nog-riot-1826",
+          "reasons": [
+            "overlap hold_for_review vs eggnog-riot-west-point-1826: ambiguous_overlap"
+          ]
+        },
+        {
+          "id": "freedom-summer-1964",
+          "reasons": [
+            "non-https source"
+          ]
+        },
+        {
+          "id": "the-1913-heat-wave",
+          "reasons": [
+            "source URL probe failed: https://www.weather.gov/media/owlie/1913heatwave.pdf → HTTP 404; https://www.ametsoc.org/ams/index.cfm/publications/bulletin-of-the-american-meteorological-society/bams-archive/ → HTTP 403; https://www.archives.gov/exhibits/american_originals/heatwave.html → HTTP 404"
+          ]
+        },
+        {
+          "id": "qr-1",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-2",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-3",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-4",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-5",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        }
+      ],
+      "fullPending": 39,
+      "qrPending": 6
     }
   ]
 }
