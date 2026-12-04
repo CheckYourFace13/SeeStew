@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T12:26:00.488Z",
-  "publishedCount": 174,
-  "queueCount": 46,
+  "generatedAt": "2026-12-04T08:28:52.973Z",
+  "publishedCount": 175,
+  "queueCount": 45,
   "entries": [
     {
       "slug": "able-archer-83",
@@ -333,6 +333,34 @@
       ],
       "opening": "Benedict Arnold's Treasonous Plot at West Point in 1780 In the fall of 1780, Benedict Arnold, once a celebrated American general, plotted to betray his country by handing over the strategic military stronghold of West Point to the British. This treasonous scheme involved a clandestine alliance with British Major John André, who served as a spy for the British Army.",
       "contentChars": 14654
+    },
+    {
+      "slug": "birmingham-church-bombing-1963",
+      "title": "The 16th Street Baptist Church Bombing: Four Girls Murdered in Birmingham",
+      "excerpt": "A Ku Klux Klan bomb killed four girls in a Birmingham church in 1963 — a atrocity that shocked the nation. (16th Street Baptist Church bombing)",
+      "format": "full",
+      "source": "published",
+      "eventYear": 1963,
+      "publishedAt": "2026-12-03T12:25:21.359Z",
+      "parentArticleSlug": null,
+      "editorialAngle": null,
+      "canonicalEventId": "birmingham-church-bombing::1963",
+      "titleEventKey": "16th-street-baptist-church-bombing-four-girls-murdered::1963",
+      "places": [
+        "alabama"
+      ],
+      "namedHints": [
+        "street",
+        "baptist",
+        "church",
+        "bombing",
+        "four",
+        "girls",
+        "murdered",
+        "birmingham"
+      ],
+      "opening": "The 16th Street Baptist Church Bombing: A Tragedy in Birmingham On September 15, 1963, a bomb exploded at the 16th Street Baptist Church in Birmingham, Alabama, killing four young girls and injuring more than twenty others [1]. This horrific act, perpetrated by members of the Ku Klux Klan, shocked the nation and became a pivotal moment in the American civil rights movement [2].",
+      "contentChars": 12094
     },
     {
       "slug": "black-sox-scandal-1919",
@@ -5820,28 +5848,6 @@
       "contentChars": 240
     },
     {
-      "slug": "qr-tulsa-airplanes",
-      "title": "Airplanes Over Greenwood: What Witnesses Reported in 1921",
-      "excerpt": "During the Tulsa Race Massacre, survivors described aircraft over Greenwood — a detail still debated in scope.",
-      "format": "quick-read",
-      "source": "queue-quick-read",
-      "eventYear": 1921,
-      "publishedAt": null,
-      "parentArticleSlug": "tulsa-race-massacre-1921",
-      "editorialAngle": "Aircraft over Greenwood during Tulsa Race Massacre",
-      "canonicalEventId": "tulsa-airplanes::1921",
-      "titleEventKey": "airplanes-greenwood-witnesses-reported::1921",
-      "places": [],
-      "namedHints": [
-        "airplanes",
-        "greenwood",
-        "witnesses",
-        "reported"
-      ],
-      "opening": "During the Tulsa Race Massacre, survivors described aircraft over Greenwood — a detail still debated in scope. Aircraft reports from contemporary and later testimony — carefully bounded; not the full massacre narrative.",
-      "contentChars": 271
-    },
-    {
       "slug": "qr-my-lai-helicopter",
       "title": "The Helicopter Crew That Interrupted My Lai",
       "excerpt": "Warrant Officer Hugh Thompson landed between soldiers and civilians at My Lai — and ordered his crew to protect survivors.",
@@ -5936,32 +5942,26 @@
       "contentChars": 251
     },
     {
-      "slug": "birmingham-church-bombing-1963",
-      "title": "The 16th Street Baptist Church Bombing: Four Girls Murdered in Birmingham",
-      "excerpt": "A Ku Klux Klan bomb killed four girls in a Birmingham church in 1963 — a atrocity that shocked the nation. (16th Street Baptist Church bombing)",
-      "format": "full",
+      "slug": "qr-tulsa-airplanes",
+      "title": "Airplanes Over Greenwood: What Witnesses Reported in 1921",
+      "excerpt": "During the Tulsa Race Massacre, survivors described aircraft over Greenwood — a detail still debated in scope. (Tulsa Race Massacre airplanes)",
+      "format": "quick-read",
       "source": "published",
-      "eventYear": 1963,
-      "publishedAt": "2026-12-03T12:25:21.359Z",
-      "parentArticleSlug": null,
-      "editorialAngle": null,
-      "canonicalEventId": "birmingham-church-bombing::1963",
-      "titleEventKey": "16th-street-baptist-church-bombing-four-girls-murdered::1963",
-      "places": [
-        "alabama"
-      ],
+      "eventYear": 1921,
+      "publishedAt": "2026-12-04T08:28:52.827Z",
+      "parentArticleSlug": "tulsa-race-massacre-1921",
+      "editorialAngle": "Aircraft over Greenwood during Tulsa Race Massacre",
+      "canonicalEventId": "tulsa-airplanes::1921",
+      "titleEventKey": "airplanes-greenwood-witnesses-reported::1921",
+      "places": [],
       "namedHints": [
-        "street",
-        "baptist",
-        "church",
-        "bombing",
-        "four",
-        "girls",
-        "murdered",
-        "birmingham"
+        "airplanes",
+        "greenwood",
+        "witnesses",
+        "reported"
       ],
-      "opening": "The 16th Street Baptist Church Bombing: A Tragedy in Birmingham On September 15, 1963, a bomb exploded at the 16th Street Baptist Church in Birmingham, Alabama, killing four young girls and injuring more than twenty others [1]. This horrific act, perpetrated by members of the Ku Klux Klan, shocked the nation and became a pivotal moment in the American civil rights movement [2].",
-      "contentChars": 12094
+      "opening": "During the Tulsa Race Massacre on June 1, 1921, witnesses reported seeing aircraft flying over the Greenwood District, a detail that has sparked debate among historians and researchers. Eyewitness accounts describe planes dropping what appeared to be bombs on the prosperous African American community, contributing to the chaos and destruction that unfolded during the 18-hour assault [1][2].",
+      "contentChars": 2451
     }
   ]
 }

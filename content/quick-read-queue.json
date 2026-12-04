@@ -812,11 +812,14 @@
       "imageSearchTerms": [
         "Tulsa Race Massacre airplanes"
       ],
-      "status": "pending",
+      "status": "published",
       "format": "quick-read",
       "eventYear": 1921,
       "historicalEra": "twenties-depression",
-      "canonicalEventId": "tulsa-airplanes::1921"
+      "canonicalEventId": "tulsa-airplanes::1921",
+      "publishedSlug": "qr-tulsa-airplanes",
+      "publishedAt": "2026-12-04T08:28:52.827Z",
+      "seasonalPick": true
     },
     {
       "id": "qr-my-lai-helicopter",
