@@ -686,11 +686,14 @@
       "imageSearchTerms": [
         "Exxon Valdez response 1989"
       ],
-      "status": "pending",
+      "status": "published",
       "format": "quick-read",
       "eventYear": 1989,
       "historicalEra": "postwar-cold-war",
-      "canonicalEventId": "exxon-valdez-response::1989"
+      "canonicalEventId": "exxon-valdez-response::1989",
+      "publishedSlug": "qr-exxon-valdez-response-delay",
+      "publishedAt": "2026-12-05T21:46:19.383Z",
+      "seasonalPick": false
     },
     {
       "id": "qr-hartford-waterproofing",

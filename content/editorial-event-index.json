@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T18:49:29.899Z",
-  "publishedCount": 177,
-  "queueCount": 43,
+  "generatedAt": "2026-12-05T21:46:19.491Z",
+  "publishedCount": 178,
+  "queueCount": 42,
   "entries": [
     {
       "slug": "able-archer-83",
@@ -4592,6 +4592,35 @@
       "contentChars": 10046
     },
     {
+      "slug": "valley-forge-winter-1777",
+      "title": "Valley Forge: The Winter Camp That Remade the Continental Army",
+      "excerpt": "At Valley Forge in 1777–78, hunger, disease, and drill under von Steuben turned a fraying army into a force that could fight the British in open field.",
+      "format": "full",
+      "source": "published",
+      "eventYear": 1777,
+      "publishedAt": "2026-12-05T18:42:03.256Z",
+      "parentArticleSlug": null,
+      "editorialAngle": null,
+      "canonicalEventId": "valley-forge-winter-1777",
+      "titleEventKey": "valley-forge-winter-camp-remade-continental-army::1777",
+      "places": [
+        "pennsylvania",
+        "washington",
+        "philadelphia"
+      ],
+      "namedHints": [
+        "valley",
+        "forge",
+        "winter",
+        "camp",
+        "remade",
+        "continental",
+        "army"
+      ],
+      "opening": "The Harsh Winter of 1777 at Valley Forge In the winter of 1777, the Continental Army faced one of its most trying periods at Valley Forge, Pennsylvania. From December 19, 1777, to June 19, 1778, General George Washington's troops endured extreme hardship, battling hunger, disease, and the brutal cold.",
+      "contentChars": 10785
+    },
+    {
       "slug": "waco-siege-1993",
       "title": "The Waco Siege of 1993: How a 51-Day Standoff Ended in Fire",
       "excerpt": "Federal agents tried to serve a warrant at Mount Carmel — and the confrontation with the Branch Davidians ended with dozens dead. (Waco siege 1993)",
@@ -5797,29 +5826,6 @@
       "contentChars": 318
     },
     {
-      "slug": "qr-exxon-valdez-response-delay",
-      "title": "The Hours That Mattered After Exxon Valdez Grounded",
-      "excerpt": "After the tanker hit Bligh Reef, critics said containment boom and response came too slowly to limit the oil’s spread.",
-      "format": "quick-read",
-      "source": "queue-quick-read",
-      "eventYear": 1989,
-      "publishedAt": null,
-      "parentArticleSlug": "exxon-valdez-oil-spill-1989",
-      "editorialAngle": "Delayed containment response after Exxon Valdez grounding",
-      "canonicalEventId": "exxon-valdez-response::1989",
-      "titleEventKey": "hours-mattered-exxon-valdez-grounded::1989",
-      "places": [],
-      "namedHints": [
-        "hours",
-        "mattered",
-        "exxon",
-        "valdez",
-        "grounded"
-      ],
-      "opening": "After the tanker hit Bligh Reef, critics said containment boom and response came too slowly to limit the oil’s spread. Early response timing and boom deployment debates — not the full spill ecology story.",
-      "contentChars": 250
-    },
-    {
       "slug": "qr-eastland-stability",
       "title": "Why Eastland Rolled Over at the Dock",
       "excerpt": "SS Eastland capsized in the Chicago River while still tied up — a stability failure, not a storm at sea.",
@@ -5937,33 +5943,29 @@
       "contentChars": 251
     },
     {
-      "slug": "valley-forge-winter-1777",
-      "title": "Valley Forge: The Winter Camp That Remade the Continental Army",
-      "excerpt": "At Valley Forge in 1777–78, hunger, disease, and drill under von Steuben turned a fraying army into a force that could fight the British in open field.",
-      "format": "full",
+      "slug": "qr-exxon-valdez-response-delay",
+      "title": "The Hours That Mattered After Exxon Valdez Grounded",
+      "excerpt": "After the tanker hit Bligh Reef, critics said containment boom and response came too slowly to limit the oil’s spread. (Exxon Valdez response delay)",
+      "format": "quick-read",
       "source": "published",
-      "eventYear": 1777,
-      "publishedAt": "2026-12-05T18:42:03.256Z",
-      "parentArticleSlug": null,
-      "editorialAngle": null,
-      "canonicalEventId": "valley-forge-winter-1777",
-      "titleEventKey": "valley-forge-winter-camp-remade-continental-army::1777",
+      "eventYear": 1989,
+      "publishedAt": "2026-12-05T21:46:19.383Z",
+      "parentArticleSlug": "exxon-valdez-oil-spill-1989",
+      "editorialAngle": "Delayed containment response after Exxon Valdez grounding",
+      "canonicalEventId": "exxon-valdez-response::1989",
+      "titleEventKey": "hours-mattered-exxon-valdez-grounded::1989",
       "places": [
-        "pennsylvania",
-        "washington",
-        "philadelphia"
+        "alaska"
       ],
       "namedHints": [
-        "valley",
-        "forge",
-        "winter",
-        "camp",
-        "remade",
-        "continental",
-        "army"
+        "hours",
+        "mattered",
+        "exxon",
+        "valdez",
+        "grounded"
       ],
-      "opening": "The Harsh Winter of 1777 at Valley Forge In the winter of 1777, the Continental Army faced one of its most trying periods at Valley Forge, Pennsylvania. From December 19, 1777, to June 19, 1778, General George Washington's troops endured extreme hardship, battling hunger, disease, and the brutal cold.",
-      "contentChars": 10785
+      "opening": "On March 24, 1989, the Exxon Valdez oil tanker struck Bligh Reef in Prince William Sound, Alaska, releasing approximately 11 million gallons of crude oil into the pristine waters. This incident became one of the most infamous environmental disasters in U.S.",
+      "contentChars": 2403
     }
   ]
 }
