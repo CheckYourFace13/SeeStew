@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T18:53:45.985Z",
-  "publishedCount": 176,
-  "queueCount": 44,
+  "generatedAt": "2026-12-05T18:49:29.899Z",
+  "publishedCount": 177,
+  "queueCount": 43,
   "entries": [
     {
       "slug": "able-archer-83",
@@ -4174,6 +4174,29 @@
       "contentChars": 10799
     },
     {
+      "slug": "tet-offensive-1968",
+      "title": "The Tet Offensive and the American Home Front",
+      "excerpt": "Communist forces struck across South Vietnam in 1968 — and U.S. public confidence in the war cracked. (Tet Offensive 1968)",
+      "format": "full",
+      "source": "published",
+      "eventYear": 1968,
+      "publishedAt": "2026-12-04T18:51:37.359Z",
+      "parentArticleSlug": null,
+      "editorialAngle": null,
+      "canonicalEventId": "tet-offensive::1968",
+      "titleEventKey": "tet-offensive-american-home-front::1968",
+      "places": [],
+      "namedHints": [
+        "tet",
+        "offensive",
+        "american",
+        "home",
+        "front"
+      ],
+      "opening": "The Tet Offensive: A Turning Point in Vietnam, 1968 In the early hours of January 31, 1968, the Vietnam War took a dramatic turn. Communist forces launched the Tet Offensive, a coordinated series of attacks across South Vietnam.",
+      "contentChars": 12626
+    },
+    {
       "slug": "texas-city-disaster-1947",
       "title": "The Texas City Disaster of 1947: When a Freighter of Ammonium Nitrate Leveled a Port",
       "excerpt": "A shipboard fire became one of the largest non-nuclear explosions in U.S. history — killing hundreds and shattering windows miles away.",
@@ -5667,33 +5690,6 @@
       "contentChars": 229
     },
     {
-      "slug": "valley-forge-winter-1777",
-      "title": "Valley Forge: The Winter Camp That Remade the Continental Army",
-      "excerpt": "At Valley Forge in 1777–78, hunger, disease, and drill under von Steuben turned a fraying army into a force that could fight the British in open field.",
-      "format": "full",
-      "source": "queue-full",
-      "eventYear": 1777,
-      "publishedAt": null,
-      "parentArticleSlug": null,
-      "editorialAngle": "Why Washington chose the Schuylkill camp, what supply failures and disease did to the ranks, how Baron von Steuben’s training changed drill, and what left the camp in June 1778.",
-      "canonicalEventId": "valley-forge-winter-1777",
-      "titleEventKey": "valley-forge-winter-camp-remade-continental-army::1777",
-      "places": [
-        "washington"
-      ],
-      "namedHints": [
-        "valley",
-        "forge",
-        "winter",
-        "camp",
-        "remade",
-        "continental",
-        "army"
-      ],
-      "opening": "At Valley Forge in 1777–78, hunger, disease, and drill under von Steuben turned a fraying army into a force that could fight the British in open field. Why Washington chose the Schuylkill camp, what supply failures and disease did to the ranks, how Baron von Steuben’s training changed drill, and what left the camp in June 1778.",
-      "contentChars": 427
-    },
-    {
       "slug": "eggnog-riot-west-point-1826",
       "title": "The Eggnog Riot: When West Point Cadets Turned Christmas Into a Barracks Brawl",
       "excerpt": "On Christmas 1826, alcohol-smuggling cadets at West Point assaulted officers, smashed barracks, and triggered courts-martial that expelled a tenth of the corps.",
@@ -5941,27 +5937,33 @@
       "contentChars": 251
     },
     {
-      "slug": "tet-offensive-1968",
-      "title": "The Tet Offensive and the American Home Front",
-      "excerpt": "Communist forces struck across South Vietnam in 1968 — and U.S. public confidence in the war cracked. (Tet Offensive 1968)",
+      "slug": "valley-forge-winter-1777",
+      "title": "Valley Forge: The Winter Camp That Remade the Continental Army",
+      "excerpt": "At Valley Forge in 1777–78, hunger, disease, and drill under von Steuben turned a fraying army into a force that could fight the British in open field.",
       "format": "full",
       "source": "published",
-      "eventYear": 1968,
-      "publishedAt": "2026-12-04T18:51:37.359Z",
+      "eventYear": 1777,
+      "publishedAt": "2026-12-05T18:42:03.256Z",
       "parentArticleSlug": null,
       "editorialAngle": null,
-      "canonicalEventId": "tet-offensive::1968",
-      "titleEventKey": "tet-offensive-american-home-front::1968",
-      "places": [],
-      "namedHints": [
-        "tet",
-        "offensive",
-        "american",
-        "home",
-        "front"
+      "canonicalEventId": "valley-forge-winter-1777",
+      "titleEventKey": "valley-forge-winter-camp-remade-continental-army::1777",
+      "places": [
+        "pennsylvania",
+        "washington",
+        "philadelphia"
       ],
-      "opening": "The Tet Offensive: A Turning Point in Vietnam, 1968 In the early hours of January 31, 1968, the Vietnam War took a dramatic turn. Communist forces launched the Tet Offensive, a coordinated series of attacks across South Vietnam.",
-      "contentChars": 12626
+      "namedHints": [
+        "valley",
+        "forge",
+        "winter",
+        "camp",
+        "remade",
+        "continental",
+        "army"
+      ],
+      "opening": "The Harsh Winter of 1777 at Valley Forge In the winter of 1777, the Continental Army faced one of its most trying periods at Valley Forge, Pennsylvania. From December 19, 1777, to June 19, 1778, General George Washington's troops endured extreme hardship, battling hunger, disease, and the brutal cold.",
+      "contentChars": 10785
     }
   ]
 }

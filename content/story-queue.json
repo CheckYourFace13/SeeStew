@@ -8963,13 +8963,14 @@
       "imageSearchTerms": [
         "Valley Forge winter encampment 1777"
       ],
-      "status": "pending",
-      "publishedSlug": null,
-      "publishedAt": null,
+      "status": "published",
+      "publishedSlug": "valley-forge-winter-1777",
+      "publishedAt": "2026-12-05T18:49:29.757Z",
       "seasonal": true,
       "eventYear": 1777,
       "historicalEra": "revolution-early-republic",
-      "canonicalEventId": "valley-forge-winter-1777"
+      "canonicalEventId": "valley-forge-winter-1777",
+      "seasonalPick": true
     },
     {
       "id": "eggnog-riot-west-point-1826",
