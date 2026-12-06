@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T21:46:19.491Z",
-  "publishedCount": 178,
-  "queueCount": 42,
+  "generatedAt": "2026-12-06T18:45:11.069Z",
+  "publishedCount": 179,
+  "queueCount": 41,
   "entries": [
     {
       "slug": "able-archer-83",
@@ -3330,6 +3330,31 @@
       "contentChars": 2350
     },
     {
+      "slug": "qr-exxon-valdez-response-delay",
+      "title": "The Hours That Mattered After Exxon Valdez Grounded",
+      "excerpt": "After the tanker hit Bligh Reef, critics said containment boom and response came too slowly to limit the oil’s spread. (Exxon Valdez response delay)",
+      "format": "quick-read",
+      "source": "published",
+      "eventYear": 1989,
+      "publishedAt": "2026-12-05T21:46:19.383Z",
+      "parentArticleSlug": "exxon-valdez-oil-spill-1989",
+      "editorialAngle": "Delayed containment response after Exxon Valdez grounding",
+      "canonicalEventId": "exxon-valdez-response::1989",
+      "titleEventKey": "hours-mattered-exxon-valdez-grounded::1989",
+      "places": [
+        "alaska"
+      ],
+      "namedHints": [
+        "hours",
+        "mattered",
+        "exxon",
+        "valdez",
+        "grounded"
+      ],
+      "opening": "On March 24, 1989, the Exxon Valdez oil tanker struck Bligh Reef in Prince William Sound, Alaska, releasing approximately 11 million gallons of crude oil into the pristine waters. This incident became one of the most infamous environmental disasters in U.S.",
+      "contentChars": 2403
+    },
+    {
       "slug": "qr-forrestal-zuni",
       "title": "The Zuni Rocket That Started the Forrestal Inferno",
       "excerpt": "A single misfired rocket on the USS Forrestal’s deck began the 1967 fire that killed 134 sailors. (Forrestal Zuni rocket)",
@@ -5104,29 +5129,6 @@
       "contentChars": 301
     },
     {
-      "slug": "mount-st-helens-1980",
-      "title": "Mount St. Helens 1980: The Eruption That Flattened a Landscape",
-      "excerpt": "The volcano erupted on May 18, 1980 — killing dozens and blanketing the Northwest in ash.",
-      "format": "full",
-      "source": "queue-full",
-      "eventYear": 1980,
-      "publishedAt": null,
-      "parentArticleSlug": null,
-      "editorialAngle": "The bulge and warnings, the lateral blast, USGS monitoring, Harry Truman of Spirit Lake, and how ash disrupted aviation and daily life.",
-      "canonicalEventId": "mount-st-helens::1980",
-      "titleEventKey": "mount-helens-eruption-flattened-landscape::1980",
-      "places": [],
-      "namedHints": [
-        "mount",
-        "helens",
-        "eruption",
-        "flattened",
-        "landscape"
-      ],
-      "opening": "The volcano erupted on May 18, 1980 — killing dozens and blanketing the Northwest in ash. The bulge and warnings, the lateral blast, USGS monitoring, Harry Truman of Spirit Lake, and how ash disrupted aviation and daily life.",
-      "contentChars": 292
-    },
-    {
       "slug": "hurricane-andrew-1992",
       "title": "Hurricane Andrew: The Storm That Rewrote Florida Building Codes",
       "excerpt": "Andrew smashed South Florida in 1992 — exposing weak construction and forcing tougher codes.",
@@ -5943,29 +5945,29 @@
       "contentChars": 251
     },
     {
-      "slug": "qr-exxon-valdez-response-delay",
-      "title": "The Hours That Mattered After Exxon Valdez Grounded",
-      "excerpt": "After the tanker hit Bligh Reef, critics said containment boom and response came too slowly to limit the oil’s spread. (Exxon Valdez response delay)",
-      "format": "quick-read",
+      "slug": "mount-st-helens-1980",
+      "title": "Mount St. Helens 1980: The Eruption That Flattened a Landscape",
+      "excerpt": "The volcano erupted on May 18, 1980 — killing dozens and blanketing the Northwest in ash. (Mount St Helens 1980)",
+      "format": "full",
       "source": "published",
-      "eventYear": 1989,
-      "publishedAt": "2026-12-05T21:46:19.383Z",
-      "parentArticleSlug": "exxon-valdez-oil-spill-1989",
-      "editorialAngle": "Delayed containment response after Exxon Valdez grounding",
-      "canonicalEventId": "exxon-valdez-response::1989",
-      "titleEventKey": "hours-mattered-exxon-valdez-grounded::1989",
+      "eventYear": 1980,
+      "publishedAt": "2026-12-06T18:37:44.378Z",
+      "parentArticleSlug": null,
+      "editorialAngle": null,
+      "canonicalEventId": "mount-st-helens::1980",
+      "titleEventKey": "mount-helens-eruption-flattened-landscape::1980",
       "places": [
-        "alaska"
+        "washington"
       ],
       "namedHints": [
-        "hours",
-        "mattered",
-        "exxon",
-        "valdez",
-        "grounded"
+        "mount",
+        "helens",
+        "eruption",
+        "flattened",
+        "landscape"
       ],
-      "opening": "On March 24, 1989, the Exxon Valdez oil tanker struck Bligh Reef in Prince William Sound, Alaska, releasing approximately 11 million gallons of crude oil into the pristine waters. This incident became one of the most infamous environmental disasters in U.S.",
-      "contentChars": 2403
+      "opening": "On May 18, 1980, Mount St. Helens erupted in Washington State, unleashing a catastrophic lateral blast that devastated the surrounding landscape and claimed the lives of 57 people [1].",
+      "contentChars": 13260
     }
   ]
 }

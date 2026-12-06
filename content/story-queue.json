@@ -7661,11 +7661,12 @@
       "imageSearchTerms": [
         "Mount St Helens eruption 1980"
       ],
-      "status": "pending",
-      "publishedSlug": null,
-      "publishedAt": null,
+      "status": "published",
+      "publishedSlug": "mount-st-helens-1980",
+      "publishedAt": "2026-12-06T18:45:10.928Z",
       "eventYear": 1980,
-      "historicalEra": "postwar-cold-war"
+      "historicalEra": "postwar-cold-war",
+      "seasonalPick": false
     },
     {
       "id": "hurricane-andrew-1992",
