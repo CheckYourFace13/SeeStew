@@ -2469,6 +2469,190 @@
       ],
       "fullPending": 38,
       "qrPending": 6
+    },
+    {
+      "at": "2026-12-06T15:04:10.260Z",
+      "dryRun": false,
+      "discover": true,
+      "seasonal": [
+        {
+          "id": "christmas",
+          "daysUntilPeak": 19,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "new-years",
+          "daysUntilPeak": 26,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "fall-history",
+          "daysUntilPeak": -30,
+          "discoveryActive": false,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "mlk-day",
+          "daysUntilPeak": 43,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "winter-history",
+          "daysUntilPeak": 60,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": false
+        },
+        {
+          "id": "black-history-month",
+          "daysUntilPeak": 71,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": false
+        }
+      ],
+      "seededFull": 0,
+      "seededQr": 0,
+      "discoveredFull": [],
+      "discoveredQr": [],
+      "rejected": [
+        {
+          "id": "winter-war-1776",
+          "reasons": [
+            "source URL probe failed: https://www.nps.gov/watr/index.htm → HTTP 404; https://www.battlefields.org/learn/articles/battle-trenton → HTTP 404; https://www.loc.gov/item/2003686712/ → HTTP 403; https://www.nj.gov/dep/parksandforests/historic/washingtons_crossing.html → HTTP 404"
+          ]
+        },
+        {
+          "id": "winter-civil-rights-1960s",
+          "reasons": [
+            "source URL probe failed: https://www.nps.gov/articles/the-sit-in-movement.htm → HTTP 404; https://www.loc.gov/exhibits/civil-rights-timeline/civil-rights-timeline.html → HTTP 404; https://www.ncat.edu/greensborositins/ → HTTP 404; https://www.archives.gov/education/lessons/sit-ins → HTTP 404"
+          ]
+        },
+        {
+          "id": "new-year-industrial-accidents",
+          "reasons": [
+            "source URL probe failed: https://www.dol.gov/general/aboutdol/history/1907disaster → HTTP 404; https://www.osha.gov/history → HTTP 403; https://www.archives.nysed.gov/exhibits/triangle/ → fetch failed; https://aflcio.org/about/history/labor-history-timeline → HTTP 403"
+          ]
+        },
+        {
+          "id": "black-history-month-1960s",
+          "reasons": [
+            "source URL probe failed: https://www.justice.gov/crt/civil-rights-act-1964 → HTTP 404; https://www.nps.gov/subjects/civilrights/1960s.htm → HTTP 404; https://www.loc.gov/exhibits/civil-rights-timeline/civil-rights-timeline.html → HTTP 404; https://americanhistory.si.edu/collections/search?edan_q=1960s+African+American → HTTP 403"
+          ]
+        },
+        {
+          "id": "great-blizzard-1888",
+          "reasons": [
+            "source URL probe failed: https://www.weather.gov/okx/BlizzardOf1888 → HTTP 404; https://www.nyhistory.org/exhibitions/great-blizzard-1888 → HTTP 403; https://www.loc.gov/item/2003686712/ → HTTP 403"
+          ]
+        },
+        {
+          "id": "winter-military-campaigns",
+          "reasons": [
+            "source URL probe failed: https://history.army.mil/html/books/Weather/Weather.pdf → HTTP 404; https://www.battlefields.org/learn/articles/weather-revolutionary-war → HTTP 404; https://www.loc.gov/exhibits/american_originals/valley.html → HTTP 404"
+          ]
+        },
+        {
+          "id": "new-year-disasters",
+          "reasons": [
+            "source URL probe failed: https://www.nfpa.org/News-and-Research/Publications-and-media/Blogs/NFPA-Today/Blog-Posts/2021/January/Remembering-the-1911-New-Year-s-Day-Fire → HTTP 404; https://www.usgs.gov/natural-hazards/disasters → HTTP 404; https://www.usfa.fema.gov/history/ → HTTP 404"
+          ]
+        },
+        {
+          "id": "qr-001",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-002",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-003",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-004",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-005",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        }
+      ],
+      "fullPending": 37,
+      "qrPending": 5
     }
   ]
 }
