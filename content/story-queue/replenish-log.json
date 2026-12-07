@@ -2653,6 +2653,186 @@
       ],
       "fullPending": 37,
       "qrPending": 5
+    },
+    {
+      "at": "2026-12-07T18:11:27.333Z",
+      "dryRun": false,
+      "discover": true,
+      "seasonal": [
+        {
+          "id": "christmas",
+          "daysUntilPeak": 18,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "new-years",
+          "daysUntilPeak": 25,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "fall-history",
+          "daysUntilPeak": -32,
+          "discoveryActive": false,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "mlk-day",
+          "daysUntilPeak": 42,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "winter-history",
+          "daysUntilPeak": 58,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "black-history-month",
+          "daysUntilPeak": 69,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": false
+        }
+      ],
+      "seededFull": 0,
+      "seededQr": 0,
+      "discoveredFull": [
+        "civil-rights-winter-1965"
+      ],
+      "discoveredQr": [],
+      "rejected": [
+        {
+          "id": "winter-war-1776",
+          "reasons": [
+            "source URL probe failed: https://www.nps.gov/subjects/revolutionarywar/washington.htm → HTTP 404; https://www.loc.gov/exhibits/american-revolution/american-revolution.html → HTTP 404; https://www.history.com/topics/american-revolution/winter-at-valley-forge → HTTP 404; https://www.nps.gov/vafo/learn/historyculture/winter-at-valley-forge.htm → HTTP 404"
+          ]
+        },
+        {
+          "id": "chicago-blizzard-1979",
+          "reasons": [
+            "only 1 credible sources (need 2+)"
+          ]
+        },
+        {
+          "id": "tremont-fire-1941",
+          "reasons": [
+            "only 1 credible sources (need 2+)"
+          ]
+        },
+        {
+          "id": "winter-olympics-1932",
+          "reasons": [
+            "only 1 credible sources (need 2+)"
+          ]
+        },
+        {
+          "id": "winter-transportation-1888",
+          "reasons": [
+            "source URL probe failed: https://www.weather.gov/okx/Blizzard1888 → HTTP 404; https://www.nyhistory.org/exhibitions/the-great-blizzard-of-1888 → HTTP 403; https://www.ametsoc.org/ams/index.cfm/publications/ams-publications/ams-journals/ams-journal-of-historical-meteorology/ → HTTP 403"
+          ]
+        },
+        {
+          "id": "civil-rights-summer-1964",
+          "reasons": [
+            "overlap hold_for_review vs civil-rights-movement: ambiguous_overlap"
+          ]
+        },
+        {
+          "id": "qr-001",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-002",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-003",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-004",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-005",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        }
+      ],
+      "fullPending": 37,
+      "qrPending": 5
     }
   ]
 }

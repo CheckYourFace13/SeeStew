@@ -9168,6 +9168,51 @@
       "status": "pending",
       "publishedSlug": null,
       "publishedAt": null
+    },
+    {
+      "id": "civil-rights-winter-1965",
+      "title": "Civil Rights Winter: Organizing for Change in 1965",
+      "hook": "Examine the lesser-known civil rights activities that took place during the winter of 1965, leading up to significant legislative changes.",
+      "category": "Civil Rights",
+      "angle": "Highlight grassroots organizing efforts and federal responses during a critical period.",
+      "keywords": [
+        "civil rights",
+        "1965",
+        "grassroots organizing",
+        "federal response"
+      ],
+      "imageSearchTerms": [
+        "civil rights march 1965",
+        "1965 winter protests",
+        "Martin Luther King Jr. 1965"
+      ],
+      "eventYear": 1965,
+      "historicalEra": "Civil Rights Movement",
+      "requiredSources": [
+        {
+          "title": "The Civil Rights Movement: A Timeline",
+          "publisher": "National Archives",
+          "url": "https://www.archives.gov/exhibits/american_originals/timeline.html"
+        },
+        {
+          "title": "The Voting Rights Act of 1965",
+          "publisher": "U.S. Department of Justice",
+          "url": "https://www.justice.gov/crt/voting-section"
+        },
+        {
+          "title": "Civil Rights Movement: Winter 1965",
+          "publisher": "Smithsonian National Museum of African American History and Culture",
+          "url": "https://nmaahc.si.edu/explore/stories/collection/civil-rights-movement"
+        },
+        {
+          "title": "Martin Luther King Jr. and the Civil Rights Movement",
+          "publisher": "Stanford University",
+          "url": "https://kinginstitute.stanford.edu/encyclopedia"
+        }
+      ],
+      "status": "pending",
+      "publishedSlug": null,
+      "publishedAt": null
     }
   ]
 }
