@@ -9015,13 +9015,26 @@
       "imageSearchTerms": [
         "Eggnog Riot West Point Christmas 1826"
       ],
-      "status": "pending",
+      "status": "editorial_review",
       "publishedSlug": null,
       "publishedAt": null,
       "seasonal": true,
       "eventYear": 1826,
       "historicalEra": "antebellum-civil-war",
-      "canonicalEventId": "eggnog-riot-west-point-1826"
+      "canonicalEventId": "eggnog-riot-west-point-1826",
+      "editorialHold": {
+        "action": "hold_for_review",
+        "at": "2026-12-07T23:44:29.310Z",
+        "blocks": [],
+        "holds": [
+          {
+            "reason": "missing_image",
+            "errors": [
+              "missing image.card"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "battle-of-the-bulge-1944",
@@ -9065,13 +9078,14 @@
       "imageSearchTerms": [
         "Battle of the Bulge Ardennes December 1944"
       ],
-      "status": "pending",
-      "publishedSlug": null,
-      "publishedAt": null,
+      "status": "published",
+      "publishedSlug": "battle-of-the-bulge-1944",
+      "publishedAt": "2026-12-07T23:48:17.788Z",
       "seasonal": true,
       "eventYear": 1944,
       "historicalEra": "world-war-ii",
-      "canonicalEventId": "battle-of-the-bulge-1944"
+      "canonicalEventId": "battle-of-the-bulge-1944",
+      "seasonalPick": true
     },
     {
       "id": "knickerbocker-theatre-collapse-1922",

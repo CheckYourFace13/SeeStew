@@ -189,6 +189,24 @@
       "holds": [],
       "heldAt": "2026-11-28T21:35:56.993Z",
       "status": "editorial_review"
+    },
+    {
+      "slug": "eggnog-riot-west-point-1826",
+      "title": "The Eggnog Riot: When West Point Cadets Turned Christmas Into a Barracks Brawl",
+      "format": "full",
+      "action": "hold_for_review",
+      "queueId": "eggnog-riot-west-point-1826",
+      "blocks": [],
+      "holds": [
+        {
+          "reason": "missing_image",
+          "errors": [
+            "missing image.card"
+          ]
+        }
+      ],
+      "heldAt": "2026-12-07T23:44:29.313Z",
+      "status": "editorial_review"
     }
   ]
 }

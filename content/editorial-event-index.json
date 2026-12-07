@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T18:45:11.069Z",
-  "publishedCount": 179,
-  "queueCount": 41,
+  "generatedAt": "2026-12-07T23:48:17.887Z",
+  "publishedCount": 180,
+  "queueCount": 40,
   "entries": [
     {
       "slug": "able-archer-83",
@@ -2530,6 +2530,31 @@
       ],
       "opening": "The Arrest of Rosa Parks: The Catalyst for Change in Montgomery On December 1, 1955, in Montgomery, Alabama, Rosa Parks was arrested for refusing to give up her seat to a white man on a city bus. This seemingly small act of defiance ignited the Montgomery Bus Boycott, a pivotal event in the American Civil Rights Movement.",
       "contentChars": 11846
+    },
+    {
+      "slug": "mount-st-helens-1980",
+      "title": "Mount St. Helens 1980: The Eruption That Flattened a Landscape",
+      "excerpt": "The volcano erupted on May 18, 1980 — killing dozens and blanketing the Northwest in ash. (Mount St Helens 1980)",
+      "format": "full",
+      "source": "published",
+      "eventYear": 1980,
+      "publishedAt": "2026-12-06T18:37:44.378Z",
+      "parentArticleSlug": null,
+      "editorialAngle": null,
+      "canonicalEventId": "mount-st-helens::1980",
+      "titleEventKey": "mount-helens-eruption-flattened-landscape::1980",
+      "places": [
+        "washington"
+      ],
+      "namedHints": [
+        "mount",
+        "helens",
+        "eruption",
+        "flattened",
+        "landscape"
+      ],
+      "opening": "On May 18, 1980, Mount St. Helens erupted in Washington State, unleashing a catastrophic lateral blast that devastated the surrounding landscape and claimed the lives of 57 people [1].",
+      "contentChars": 13260
     },
     {
       "slug": "move-bombing-1985",
@@ -5721,60 +5746,6 @@
       "contentChars": 229
     },
     {
-      "slug": "eggnog-riot-west-point-1826",
-      "title": "The Eggnog Riot: When West Point Cadets Turned Christmas Into a Barracks Brawl",
-      "excerpt": "On Christmas 1826, alcohol-smuggling cadets at West Point assaulted officers, smashed barracks, and triggered courts-martial that expelled a tenth of the corps.",
-      "format": "full",
-      "source": "queue-full",
-      "eventYear": 1826,
-      "publishedAt": null,
-      "parentArticleSlug": null,
-      "editorialAngle": "Why Sylvanus Thayer’s liquor ban collided with Christmas eggnog tradition, how cadets smuggled whiskey across the Hudson, what happened in North Barracks before dawn, and how the 1827 courts-martial reshaped Academy discipline — including Jefferson Davis’s near-miss.",
-      "canonicalEventId": "eggnog-riot-west-point-1826",
-      "titleEventKey": "eggnog-riot-west-point-cadets-turned-christmas-barracks::1826",
-      "places": [
-        "west point"
-      ],
-      "namedHints": [
-        "eggnog",
-        "riot",
-        "west",
-        "point",
-        "cadets",
-        "turned",
-        "christmas",
-        "barracks",
-        "brawl"
-      ],
-      "opening": "On Christmas 1826, alcohol-smuggling cadets at West Point assaulted officers, smashed barracks, and triggered courts-martial that expelled a tenth of the corps. Why Sylvanus Thayer’s liquor ban collided with Christmas eggnog tradition, how cadets smuggled whiskey across the Hudson, what happened in North Barracks before dawn, and how the 1827 courts-martial reshaped Academy discipline — including Jefferson Davis’s near-miss.",
-      "contentChars": 513
-    },
-    {
-      "slug": "battle-of-the-bulge-1944",
-      "title": "The Battle of the Bulge: Hitler’s Last Gamble in the Frozen Ardennes",
-      "excerpt": "In December 1944, a surprise German offensive smashed through the Ardennes in bitter cold — and American units at Bastogne and elsewhere held the line.",
-      "format": "full",
-      "source": "queue-full",
-      "eventYear": 1944,
-      "publishedAt": null,
-      "parentArticleSlug": null,
-      "editorialAngle": "Why German planners chose the Ardennes, how weather grounded Allied air power, what Bastogne’s siege meant, and how the counterattack restored the front by January 1945.",
-      "canonicalEventId": "battle-of-the-bulge-1944",
-      "titleEventKey": "battle-bulge-hitler-last-gamble-frozen-ardennes::1944",
-      "places": [],
-      "namedHints": [
-        "battle",
-        "bulge",
-        "hitlers",
-        "last",
-        "gamble",
-        "frozen",
-        "ardennes"
-      ],
-      "opening": "In December 1944, a surprise German offensive smashed through the Ardennes in bitter cold — and American units at Bastogne and elsewhere held the line. Why German planners chose the Ardennes, how weather grounded Allied air power, what Bastogne’s siege meant, and how the counterattack restored the front by January 1945.",
-      "contentChars": 401
-    },
-    {
       "slug": "knickerbocker-theatre-collapse-1922",
       "title": "The Knickerbocker Theatre Collapse: When a Roof Full of Snow Killed 98 in Washington",
       "excerpt": "On January 28, 1922, the roof of Washington’s Knickerbocker Theatre failed under a record snow load during a silent-film showing — one of the capital’s deadliest disasters.",
@@ -5826,6 +5797,29 @@
       ],
       "opening": "Explore how the 1932 Winter Olympics in Lake Placid, New York, were influenced by the economic challenges of the Great Depression and the spirit of resilience. The significance of the games in boosting national morale during a time of economic hardship.",
       "contentChars": 318
+    },
+    {
+      "slug": "civil-rights-winter-1965",
+      "title": "Civil Rights Winter: Organizing for Change in 1965",
+      "excerpt": "Examine the lesser-known civil rights activities that took place during the winter of 1965, leading up to significant legislative changes.",
+      "format": "full",
+      "source": "queue-full",
+      "eventYear": 1965,
+      "publishedAt": null,
+      "parentArticleSlug": null,
+      "editorialAngle": "Highlight grassroots organizing efforts and federal responses during a critical period.",
+      "canonicalEventId": "civil-rights-winter::1965",
+      "titleEventKey": "civil-rights-winter-organizing-change::1965",
+      "places": [],
+      "namedHints": [
+        "civil",
+        "rights",
+        "winter",
+        "organizing",
+        "change"
+      ],
+      "opening": "Examine the lesser-known civil rights activities that took place during the winter of 1965, leading up to significant legislative changes. Highlight grassroots organizing efforts and federal responses during a critical period.",
+      "contentChars": 283
     },
     {
       "slug": "qr-eastland-stability",
@@ -5945,29 +5939,29 @@
       "contentChars": 251
     },
     {
-      "slug": "mount-st-helens-1980",
-      "title": "Mount St. Helens 1980: The Eruption That Flattened a Landscape",
-      "excerpt": "The volcano erupted on May 18, 1980 — killing dozens and blanketing the Northwest in ash. (Mount St Helens 1980)",
+      "slug": "battle-of-the-bulge-1944",
+      "title": "The Battle of the Bulge: Hitler’s Last Gamble in the Frozen Ardennes",
+      "excerpt": "In December 1944, a surprise German offensive smashed through the Ardennes in bitter cold — and American units at Bastogne and elsewhere held the line.",
       "format": "full",
       "source": "published",
-      "eventYear": 1980,
-      "publishedAt": "2026-12-06T18:37:44.378Z",
+      "eventYear": 1944,
+      "publishedAt": "2026-12-07T23:45:57.017Z",
       "parentArticleSlug": null,
       "editorialAngle": null,
-      "canonicalEventId": "mount-st-helens::1980",
-      "titleEventKey": "mount-helens-eruption-flattened-landscape::1980",
-      "places": [
-        "washington"
-      ],
+      "canonicalEventId": "battle-of-the-bulge-1944",
+      "titleEventKey": "battle-bulge-hitler-last-gamble-frozen-ardennes::1944",
+      "places": [],
       "namedHints": [
-        "mount",
-        "helens",
-        "eruption",
-        "flattened",
-        "landscape"
+        "battle",
+        "bulge",
+        "hitlers",
+        "last",
+        "gamble",
+        "frozen",
+        "ardennes"
       ],
-      "opening": "On May 18, 1980, Mount St. Helens erupted in Washington State, unleashing a catastrophic lateral blast that devastated the surrounding landscape and claimed the lives of 57 people [1].",
-      "contentChars": 13260
+      "opening": "The Battle of the Bulge: A Last Gamble in the Ardennes On December 16, 1944, the German military launched a surprise offensive through the Ardennes Forest, aiming to split the Allied forces and capture the vital port of Antwerp. This operation, known as the Battle of the Bulge, marked one of the last major German offensives of World War II [1].",
+      "contentChars": 12308
     }
   ]
 }
