@@ -7709,11 +7709,12 @@
       "imageSearchTerms": [
         "Hurricane Andrew Florida 1992"
       ],
-      "status": "pending",
-      "publishedSlug": null,
-      "publishedAt": null,
+      "status": "published",
+      "publishedSlug": "hurricane-andrew-1992",
+      "publishedAt": "2026-12-08T22:00:07.489Z",
       "eventYear": 1992,
-      "historicalEra": "modern-america"
+      "historicalEra": "modern-america",
+      "seasonalPick": false
     },
     {
       "id": "columbia-shuttle-disaster-2003",

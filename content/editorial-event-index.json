@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T23:48:17.887Z",
-  "publishedCount": 180,
-  "queueCount": 40,
+  "generatedAt": "2026-12-08T22:00:07.602Z",
+  "publishedCount": 181,
+  "queueCount": 39,
   "entries": [
     {
       "slug": "able-archer-83",
@@ -249,6 +249,31 @@
       ],
       "opening": "The Siege of the Alamo: A Closer Look at the 1836 Battle In February 1836, a small force of Texian defenders occupied the Alamo, a former Spanish mission in San Antonio, Texas. This group, numbering around 180 to 250 men, faced a much larger Mexican army led by General Antonio López de Santa Anna.",
       "contentChars": 11617
+    },
+    {
+      "slug": "battle-of-the-bulge-1944",
+      "title": "The Battle of the Bulge: Hitler’s Last Gamble in the Frozen Ardennes",
+      "excerpt": "In December 1944, a surprise German offensive smashed through the Ardennes in bitter cold — and American units at Bastogne and elsewhere held the line.",
+      "format": "full",
+      "source": "published",
+      "eventYear": 1944,
+      "publishedAt": "2026-12-07T23:45:57.017Z",
+      "parentArticleSlug": null,
+      "editorialAngle": null,
+      "canonicalEventId": "battle-of-the-bulge-1944",
+      "titleEventKey": "battle-bulge-hitler-last-gamble-frozen-ardennes::1944",
+      "places": [],
+      "namedHints": [
+        "battle",
+        "bulge",
+        "hitlers",
+        "last",
+        "gamble",
+        "frozen",
+        "ardennes"
+      ],
+      "opening": "The Battle of the Bulge: A Last Gamble in the Ardennes On December 16, 1944, the German military launched a surprise offensive through the Ardennes Forest, aiming to split the Allied forces and capture the vital port of Antwerp. This operation, known as the Battle of the Bulge, marked one of the last major German offensives of World War II [1].",
+      "contentChars": 12308
     },
     {
       "slug": "battle-of-trenton-1776",
@@ -5154,33 +5179,6 @@
       "contentChars": 301
     },
     {
-      "slug": "hurricane-andrew-1992",
-      "title": "Hurricane Andrew: The Storm That Rewrote Florida Building Codes",
-      "excerpt": "Andrew smashed South Florida in 1992 — exposing weak construction and forcing tougher codes.",
-      "format": "full",
-      "source": "queue-full",
-      "eventYear": 1992,
-      "publishedAt": null,
-      "parentArticleSlug": null,
-      "editorialAngle": "Category assessment debates, Homestead damage, FEMA response criticism, and how Florida’s building code changed afterward.",
-      "canonicalEventId": "hurricane-andrew::1992",
-      "titleEventKey": "hurricane-andrew-storm-rewrote-florida-building-codes::1992",
-      "places": [
-        "florida"
-      ],
-      "namedHints": [
-        "hurricane",
-        "andrew",
-        "storm",
-        "rewrote",
-        "florida",
-        "building",
-        "codes"
-      ],
-      "opening": "Andrew smashed South Florida in 1992 — exposing weak construction and forcing tougher codes. Category assessment debates, Homestead damage, FEMA response criticism, and how Florida’s building code changed afterward.",
-      "contentChars": 293
-    },
-    {
       "slug": "columbia-shuttle-disaster-2003",
       "title": "Columbia’s Last Flight: Foam, Heat Shields, and a Broken Shuttle",
       "excerpt": "Space Shuttle Columbia broke apart on reentry in 2003 — killing seven astronauts and grounding the fleet.",
@@ -5939,29 +5937,31 @@
       "contentChars": 251
     },
     {
-      "slug": "battle-of-the-bulge-1944",
-      "title": "The Battle of the Bulge: Hitler’s Last Gamble in the Frozen Ardennes",
-      "excerpt": "In December 1944, a surprise German offensive smashed through the Ardennes in bitter cold — and American units at Bastogne and elsewhere held the line.",
+      "slug": "hurricane-andrew-1992",
+      "title": "Hurricane Andrew: The Storm That Rewrote Florida Building Codes",
+      "excerpt": "Andrew smashed South Florida in 1992 — exposing weak construction and forcing tougher codes. (Hurricane Andrew 1992)",
       "format": "full",
       "source": "published",
-      "eventYear": 1944,
-      "publishedAt": "2026-12-07T23:45:57.017Z",
+      "eventYear": 1992,
+      "publishedAt": "2026-12-08T21:51:08.377Z",
       "parentArticleSlug": null,
       "editorialAngle": null,
-      "canonicalEventId": "battle-of-the-bulge-1944",
-      "titleEventKey": "battle-bulge-hitler-last-gamble-frozen-ardennes::1944",
-      "places": [],
-      "namedHints": [
-        "battle",
-        "bulge",
-        "hitlers",
-        "last",
-        "gamble",
-        "frozen",
-        "ardennes"
+      "canonicalEventId": "hurricane-andrew::1992",
+      "titleEventKey": "hurricane-andrew-storm-rewrote-florida-building-codes::1992",
+      "places": [
+        "florida"
       ],
-      "opening": "The Battle of the Bulge: A Last Gamble in the Ardennes On December 16, 1944, the German military launched a surprise offensive through the Ardennes Forest, aiming to split the Allied forces and capture the vital port of Antwerp. This operation, known as the Battle of the Bulge, marked one of the last major German offensives of World War II [1].",
-      "contentChars": 12308
+      "namedHints": [
+        "hurricane",
+        "andrew",
+        "storm",
+        "rewrote",
+        "florida",
+        "building",
+        "codes"
+      ],
+      "opening": "Hurricane Andrew's Devastation in South Florida, 1992 On August 24, 1992, Hurricane Andrew made landfall in South Florida, wreaking havoc primarily in the Homestead area. This Category 5 hurricane, one of the most powerful storms to hit the United States, caused catastrophic damage, particularly in Dade County.",
+      "contentChars": 12802
     }
   ]
 }
