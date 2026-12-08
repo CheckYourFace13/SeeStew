@@ -2833,6 +2833,210 @@
       ],
       "fullPending": 37,
       "qrPending": 5
+    },
+    {
+      "at": "2026-12-08T17:33:41.705Z",
+      "dryRun": false,
+      "discover": true,
+      "seasonal": [
+        {
+          "id": "christmas",
+          "daysUntilPeak": 17,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "new-years",
+          "daysUntilPeak": 24,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "fall-history",
+          "daysUntilPeak": -33,
+          "discoveryActive": false,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "mlk-day",
+          "daysUntilPeak": 41,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "winter-history",
+          "daysUntilPeak": 57,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "black-history-month",
+          "daysUntilPeak": 68,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": false
+        }
+      ],
+      "seededFull": 0,
+      "seededQr": 0,
+      "discoveredFull": [],
+      "discoveredQr": [],
+      "rejected": [
+        {
+          "id": "winter-ice-floods-1888",
+          "reasons": [
+            "source URL probe failed: https://www.weather.gov/media/epz/wxcalc/iceflood1888.pdf → HTTP 404; https://www.nyhistory.org/exhibitions/great-blizzard-1888 → HTTP 403; https://www.nps.gov/articles/1888-blizzard.htm → HTTP 404"
+          ]
+        },
+        {
+          "id": "new-york-city-blizzard-1888",
+          "reasons": [
+            "source URL probe failed: https://www.nysm.nysed.gov/research-collections/collections/1888-blizzard → fetch failed; https://www.weather.gov/okx/1888blizzard → HTTP 404; https://www.loc.gov/item/ihas.200035413/ → HTTP 403"
+          ]
+        },
+        {
+          "id": "winter-military-campaigns-1776",
+          "reasons": [
+            "source URL probe failed: https://www.nps.gov/vafo/learn/historyculture/washington-crossing-the-delaware.htm → HTTP 404; https://www.loc.gov/item/2002711665/ → HTTP 403; https://www.battlefields.org/learn/articles/battle-trenton → HTTP 404; https://www.mc3.edu/learn/academic-resources/library/research/washington-crossing → HTTP 404"
+          ]
+        },
+        {
+          "id": "civil-rights-winter-1960s",
+          "reasons": [
+            "source URL probe failed: https://www.civilrightsmuseum.org/sit-ins → HTTP 404; https://library.uncg.edu/dp/crg/sitins/ → HTTP 404; https://www.nps.gov/articles/sit-ins.htm → HTTP 404; https://www.historians.org/publications-and-directories/perspectives-on-history/december-2010/the-impact-of-winter-sit-ins-on-civil-rights → HTTP 403"
+          ]
+        },
+        {
+          "id": "christmas-truce-1914",
+          "reasons": [
+            "source URL probe failed: https://www.iwm.org.uk/history/the-christmas-truce-of-1914 → HTTP 403; https://www.bbc.co.uk/history/worldwars/wwone/christmas_truce_01.shtml → HTTP 404; https://www.nationalarchives.gov.uk/pathways/firstworldwar/understanding/ww1_christmas_truce.htm → HTTP 404; https://www.pbs.org/wgbh/americanexperience/features/truce-christmas-story-trenches/ → HTTP 404"
+          ]
+        },
+        {
+          "id": "winter-olympics-1932",
+          "reasons": [
+            "id already in queue: winter-olympics-1932"
+          ]
+        },
+        {
+          "id": "african-american-christmas-1865",
+          "reasons": [
+            "source URL probe failed: https://nmaahc.si.edu/explore/stories/collection/christmas-post-civil-war-era → HTTP 403; https://www.virginia.edu/holidays/african-american-christmas-1865 → HTTP 404; https://www.historians.org/publications-and-directories/perspectives-on-history/december-2015/the-significance-of-christmas-for-african-americans-in-1865 → HTTP 403"
+          ]
+        },
+        {
+          "id": "qr-001",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-002",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-003",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-004",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-005",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        }
+      ],
+      "fullPending": 35,
+      "qrPending": 5
     }
   ]
 }
