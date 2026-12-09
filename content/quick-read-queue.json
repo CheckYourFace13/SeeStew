@@ -859,11 +859,14 @@
       "imageSearchTerms": [
         "Hugh Thompson My Lai"
       ],
-      "status": "pending",
+      "status": "published",
       "format": "quick-read",
       "eventYear": 1968,
       "historicalEra": "postwar-cold-war",
-      "canonicalEventId": "my-lai-thompson::1968"
+      "canonicalEventId": "my-lai-thompson::1968",
+      "publishedSlug": "qr-my-lai-helicopter",
+      "publishedAt": "2026-12-09T00:34:18.009Z",
+      "seasonalPick": true
     },
     {
       "id": "qr-black-tom-liberty",

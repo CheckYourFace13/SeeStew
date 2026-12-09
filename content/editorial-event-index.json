@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T22:00:07.602Z",
-  "publishedCount": 181,
-  "queueCount": 39,
+  "generatedAt": "2026-12-09T00:34:18.113Z",
+  "publishedCount": 182,
+  "queueCount": 38,
   "entries": [
     {
       "slug": "able-archer-83",
@@ -1805,6 +1805,33 @@
       ],
       "opening": "The Homestead Strike of 1892: A Clash on the Monongahela In the summer of 1892, a violent confrontation erupted at the Carnegie Steel Company's Homestead plant in Pennsylvania. This conflict, known as the Homestead Strike, marked a significant moment in U.S.",
       "contentChars": 12624
+    },
+    {
+      "slug": "hurricane-andrew-1992",
+      "title": "Hurricane Andrew: The Storm That Rewrote Florida Building Codes",
+      "excerpt": "Andrew smashed South Florida in 1992 — exposing weak construction and forcing tougher codes. (Hurricane Andrew 1992)",
+      "format": "full",
+      "source": "published",
+      "eventYear": 1992,
+      "publishedAt": "2026-12-08T21:51:08.377Z",
+      "parentArticleSlug": null,
+      "editorialAngle": null,
+      "canonicalEventId": "hurricane-andrew::1992",
+      "titleEventKey": "hurricane-andrew-storm-rewrote-florida-building-codes::1992",
+      "places": [
+        "florida"
+      ],
+      "namedHints": [
+        "hurricane",
+        "andrew",
+        "storm",
+        "rewrote",
+        "florida",
+        "building",
+        "codes"
+      ],
+      "opening": "Hurricane Andrew's Devastation in South Florida, 1992 On August 24, 1992, Hurricane Andrew made landfall in South Florida, wreaking havoc primarily in the Homestead area. This Category 5 hurricane, one of the most powerful storms to hit the United States, caused catastrophic damage, particularly in Dade County.",
+      "contentChars": 12802
     },
     {
       "slug": "hurricane-katrina-2005",
@@ -5843,28 +5870,6 @@
       "contentChars": 240
     },
     {
-      "slug": "qr-my-lai-helicopter",
-      "title": "The Helicopter Crew That Interrupted My Lai",
-      "excerpt": "Warrant Officer Hugh Thompson landed between soldiers and civilians at My Lai — and ordered his crew to protect survivors.",
-      "format": "quick-read",
-      "source": "queue-quick-read",
-      "eventYear": 1968,
-      "publishedAt": null,
-      "parentArticleSlug": "my-lai-massacre-1968",
-      "editorialAngle": "Hugh Thompson helicopter intervention at My Lai",
-      "canonicalEventId": "my-lai-thompson::1968",
-      "titleEventKey": "helicopter-crew-interrupted-lai::1968",
-      "places": [],
-      "namedHints": [
-        "helicopter",
-        "crew",
-        "interrupted",
-        "lai"
-      ],
-      "opening": "Warrant Officer Hugh Thompson landed between soldiers and civilians at My Lai — and ordered his crew to protect survivors. Thompson’s intervention only — not the full massacre investigation.",
-      "contentChars": 242
-    },
-    {
       "slug": "qr-black-tom-liberty",
       "title": "Black Tom’s Blast That Scarred the Statue of Liberty",
       "excerpt": "The 1916 Black Tom munitions explosion damaged the Statue of Liberty’s skirt and closed her torch to visitors.",
@@ -5937,31 +5942,26 @@
       "contentChars": 251
     },
     {
-      "slug": "hurricane-andrew-1992",
-      "title": "Hurricane Andrew: The Storm That Rewrote Florida Building Codes",
-      "excerpt": "Andrew smashed South Florida in 1992 — exposing weak construction and forcing tougher codes. (Hurricane Andrew 1992)",
-      "format": "full",
+      "slug": "qr-my-lai-helicopter",
+      "title": "The Helicopter Crew That Interrupted My Lai",
+      "excerpt": "Warrant Officer Hugh Thompson landed between soldiers and civilians at My Lai — and ordered his crew to protect survivors. (Hugh Thompson My Lai)",
+      "format": "quick-read",
       "source": "published",
-      "eventYear": 1992,
-      "publishedAt": "2026-12-08T21:51:08.377Z",
-      "parentArticleSlug": null,
-      "editorialAngle": null,
-      "canonicalEventId": "hurricane-andrew::1992",
-      "titleEventKey": "hurricane-andrew-storm-rewrote-florida-building-codes::1992",
-      "places": [
-        "florida"
-      ],
+      "eventYear": 1968,
+      "publishedAt": "2026-12-09T00:34:18.009Z",
+      "parentArticleSlug": "my-lai-massacre-1968",
+      "editorialAngle": "Hugh Thompson helicopter intervention at My Lai",
+      "canonicalEventId": "my-lai-thompson::1968",
+      "titleEventKey": "helicopter-crew-interrupted-lai::1968",
+      "places": [],
       "namedHints": [
-        "hurricane",
-        "andrew",
-        "storm",
-        "rewrote",
-        "florida",
-        "building",
-        "codes"
+        "helicopter",
+        "crew",
+        "interrupted",
+        "lai"
       ],
-      "opening": "Hurricane Andrew's Devastation in South Florida, 1992 On August 24, 1992, Hurricane Andrew made landfall in South Florida, wreaking havoc primarily in the Homestead area. This Category 5 hurricane, one of the most powerful storms to hit the United States, caused catastrophic damage, particularly in Dade County.",
-      "contentChars": 12802
+      "opening": "On March 16, 1968, Warrant Officer Hugh Thompson landed his helicopter in the midst of the My Lai massacre, a horrific event during the Vietnam War where American soldiers killed between 347 and 504 unarmed South Vietnamese civilians [1]. Thompson, along with his crew, witnessed the chaos unfolding below and made a critical decision that would set him apart from many of his fellow soldiers.",
+      "contentChars": 2370
     }
   ]
 }

@@ -1,0 +1,45 @@
+{
+  "slug": "qr-my-lai-helicopter",
+  "title": "The Helicopter Crew That Interrupted My Lai",
+  "excerpt": "Warrant Officer Hugh Thompson landed between soldiers and civilians at My Lai — and ordered his crew to protect survivors. (Hugh Thompson My Lai)",
+  "seoTitle": "Hugh Thompson My Lai",
+  "seoDescription": "Warrant Officer Hugh Thompson landed between soldiers and civilians at My Lai — and ordered his crew to protect survivors. (Hugh Thompson My Lai)",
+  "readMinutes": 2,
+  "category": "Military",
+  "format": "quick-read",
+  "eventYear": 1968,
+  "historicalEra": "postwar-cold-war",
+  "parentArticleSlug": "my-lai-massacre-1968",
+  "editorialAngle": "Hugh Thompson helicopter intervention at My Lai",
+  "canonicalEventId": "my-lai-thompson::1968",
+  "relatedArticleSlugs": [
+    "my-lai-massacre-1968"
+  ],
+  "content": "On March 16, 1968, Warrant Officer Hugh Thompson landed his helicopter in the midst of the My Lai massacre, a horrific event during the Vietnam War where American soldiers killed between 347 and 504 unarmed South Vietnamese civilians [1]. Thompson, along with his crew, witnessed the chaos unfolding below and made a critical decision that would set him apart from many of his fellow soldiers. He chose to intervene, landing his helicopter between the soldiers and the remaining civilians, effectively creating a barrier to protect those who were still alive.\n\nThompson's actions were not just brave; they were unprecedented. As he landed, he ordered his crew to aim their weapons at the American soldiers, asserting that they would shoot if the killing continued [2]. This moment of defiance was not only a personal risk for Thompson but also a significant moral stand against the atrocities being committed. He later reported the events to his superiors, detailing the massacre and urging for accountability. However, his actions were met with mixed reactions; while some praised his courage, others viewed him with suspicion and disdain for challenging the military's conduct [3].\n\nThe My Lai incident was part of a broader pattern of violence and human rights abuses during the Vietnam War, with many soldiers feeling the pressure of combat and the dehumanization of the enemy. Thompson's intervention highlighted the moral complexities faced by soldiers in such environments. His decision to protect the civilians was a stark contrast to the orders given to many troops, who were encouraged to view the Vietnamese as the enemy, regardless of their civilian status.\n\nIn the aftermath of the massacre, Thompson's testimony played a crucial role in bringing attention to the war crimes committed during the Vietnam War. His actions were eventually recognized, and he received several awards for his bravery, including the Soldier's Medal and the Distinguished Flying Cross. Despite this recognition, it took years for the military and the public to fully acknowledge the significance of his intervention and the moral courage it represented.\n\nThompson's stand at My Lai serves as a powerful reminder of the importance of individual conscience in the face of systemic wrongdoing, illustrating that even in the darkest moments of war, there can be acts of profound humanity.\n\n## Sources\n\n1. My Lai — *U.S. Army Center of Military History*. [Link](https://history.army.mil/)\n2. Vietnam War crimes investigations — *National Archives*. [Link](https://www.archives.gov/research/military/vietnam-war)\n3. My Lai — *Library of Congress*. [Link](https://www.loc.gov/)",
+  "references": [
+    {
+      "title": "My Lai",
+      "publisher": "U.S. Army Center of Military History",
+      "url": "https://history.army.mil/"
+    },
+    {
+      "title": "Vietnam War crimes investigations",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/research/military/vietnam-war"
+    },
+    {
+      "title": "My Lai",
+      "publisher": "Library of Congress",
+      "url": "https://www.loc.gov/"
+    }
+  ],
+  "image": {
+    "card": "/stories/qr-my-lai-helicopter/card.jpg",
+    "hero": "/stories/qr-my-lai-helicopter/card.jpg",
+    "alt": "The Helicopter Crew That Interrupted My Lai",
+    "credit": "Library of Congress",
+    "sourcePageUrl": "https://www.loc.gov/item/2020718773/"
+  },
+  "relatedVideoId": null,
+  "createdAt": "2026-12-09T00:34:18.009Z"
+}
