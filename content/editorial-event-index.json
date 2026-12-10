@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T00:34:18.113Z",
-  "publishedCount": 182,
-  "queueCount": 38,
+  "generatedAt": "2026-12-10T00:49:39.562Z",
+  "publishedCount": 183,
+  "queueCount": 37,
   "entries": [
     {
       "slug": "able-archer-83",
@@ -3581,6 +3581,28 @@
       "contentChars": 2284
     },
     {
+      "slug": "qr-my-lai-helicopter",
+      "title": "The Helicopter Crew That Interrupted My Lai",
+      "excerpt": "Warrant Officer Hugh Thompson landed between soldiers and civilians at My Lai — and ordered his crew to protect survivors. (Hugh Thompson My Lai)",
+      "format": "quick-read",
+      "source": "published",
+      "eventYear": 1968,
+      "publishedAt": "2026-12-09T00:34:18.009Z",
+      "parentArticleSlug": "my-lai-massacre-1968",
+      "editorialAngle": "Hugh Thompson helicopter intervention at My Lai",
+      "canonicalEventId": "my-lai-thompson::1968",
+      "titleEventKey": "helicopter-crew-interrupted-lai::1968",
+      "places": [],
+      "namedHints": [
+        "helicopter",
+        "crew",
+        "interrupted",
+        "lai"
+      ],
+      "opening": "On March 16, 1968, Warrant Officer Hugh Thompson landed his helicopter in the midst of the My Lai massacre, a horrific event during the Vietnam War where American soldiers killed between 347 and 504 unarmed South Vietnamese civilians [1]. Thompson, along with his crew, witnessed the chaos unfolding below and made a critical decision that would set him apart from many of his fellow soldiers.",
+      "contentChars": 2370
+    },
+    {
       "slug": "qr-palomares-missing-bomb",
       "title": "The Palomares Bomb That Hid Underwater for Months",
       "excerpt": "After a midair collision over Spain, one U.S. hydrogen bomb stayed lost at sea until a Navy search recovered it. (Palomares missing bomb)",
@@ -5771,34 +5793,6 @@
       "contentChars": 229
     },
     {
-      "slug": "knickerbocker-theatre-collapse-1922",
-      "title": "The Knickerbocker Theatre Collapse: When a Roof Full of Snow Killed 98 in Washington",
-      "excerpt": "On January 28, 1922, the roof of Washington’s Knickerbocker Theatre failed under a record snow load during a silent-film showing — one of the capital’s deadliest disasters.",
-      "format": "full",
-      "source": "queue-full",
-      "eventYear": 1922,
-      "publishedAt": null,
-      "parentArticleSlug": null,
-      "editorialAngle": "How the Knickerbocker Storm loaded the roof, why the steel-and-concrete design failed, how rescue and identification unfolded, and what building-code changes followed in the District.",
-      "canonicalEventId": "knickerbocker-theatre-collapse-1922",
-      "titleEventKey": "knickerbocker-theatre-collapse-roof-full-snow-killed-washington::1922",
-      "places": [
-        "washington"
-      ],
-      "namedHints": [
-        "knickerbocker",
-        "theatre",
-        "collapse",
-        "roof",
-        "full",
-        "snow",
-        "killed",
-        "washington"
-      ],
-      "opening": "On January 28, 1922, the roof of Washington’s Knickerbocker Theatre failed under a record snow load during a silent-film showing — one of the capital’s deadliest disasters. How the Knickerbocker Storm loaded the roof, why the steel-and-concrete design failed, how rescue and identification unfolded, and what building-code changes followed in the District.",
-      "contentChars": 451
-    },
-    {
       "slug": "winter-olympics-1932",
       "title": "The 1932 Winter Olympics: A Reflection of the Great Depression",
       "excerpt": "Explore how the 1932 Winter Olympics in Lake Placid, New York, were influenced by the economic challenges of the Great Depression and the spirit of resilience.",
@@ -5942,26 +5936,32 @@
       "contentChars": 251
     },
     {
-      "slug": "qr-my-lai-helicopter",
-      "title": "The Helicopter Crew That Interrupted My Lai",
-      "excerpt": "Warrant Officer Hugh Thompson landed between soldiers and civilians at My Lai — and ordered his crew to protect survivors. (Hugh Thompson My Lai)",
-      "format": "quick-read",
+      "slug": "knickerbocker-theatre-collapse-1922",
+      "title": "The Knickerbocker Theatre Collapse: When a Roof Full of Snow Killed 98 in Washington",
+      "excerpt": "On January 28, 1922, the roof of Washington’s Knickerbocker Theatre failed under a record snow load during a silent-film showing — one of the capital’s deadl...",
+      "format": "full",
       "source": "published",
-      "eventYear": 1968,
-      "publishedAt": "2026-12-09T00:34:18.009Z",
-      "parentArticleSlug": "my-lai-massacre-1968",
-      "editorialAngle": "Hugh Thompson helicopter intervention at My Lai",
-      "canonicalEventId": "my-lai-thompson::1968",
-      "titleEventKey": "helicopter-crew-interrupted-lai::1968",
-      "places": [],
-      "namedHints": [
-        "helicopter",
-        "crew",
-        "interrupted",
-        "lai"
+      "eventYear": 1922,
+      "publishedAt": "2026-12-10T00:42:12.879Z",
+      "parentArticleSlug": null,
+      "editorialAngle": null,
+      "canonicalEventId": "knickerbocker-theatre-collapse-1922",
+      "titleEventKey": "knickerbocker-theatre-collapse-roof-full-snow-killed-washington::1922",
+      "places": [
+        "washington"
       ],
-      "opening": "On March 16, 1968, Warrant Officer Hugh Thompson landed his helicopter in the midst of the My Lai massacre, a horrific event during the Vietnam War where American soldiers killed between 347 and 504 unarmed South Vietnamese civilians [1]. Thompson, along with his crew, witnessed the chaos unfolding below and made a critical decision that would set him apart from many of his fellow soldiers.",
-      "contentChars": 2370
+      "namedHints": [
+        "knickerbocker",
+        "theatre",
+        "collapse",
+        "roof",
+        "full",
+        "snow",
+        "killed",
+        "washington"
+      ],
+      "opening": "On January 28, 1922, the Knickerbocker Theatre in Washington, D.C., became the site of one of the deadliest disasters in the city's history. As patrons gathered to watch a silent film, the roof of the theatre collapsed under the weight of an unprecedented snow load.",
+      "contentChars": 12072
     }
   ]
 }

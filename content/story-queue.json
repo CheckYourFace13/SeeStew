@@ -9130,13 +9130,14 @@
       "imageSearchTerms": [
         "Knickerbocker Theatre collapse snow 1922"
       ],
-      "status": "pending",
-      "publishedSlug": null,
-      "publishedAt": null,
+      "status": "published",
+      "publishedSlug": "knickerbocker-theatre-collapse-1922",
+      "publishedAt": "2026-12-10T00:49:39.418Z",
       "seasonal": true,
       "eventYear": 1922,
       "historicalEra": "twenties-depression",
-      "canonicalEventId": "knickerbocker-theatre-collapse-1922"
+      "canonicalEventId": "knickerbocker-theatre-collapse-1922",
+      "seasonalPick": true
     },
     {
       "id": "winter-olympics-1932",
