@@ -3246,6 +3246,211 @@
       ],
       "fullPending": 34,
       "qrPending": 4
+    },
+    {
+      "at": "2026-12-10T21:50:24.106Z",
+      "dryRun": false,
+      "discover": true,
+      "seasonal": [
+        {
+          "id": "christmas",
+          "daysUntilPeak": 15,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "new-years",
+          "daysUntilPeak": 22,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "fall-history",
+          "daysUntilPeak": -35,
+          "discoveryActive": false,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "mlk-day",
+          "daysUntilPeak": 39,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "winter-history",
+          "daysUntilPeak": 55,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "black-history-month",
+          "daysUntilPeak": 66,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": false
+        }
+      ],
+      "seededFull": 0,
+      "seededQr": 0,
+      "discoveredFull": [],
+      "discoveredQr": [],
+      "rejected": [
+        {
+          "id": "winter-war-disasters",
+          "reasons": [
+            "source URL probe failed: https://www.weather.gov/okx/Blizzard1888 → HTTP 404; https://www.weather.gov/box/1978Blizzard → HTTP 404; https://www.cdc.gov/disasters/winter/index.html → HTTP 404; https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=1001&context=geosciencefacpub → HTTP 403"
+          ]
+        },
+        {
+          "id": "new-york-city-blizzard-1888",
+          "reasons": [
+            "source URL probe failed: https://www.weather.gov/okx/Blizzard1888 → HTTP 404; https://www.nyhistory.org/exhibitions/great-blizzard-1888 → HTTP 403; https://www.nytimes.com/1888/03/14/archives/the-great-blizzard.html → HTTP 403"
+          ]
+        },
+        {
+          "id": "civil-rights-winter-organizing",
+          "reasons": [
+            "source URL probe failed: https://www.loc.gov/exhibits/civil-rights-act/civil-rights-movement.html → HTTP 404; https://www.nps.gov/subjects/civilrights/timeline.htm → HTTP 404; https://www.usc.edu/dept/pubrel/trojan_family/archives/winter_organizing.html → HTTP 404; https://www.historians.org/publications-and-directories/perspectives-on-history/december-2010/the-cold-winter-of-1960-civil-rights-activism → HTTP 403"
+          ]
+        },
+        {
+          "id": "the-west-point-eggnog-riot",
+          "reasons": [
+            "source URL probe failed: https://www.westpoint.edu/museum/eggnog-riot → HTTP 403; https://www.usma.edu/academics/SitePages/eggnog-riot.aspx → HTTP 403; https://www.nytimes.com/2009/12/20/us/20eggnog.html → HTTP 403"
+          ]
+        },
+        {
+          "id": "the-1918-epidemic-in-america",
+          "reasons": [
+            "source URL probe failed: https://www.cdc.gov/flu/pandemic-resources/1918-pandemic.html → HTTP 404; https://www.archives.gov/exhibits/influenza-1918 → HTTP 404; https://ajph.aphapublications.org/doi/10.2105/AJPH.2020.306030 → HTTP 403"
+          ]
+        },
+        {
+          "id": "the-1936-drought",
+          "reasons": [
+            "source URL probe failed: https://www.ncdc.noaa.gov/news/drought-1936 → This operation was aborted; https://www.nps.gov/articles/dust-bowl.htm → HTTP 404; https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=1002&context=geosciencefacpub → HTTP 403"
+          ]
+        },
+        {
+          "id": "the-1940s-urban-renewal",
+          "reasons": [
+            "source URL probe failed: https://www.hud.gov/program_offices/comm_planning/affordablehousing/urbanrenewal → HTTP 404; https://www.archives.gov/exhibits/urban-renewal-1940s → HTTP 404; https://www.planning.org/publications/report/urbanrenewal/ → HTTP 404; https://www.gsd.harvard.edu/urban-renewal-1940s/ → HTTP 404"
+          ]
+        },
+        {
+          "id": "qr-001",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-002",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined",
+            "parent not published: battle-of-bulge-1944"
+          ]
+        },
+        {
+          "id": "qr-003",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-004",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-005",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        }
+      ],
+      "fullPending": 33,
+      "qrPending": 4
     }
   ]
 }
