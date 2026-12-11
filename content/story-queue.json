@@ -7757,11 +7757,12 @@
       "imageSearchTerms": [
         "Space Shuttle Columbia disaster 2003"
       ],
-      "status": "pending",
-      "publishedSlug": null,
-      "publishedAt": null,
+      "status": "published",
+      "publishedSlug": "columbia-shuttle-disaster-2003",
+      "publishedAt": "2026-12-11T03:15:50.760Z",
       "eventYear": 2003,
-      "historicalEra": "modern-america"
+      "historicalEra": "modern-america",
+      "seasonalPick": false
     },
     {
       "id": "french-connection-heroin-bust",

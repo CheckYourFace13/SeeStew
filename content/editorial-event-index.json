@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T00:49:39.562Z",
-  "publishedCount": 183,
-  "queueCount": 37,
+  "generatedAt": "2026-12-11T03:15:50.906Z",
+  "publishedCount": 184,
+  "queueCount": 36,
   "entries": [
     {
       "slug": "able-archer-83",
@@ -2113,6 +2113,34 @@
       ],
       "opening": "The Kingsland Explosion: A 1917 Munitions Plant Fire in New Jersey On the night of July 30, 1917, a catastrophic explosion rocked the Kingsland munitions plant in New Jersey. The facility, operated by the E.",
       "contentChars": 10535
+    },
+    {
+      "slug": "knickerbocker-theatre-collapse-1922",
+      "title": "The Knickerbocker Theatre Collapse: When a Roof Full of Snow Killed 98 in Washington",
+      "excerpt": "On January 28, 1922, the roof of Washington’s Knickerbocker Theatre failed under a record snow load during a silent-film showing — one of the capital’s deadl...",
+      "format": "full",
+      "source": "published",
+      "eventYear": 1922,
+      "publishedAt": "2026-12-10T00:42:12.879Z",
+      "parentArticleSlug": null,
+      "editorialAngle": null,
+      "canonicalEventId": "knickerbocker-theatre-collapse-1922",
+      "titleEventKey": "knickerbocker-theatre-collapse-roof-full-snow-killed-washington::1922",
+      "places": [
+        "washington"
+      ],
+      "namedHints": [
+        "knickerbocker",
+        "theatre",
+        "collapse",
+        "roof",
+        "full",
+        "snow",
+        "killed",
+        "washington"
+      ],
+      "opening": "On January 28, 1922, the Knickerbocker Theatre in Washington, D.C., became the site of one of the deadliest disasters in the city's history. As patrons gathered to watch a silent film, the roof of the theatre collapsed under the weight of an unprecedented snow load.",
+      "contentChars": 12072
     },
     {
       "slug": "lake-peigneur-1980",
@@ -5228,32 +5256,6 @@
       "contentChars": 301
     },
     {
-      "slug": "columbia-shuttle-disaster-2003",
-      "title": "Columbia’s Last Flight: Foam, Heat Shields, and a Broken Shuttle",
-      "excerpt": "Space Shuttle Columbia broke apart on reentry in 2003 — killing seven astronauts and grounding the fleet.",
-      "format": "full",
-      "source": "queue-full",
-      "eventYear": 2003,
-      "publishedAt": null,
-      "parentArticleSlug": null,
-      "editorialAngle": "Foam strike on ascent, what engineers knew mid-mission, the CAIB findings, and how NASA returned to flight.",
-      "canonicalEventId": "columbia-shuttle-disaster::2003",
-      "titleEventKey": "columbia-last-flight-foam-heat-shields-broken-shuttle::2003",
-      "places": [],
-      "namedHints": [
-        "columbias",
-        "last",
-        "flight",
-        "foam",
-        "heat",
-        "shields",
-        "broken",
-        "shuttle"
-      ],
-      "opening": "Space Shuttle Columbia broke apart on reentry in 2003 — killing seven astronauts and grounding the fleet. Foam strike on ascent, what engineers knew mid-mission, the CAIB findings, and how NASA returned to flight.",
-      "contentChars": 271
-    },
-    {
       "slug": "french-connection-heroin-bust",
       "title": "The French Connection: How a Heroin Pipeline Was Broken in New York",
       "excerpt": "NYPD and federal agents dismantled a Marseille-to-New York heroin route — a case later mythologized on film.",
@@ -5936,32 +5938,33 @@
       "contentChars": 251
     },
     {
-      "slug": "knickerbocker-theatre-collapse-1922",
-      "title": "The Knickerbocker Theatre Collapse: When a Roof Full of Snow Killed 98 in Washington",
-      "excerpt": "On January 28, 1922, the roof of Washington’s Knickerbocker Theatre failed under a record snow load during a silent-film showing — one of the capital’s deadl...",
+      "slug": "columbia-shuttle-disaster-2003",
+      "title": "Columbia’s Last Flight: Foam, Heat Shields, and a Broken Shuttle",
+      "excerpt": "Space Shuttle Columbia broke apart on reentry in 2003 — killing seven astronauts and grounding the fleet. (Columbia disaster 2003)",
       "format": "full",
       "source": "published",
-      "eventYear": 1922,
-      "publishedAt": "2026-12-10T00:42:12.879Z",
+      "eventYear": 2003,
+      "publishedAt": "2026-12-11T03:08:24.269Z",
       "parentArticleSlug": null,
       "editorialAngle": null,
-      "canonicalEventId": "knickerbocker-theatre-collapse-1922",
-      "titleEventKey": "knickerbocker-theatre-collapse-roof-full-snow-killed-washington::1922",
+      "canonicalEventId": "columbia-shuttle-disaster::2003",
+      "titleEventKey": "columbia-last-flight-foam-heat-shields-broken-shuttle::2003",
       "places": [
-        "washington"
+        "texas",
+        "florida"
       ],
       "namedHints": [
-        "knickerbocker",
-        "theatre",
-        "collapse",
-        "roof",
-        "full",
-        "snow",
-        "killed",
-        "washington"
+        "columbias",
+        "last",
+        "flight",
+        "foam",
+        "heat",
+        "shields",
+        "broken",
+        "shuttle"
       ],
-      "opening": "On January 28, 1922, the Knickerbocker Theatre in Washington, D.C., became the site of one of the deadliest disasters in the city's history. As patrons gathered to watch a silent film, the roof of the theatre collapsed under the weight of an unprecedented snow load.",
-      "contentChars": 12072
+      "opening": "The Tragic Columbia Disaster of 2003 On February 1, 2003, the Space Shuttle Columbia disintegrated upon reentry over Texas, killing all seven astronauts on board. This catastrophic event marked a significant turning point in NASA's space program, leading to a suspension of shuttle flights and a comprehensive investigation into the causes of the disaster.",
+      "contentChars": 9913
     }
   ]
 }
