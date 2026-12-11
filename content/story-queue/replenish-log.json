@@ -3451,6 +3451,190 @@
       ],
       "fullPending": 33,
       "qrPending": 4
+    },
+    {
+      "at": "2026-12-11T22:46:29.385Z",
+      "dryRun": false,
+      "discover": true,
+      "seasonal": [
+        {
+          "id": "christmas",
+          "daysUntilPeak": 14,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "new-years",
+          "daysUntilPeak": 21,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "fall-history",
+          "daysUntilPeak": -36,
+          "discoveryActive": false,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "mlk-day",
+          "daysUntilPeak": 38,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "winter-history",
+          "daysUntilPeak": 54,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "black-history-month",
+          "daysUntilPeak": 65,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": false
+        }
+      ],
+      "seededFull": 0,
+      "seededQr": 0,
+      "discoveredFull": [],
+      "discoveredQr": [],
+      "rejected": [
+        {
+          "id": "great-blizzard-1888",
+          "reasons": [
+            "source URL probe failed: https://www.weather.gov/okx/BlizzardOf1888 → HTTP 404; https://www.nyhistory.org/exhibitions/great-blizzard-1888 → HTTP 403; https://www.nps.gov/articles/great-blizzard-of-1888.htm → HTTP 404"
+          ]
+        },
+        {
+          "id": "winter-war-1776",
+          "reasons": [
+            "source URL probe failed: https://www.loc.gov/exhibits/american-revolution/ → HTTP 404; https://www.archives.gov/exhibits/american_originals/winter.html → HTTP 404; https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/the-winter-of-1776-1777/ → HTTP 403"
+          ]
+        },
+        {
+          "id": "chicago-heat-wave-1995",
+          "reasons": [
+            "source URL probe failed: https://www.weather.gov/ilx/1995heatwave → HTTP 404; https://www.cdc.gov/disasters/extremeheat/heatwave.html → HTTP 404; https://www.uic.edu/classes/arch/arch590/heatwave.htm → fetch failed"
+          ]
+        },
+        {
+          "id": "winter-olympics-1932",
+          "reasons": [
+            "id already in queue: winter-olympics-1932"
+          ]
+        },
+        {
+          "id": "civil-rights-winter-1965",
+          "reasons": [
+            "id already in queue: civil-rights-winter-1965"
+          ]
+        },
+        {
+          "id": "the-egg-nog-riot-1826",
+          "reasons": [
+            "source URL probe failed: https://www.westpoint.edu/academics/egg-nog-riot → HTTP 403; https://www.westpointaog.org/eggnog-riot → HTTP 404; https://www.nyhistoryreview.com/eggnog-riot-1826 → fetch failed"
+          ]
+        },
+        {
+          "id": "boston-ice-storm-1888",
+          "reasons": [
+            "source URL probe failed: https://www.weather.gov/box/ice_storm_1888 → HTTP 404; https://www.bpl.org/ice-storm-1888 → HTTP 404; https://www.archives.harvard.edu/ice-storm-1888 → fetch failed; https://www.masshist.org/ice-storm-1888 → HTTP 404"
+          ]
+        },
+        {
+          "id": "qr-001",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-002",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-003",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-004",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-005",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        }
+      ],
+      "fullPending": 32,
+      "qrPending": 3
     }
   ]
 }
