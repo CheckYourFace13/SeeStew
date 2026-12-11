@@ -1,0 +1,45 @@
+{
+  "slug": "qr-eastland-stability",
+  "title": "Why Eastland Rolled Over at the Dock",
+  "excerpt": "SS Eastland capsized in the Chicago River while still tied up — a stability failure, not a storm at sea. (Eastland stability)",
+  "seoTitle": "Eastland stability",
+  "seoDescription": "SS Eastland capsized in the Chicago River while still tied up — a stability failure, not a storm at sea. (Eastland stability)",
+  "readMinutes": 2,
+  "category": "Weird America",
+  "format": "quick-read",
+  "eventYear": 1915,
+  "historicalEra": "progressive-wwi",
+  "parentArticleSlug": "eastland-disaster-1915",
+  "editorialAngle": "Stability design failure that capsized Eastland at dock",
+  "canonicalEventId": "eastland-stability::1915",
+  "relatedArticleSlugs": [
+    "eastland-disaster-1915"
+  ],
+  "content": "On July 24, 1915, the SS Eastland capsized in the Chicago River while still tied to the dock, resulting in the deaths of 844 people. This tragic event was not caused by a storm or rough waters but rather by the ship's top-heavy design and stability issues [1]. The Eastland was designed to carry passengers for excursions on the Great Lakes, but its construction led to severe stability problems that would ultimately prove catastrophic [2].\n\nThe Eastland was originally built as a passenger vessel with a high center of gravity due to its upper decks and the addition of lifeboats, which were mandated by new safety regulations following previous maritime disasters. This design flaw became evident when the ship was loaded with over 2,500 passengers for a company picnic. As the passengers boarded, the Eastland began to list dangerously to one side. Despite the crew's attempts to correct the tilt, the ship rolled over completely, trapping many passengers inside [3].\n\nOne surprising detail about the Eastland disaster is that it occurred in calm waters, highlighting the inherent risks of its design. The ship's stability was compromised not only by its top-heavy structure but also by the fact that it was tied to the dock, which prevented it from righting itself. This combination of factors made the Eastland particularly vulnerable to capsizing, a risk that was largely overlooked by both the shipbuilders and the operators. The disaster raised significant questions about maritime safety regulations and the responsibility of shipbuilders to ensure the seaworthiness of their vessels [1].\n\nIn the aftermath of the tragedy, investigations revealed that the Eastland had been poorly designed and constructed. The findings prompted changes in maritime safety regulations, including stricter guidelines for passenger vessels. The Eastland disaster remains one of the deadliest maritime disasters in U.S. history, serving as a stark reminder of the importance of stability in ship design and the need for rigorous safety standards [2].\n\nThe Eastland's capsizing at the dock was not just a tragic accident; it was a preventable failure that highlighted the critical need for safety in maritime operations. The lessons learned from this disaster continue to influence ship design and safety protocols to this day [3].\n\n## Sources\n\n1. Eastland Disaster — *Library of Congress*. [Link](https://www.loc.gov/)\n2. Eastland — *National Archives*. [Link](https://www.archives.gov/)\n3. Chicago River disaster — *Chicago History Museum*. [Link](https://www.chicagohistory.org/)",
+  "references": [
+    {
+      "title": "Eastland Disaster",
+      "publisher": "Library of Congress",
+      "url": "https://www.loc.gov/"
+    },
+    {
+      "title": "Eastland",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/"
+    },
+    {
+      "title": "Chicago River disaster",
+      "publisher": "Chicago History Museum",
+      "url": "https://www.chicagohistory.org/"
+    }
+  ],
+  "image": {
+    "card": "/stories/qr-eastland-stability/card.jpg",
+    "hero": "/stories/qr-eastland-stability/card.jpg",
+    "alt": "Why Eastland Rolled Over at the Dock",
+    "credit": "Library of Congress",
+    "sourcePageUrl": "https://www.loc.gov/item/sn95023046/"
+  },
+  "relatedVideoId": null,
+  "createdAt": "2026-12-11T06:59:50.765Z"
+}

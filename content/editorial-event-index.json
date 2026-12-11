@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T03:15:50.906Z",
-  "publishedCount": 184,
-  "queueCount": 36,
+  "generatedAt": "2026-12-11T06:59:50.916Z",
+  "publishedCount": 185,
+  "queueCount": 35,
   "entries": [
     {
       "slug": "able-archer-83",
@@ -933,6 +933,35 @@
       ],
       "opening": "The Collinwood School Fire: A Tragedy in Cleveland, 1908 On March 4, 1908, a devastating fire erupted at Lake View School in Collinwood, a suburb of Cleveland, Ohio. The blaze broke out during school hours, trapping nearly 300 children inside.",
       "contentChars": 9938
+    },
+    {
+      "slug": "columbia-shuttle-disaster-2003",
+      "title": "Columbia’s Last Flight: Foam, Heat Shields, and a Broken Shuttle",
+      "excerpt": "Space Shuttle Columbia broke apart on reentry in 2003 — killing seven astronauts and grounding the fleet. (Columbia disaster 2003)",
+      "format": "full",
+      "source": "published",
+      "eventYear": 2003,
+      "publishedAt": "2026-12-11T03:08:24.269Z",
+      "parentArticleSlug": null,
+      "editorialAngle": null,
+      "canonicalEventId": "columbia-shuttle-disaster::2003",
+      "titleEventKey": "columbia-last-flight-foam-heat-shields-broken-shuttle::2003",
+      "places": [
+        "texas",
+        "florida"
+      ],
+      "namedHints": [
+        "columbias",
+        "last",
+        "flight",
+        "foam",
+        "heat",
+        "shields",
+        "broken",
+        "shuttle"
+      ],
+      "opening": "The Tragic Columbia Disaster of 2003 On February 1, 2003, the Space Shuttle Columbia disintegrated upon reentry over Texas, killing all seven astronauts on board. This catastrophic event marked a significant turning point in NASA's space program, leading to a suspension of shuttle flights and a comprehensive investigation into the causes of the disaster.",
+      "contentChars": 9913
     },
     {
       "slug": "cuban-missile-crisis-1962",
@@ -5843,29 +5872,6 @@
       "contentChars": 283
     },
     {
-      "slug": "qr-eastland-stability",
-      "title": "Why Eastland Rolled Over at the Dock",
-      "excerpt": "SS Eastland capsized in the Chicago River while still tied up — a stability failure, not a storm at sea.",
-      "format": "quick-read",
-      "source": "queue-quick-read",
-      "eventYear": 1915,
-      "publishedAt": null,
-      "parentArticleSlug": "eastland-disaster-1915",
-      "editorialAngle": "Stability design failure that capsized Eastland at dock",
-      "canonicalEventId": "eastland-stability::1915",
-      "titleEventKey": "eastland-rolled-dock::1915",
-      "places": [
-        "chicago"
-      ],
-      "namedHints": [
-        "eastland",
-        "rolled",
-        "dock"
-      ],
-      "opening": "SS Eastland capsized in the Chicago River while still tied up — a stability failure, not a storm at sea. Top-heavy stability and dockside listing — not the full passenger tragedy retelling.",
-      "contentChars": 240
-    },
-    {
       "slug": "qr-black-tom-liberty",
       "title": "Black Tom’s Blast That Scarred the Statue of Liberty",
       "excerpt": "The 1916 Black Tom munitions explosion damaged the Statue of Liberty’s skirt and closed her torch to visitors.",
@@ -5938,33 +5944,27 @@
       "contentChars": 251
     },
     {
-      "slug": "columbia-shuttle-disaster-2003",
-      "title": "Columbia’s Last Flight: Foam, Heat Shields, and a Broken Shuttle",
-      "excerpt": "Space Shuttle Columbia broke apart on reentry in 2003 — killing seven astronauts and grounding the fleet. (Columbia disaster 2003)",
-      "format": "full",
+      "slug": "qr-eastland-stability",
+      "title": "Why Eastland Rolled Over at the Dock",
+      "excerpt": "SS Eastland capsized in the Chicago River while still tied up — a stability failure, not a storm at sea. (Eastland stability)",
+      "format": "quick-read",
       "source": "published",
-      "eventYear": 2003,
-      "publishedAt": "2026-12-11T03:08:24.269Z",
-      "parentArticleSlug": null,
-      "editorialAngle": null,
-      "canonicalEventId": "columbia-shuttle-disaster::2003",
-      "titleEventKey": "columbia-last-flight-foam-heat-shields-broken-shuttle::2003",
+      "eventYear": 1915,
+      "publishedAt": "2026-12-11T06:59:50.765Z",
+      "parentArticleSlug": "eastland-disaster-1915",
+      "editorialAngle": "Stability design failure that capsized Eastland at dock",
+      "canonicalEventId": "eastland-stability::1915",
+      "titleEventKey": "eastland-rolled-dock::1915",
       "places": [
-        "texas",
-        "florida"
+        "chicago"
       ],
       "namedHints": [
-        "columbias",
-        "last",
-        "flight",
-        "foam",
-        "heat",
-        "shields",
-        "broken",
-        "shuttle"
+        "eastland",
+        "rolled",
+        "dock"
       ],
-      "opening": "The Tragic Columbia Disaster of 2003 On February 1, 2003, the Space Shuttle Columbia disintegrated upon reentry over Texas, killing all seven astronauts on board. This catastrophic event marked a significant turning point in NASA's space program, leading to a suspension of shuttle flights and a comprehensive investigation into the causes of the disaster.",
-      "contentChars": 9913
+      "opening": "On July 24, 1915, the SS Eastland capsized in the Chicago River while still tied to the dock, resulting in the deaths of 844 people. This tragic event was not caused by a storm or rough waters but rather by the ship's top-heavy design and stability issues [1].",
+      "contentChars": 2316
     }
   ]
 }
