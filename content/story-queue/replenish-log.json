@@ -3635,6 +3635,190 @@
       ],
       "fullPending": 32,
       "qrPending": 3
+    },
+    {
+      "at": "2026-12-12T21:27:16.049Z",
+      "dryRun": false,
+      "discover": true,
+      "seasonal": [
+        {
+          "id": "christmas",
+          "daysUntilPeak": 13,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "new-years",
+          "daysUntilPeak": 20,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "mlk-day",
+          "daysUntilPeak": 37,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "fall-history",
+          "daysUntilPeak": -37,
+          "discoveryActive": false,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "winter-history",
+          "daysUntilPeak": 53,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "black-history-month",
+          "daysUntilPeak": 64,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": false
+        }
+      ],
+      "seededFull": 0,
+      "seededQr": 0,
+      "discoveredFull": [],
+      "discoveredQr": [],
+      "rejected": [
+        {
+          "id": "winter-war-1776",
+          "reasons": [
+            "overlap hold_for_review vs valley-forge-winter-1777: ambiguous_overlap"
+          ]
+        },
+        {
+          "id": "great-blizzard-1888",
+          "reasons": [
+            "source URL probe failed: https://www.weather.gov/okx/BlizzardOf1888 → HTTP 404; https://nyhistory.org/exhibit/great-blizzard-1888 → HTTP 403; https://www.smithsonianmag.com/history/the-1888-blizzard-a-look-back-180968724/ → HTTP 403; https://www.nps.gov/articles/the-great-blizzard-of-1888.htm → HTTP 404"
+          ]
+        },
+        {
+          "id": "chicago-heat-wave-1995",
+          "reasons": [
+            "source URL probe failed: https://www.chicago.gov/city/en/depts/cdph/provdrs/health/alerts/1995_heat_wave.html → HTTP 404; https://www.cdc.gov/disasters/extremeheat/heatwave.html → HTTP 404; https://ajph.aphapublications.org/doi/10.2105/AJPH.86.11.1477 → HTTP 403; https://www.weather.gov/media/owp/heatwave1995.pdf → HTTP 404"
+          ]
+        },
+        {
+          "id": "civil-rights-winter-1964",
+          "reasons": [
+            "overlap hold_for_review vs civil-rights-winter-1965: ambiguous_overlap"
+          ]
+        },
+        {
+          "id": "new-york-city-1911-blizzard",
+          "reasons": [
+            "source URL probe failed: https://www.nyhistory.org/exhibits/the-new-york-city-blizzard-of-1911 → HTTP 403; https://www.weather.gov/okx/BlizzardOf1911 → HTTP 404; https://www.nps.gov/articles/blizzard-of-1911.htm → HTTP 404"
+          ]
+        },
+        {
+          "id": "boston-massacre-1770",
+          "reasons": [
+            "id already in queue: boston-massacre-1770"
+          ]
+        },
+        {
+          "id": "great-chicago-fire-1871",
+          "reasons": [
+            "id already in queue: great-chicago-fire-1871"
+          ]
+        },
+        {
+          "id": "qr-001",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-002",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-003",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-004",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-005",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        }
+      ],
+      "fullPending": 31,
+      "qrPending": 3
     }
   ]
 }
