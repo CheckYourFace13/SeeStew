@@ -9182,9 +9182,10 @@
           "url": "https://www.smithsonianmag.com/sports/the-1932-winter-olympics-and-the-great-depression-180961982/"
         }
       ],
-      "status": "pending",
-      "publishedSlug": null,
-      "publishedAt": null
+      "status": "published",
+      "publishedSlug": "winter-olympics-1932",
+      "publishedAt": "2026-12-12T03:07:48.785Z",
+      "seasonalPick": true
     },
     {
       "id": "civil-rights-winter-1965",

@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T06:59:50.916Z",
-  "publishedCount": 185,
-  "queueCount": 35,
+  "generatedAt": "2026-12-12T03:07:48.868Z",
+  "publishedCount": 186,
+  "queueCount": 34,
   "entries": [
     {
       "slug": "able-archer-83",
@@ -3464,6 +3464,29 @@
       "contentChars": 2350
     },
     {
+      "slug": "qr-eastland-stability",
+      "title": "Why Eastland Rolled Over at the Dock",
+      "excerpt": "SS Eastland capsized in the Chicago River while still tied up — a stability failure, not a storm at sea. (Eastland stability)",
+      "format": "quick-read",
+      "source": "published",
+      "eventYear": 1915,
+      "publishedAt": "2026-12-11T06:59:50.765Z",
+      "parentArticleSlug": "eastland-disaster-1915",
+      "editorialAngle": "Stability design failure that capsized Eastland at dock",
+      "canonicalEventId": "eastland-stability::1915",
+      "titleEventKey": "eastland-rolled-dock::1915",
+      "places": [
+        "chicago"
+      ],
+      "namedHints": [
+        "eastland",
+        "rolled",
+        "dock"
+      ],
+      "opening": "On July 24, 1915, the SS Eastland capsized in the Chicago River while still tied to the dock, resulting in the deaths of 844 people. This tragic event was not caused by a storm or rough waters but rather by the ship's top-heavy design and stability issues [1].",
+      "contentChars": 2316
+    },
+    {
       "slug": "qr-exxon-valdez-response-delay",
       "title": "The Hours That Mattered After Exxon Valdez Grounded",
       "excerpt": "After the tanker hit Bligh Reef, critics said containment boom and response came too slowly to limit the oil’s spread. (Exxon Valdez response delay)",
@@ -5824,31 +5847,6 @@
       "contentChars": 229
     },
     {
-      "slug": "winter-olympics-1932",
-      "title": "The 1932 Winter Olympics: A Reflection of the Great Depression",
-      "excerpt": "Explore how the 1932 Winter Olympics in Lake Placid, New York, were influenced by the economic challenges of the Great Depression and the spirit of resilience.",
-      "format": "full",
-      "source": "queue-full",
-      "eventYear": 1932,
-      "publishedAt": null,
-      "parentArticleSlug": null,
-      "editorialAngle": "The significance of the games in boosting national morale during a time of economic hardship.",
-      "canonicalEventId": "winter-olympics::1932",
-      "titleEventKey": "winter-olympics-reflection-great-depression::1932",
-      "places": [
-        "new york"
-      ],
-      "namedHints": [
-        "winter",
-        "olympics",
-        "reflection",
-        "great",
-        "depression"
-      ],
-      "opening": "Explore how the 1932 Winter Olympics in Lake Placid, New York, were influenced by the economic challenges of the Great Depression and the spirit of resilience. The significance of the games in boosting national morale during a time of economic hardship.",
-      "contentChars": 318
-    },
-    {
       "slug": "civil-rights-winter-1965",
       "title": "Civil Rights Winter: Organizing for Change in 1965",
       "excerpt": "Examine the lesser-known civil rights activities that took place during the winter of 1965, leading up to significant legislative changes.",
@@ -5944,27 +5942,29 @@
       "contentChars": 251
     },
     {
-      "slug": "qr-eastland-stability",
-      "title": "Why Eastland Rolled Over at the Dock",
-      "excerpt": "SS Eastland capsized in the Chicago River while still tied up — a stability failure, not a storm at sea. (Eastland stability)",
-      "format": "quick-read",
+      "slug": "winter-olympics-1932",
+      "title": "The 1932 Winter Olympics: A Reflection of the Great Depression",
+      "excerpt": "Explore how the 1932 Winter Olympics in Lake Placid, New York, were influenced by the economic challenges of the Great Depression and the spirit of resilience.",
+      "format": "full",
       "source": "published",
-      "eventYear": 1915,
-      "publishedAt": "2026-12-11T06:59:50.765Z",
-      "parentArticleSlug": "eastland-disaster-1915",
-      "editorialAngle": "Stability design failure that capsized Eastland at dock",
-      "canonicalEventId": "eastland-stability::1915",
-      "titleEventKey": "eastland-rolled-dock::1915",
+      "eventYear": 1932,
+      "publishedAt": "2026-12-12T03:07:13.595Z",
+      "parentArticleSlug": null,
+      "editorialAngle": null,
+      "canonicalEventId": "winter-olympics::1932",
+      "titleEventKey": "winter-olympics-reflection-great-depression::1932",
       "places": [
-        "chicago"
+        "new york"
       ],
       "namedHints": [
-        "eastland",
-        "rolled",
-        "dock"
+        "winter",
+        "olympics",
+        "reflection",
+        "great",
+        "depression"
       ],
-      "opening": "On July 24, 1915, the SS Eastland capsized in the Chicago River while still tied to the dock, resulting in the deaths of 844 people. This tragic event was not caused by a storm or rough waters but rather by the ship's top-heavy design and stability issues [1].",
-      "contentChars": 2316
+      "opening": "The 1932 Winter Olympics in Lake Placid: A Beacon of Hope Amidst the Great Depression In February 1932, Lake Placid, New York, hosted the third Winter Olympics, marking a significant moment in sports history [1]. Amid the backdrop of the Great Depression, which had begun in 1929 and devastated economies worldwide, these games were more than just a series of athletic competitions.",
+      "contentChars": 12833
     }
   ]
 }
