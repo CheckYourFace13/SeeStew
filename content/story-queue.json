@@ -9249,6 +9249,96 @@
       "status": "pending",
       "publishedSlug": null,
       "publishedAt": null
+    },
+    {
+      "id": "winter-war-1776-1777",
+      "title": "The Winter War: George Washington's Struggles in the Revolutionary War",
+      "hook": "Explore the harsh winter of 1776-1777, where George Washington faced immense challenges while rallying his troops during the Revolutionary War.",
+      "category": "Military History",
+      "angle": "Focus on the winter encampments at Valley Forge and the impact of weather on troop morale and strategy.",
+      "keywords": [
+        "George Washington",
+        "Valley Forge",
+        "Revolutionary War",
+        "winter encampment",
+        "military history"
+      ],
+      "imageSearchTerms": [
+        "Valley Forge winter",
+        "Revolutionary War encampment"
+      ],
+      "eventYear": 1776,
+      "historicalEra": "Revolutionary Era",
+      "requiredSources": [
+        {
+          "title": "Valley Forge National Historical Park",
+          "publisher": "National Park Service",
+          "url": "https://www.nps.gov/vafo/index.htm"
+        },
+        {
+          "title": "George Washington and the American Revolution",
+          "publisher": "Library of Congress",
+          "url": "https://www.loc.gov/exhibits/georgewashington/george-washington-and-the-american-revolution.html"
+        },
+        {
+          "title": "The Valley Forge Encampment",
+          "publisher": "Pennsylvania Historical and Museum Commission",
+          "url": "https://www.phmc.pa.gov/Preservation/Pages/Valley-Forge.aspx"
+        },
+        {
+          "title": "The Revolutionary War: A History",
+          "publisher": "U.S. Army Center of Military History",
+          "url": "https://history.army.mil/html/books/revwar/index.html"
+        }
+      ],
+      "status": "pending",
+      "publishedSlug": null,
+      "publishedAt": null
+    },
+    {
+      "id": "the-1977-woodstock-festival",
+      "title": "The 1977 Woodstock Festival: A Cultural Milestone",
+      "hook": "Explore the legacy of the 1977 Woodstock Festival, which celebrated peace, love, and music amidst a turbulent era.",
+      "category": "Cultural History",
+      "angle": "Discuss the festival's significance in the context of 1970s counterculture and its lasting impact on music festivals.",
+      "keywords": [
+        "Woodstock Festival",
+        "1977",
+        "counterculture",
+        "music history",
+        "cultural milestone"
+      ],
+      "imageSearchTerms": [
+        "Woodstock Festival 1977",
+        "1970s music festival"
+      ],
+      "eventYear": 1977,
+      "historicalEra": "Contemporary Era",
+      "requiredSources": [
+        {
+          "title": "Woodstock Festival: The 1977 Experience",
+          "publisher": "Smithsonian Institution",
+          "url": "https://www.smithsonianmag.com/history/woodstock-festival-1977-180973098/"
+        },
+        {
+          "title": "The Woodstock Festival: A Cultural History",
+          "publisher": "National Park Service",
+          "url": "https://www.nps.gov/articles/woodstock-festival.htm"
+        },
+        {
+          "title": "Woodstock 1977: A Celebration of Music and Peace",
+          "publisher": "History.com",
+          "url": "https://www.history.com/topics/music/woodstock"
+        },
+        {
+          "title": "Woodstock Festival: 50 Years of Peace and Music",
+          "publisher": "Library of Congress",
+          "url": "https://www.loc.gov/item/2021642646/"
+        }
+      ],
+      "status": "pending",
+      "publishedSlug": null,
+      "publishedAt": null
     }
   ]
 }
