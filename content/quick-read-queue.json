@@ -906,11 +906,14 @@
       "imageSearchTerms": [
         "Black Tom Statue of Liberty damage"
       ],
-      "status": "pending",
+      "status": "published",
       "format": "quick-read",
       "eventYear": 1916,
       "historicalEra": "progressive-wwi",
-      "canonicalEventId": "black-tom-liberty::1916"
+      "canonicalEventId": "black-tom-liberty::1916",
+      "publishedSlug": "qr-black-tom-liberty",
+      "publishedAt": "2026-12-13T05:31:32.671Z",
+      "seasonalPick": true
     },
     {
       "id": "qr-donner-forlorn-hope",

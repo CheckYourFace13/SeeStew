@@ -1,0 +1,45 @@
+{
+  "slug": "qr-black-tom-liberty",
+  "title": "Black Tom’s Blast That Scarred the Statue of Liberty",
+  "excerpt": "The 1916 Black Tom munitions explosion damaged the Statue of Liberty’s skirt and closed her torch to visitors. (Black Tom Statue of Liberty)",
+  "seoTitle": "Black Tom Statue of Liberty",
+  "seoDescription": "The 1916 Black Tom munitions explosion damaged the Statue of Liberty’s skirt and closed her torch to visitors. (Black Tom Statue of Liberty)",
+  "readMinutes": 2,
+  "category": "Military",
+  "format": "quick-read",
+  "eventYear": 1916,
+  "historicalEra": "progressive-wwi",
+  "parentArticleSlug": "black-tom-explosion-1916",
+  "editorialAngle": "Statue of Liberty damage from Black Tom explosion",
+  "canonicalEventId": "black-tom-liberty::1916",
+  "relatedArticleSlugs": [
+    "black-tom-explosion-1916"
+  ],
+  "content": "On July 30, 1916, a massive explosion rocked Black Tom Island in New Jersey, sending shockwaves that were felt as far away as Manhattan. The blast, which measured around 5.0 on the Richter scale, was caused by German agents sabotaging a munitions depot, and it resulted in significant damage to the nearby Statue of Liberty. The explosion shattered windows across New York Harbor and left a lasting mark on Lady Liberty herself, damaging her skirt and forcing the closure of her torch to visitors for decades [1][2].\n\nThe Black Tom explosion was part of a larger campaign of sabotage by German operatives in the United States during World War I. At the time, the U.S. was still neutral, but tensions were rising as American sympathies leaned toward the Allies. The munitions stored at Black Tom were intended for shipment to the Allies, making the site a prime target for German agents. The explosion was not only a demonstration of the lengths to which Germany would go to disrupt Allied supply lines but also a stark reminder of the war's reach beyond European borders [1][3].\n\nOne surprising detail about the aftermath of the explosion is that it not only damaged the Statue of Liberty but also led to a significant legal battle. The U.S. government sought to hold Germany liable for the destruction, which included the statue's torch and other structural elements. This legal pursuit continued for years, reflecting the complexities of wartime accountability and international relations. The damage to the statue was so severe that the torch remained closed to visitors until 1986, when it was finally reopened after extensive restoration work [2][3].\n\nThe impact of the Black Tom explosion extended beyond physical damage; it marked a turning point in American public opinion regarding the war. The incident heightened fears of espionage and sabotage, leading to increased scrutiny of German Americans and a surge in patriotic fervor. The Statue of Liberty, a symbol of hope and freedom, became a reminder of the vulnerabilities that the nation faced during a tumultuous time [1].\n\nIn the years since, the Statue of Liberty has been restored and continues to stand as a beacon of liberty and resilience, despite the scars left by the Black Tom explosion. The event serves as a historical marker of how external conflicts can directly affect national symbols and the collective consciousness of a nation [2].\n\n## Sources\n\n1. Black Tom Explosion — *National Park Service*. [Link](https://www.nps.gov/articles/black-tom.htm)\n2. Statue of Liberty — *National Park Service*. [Link](https://www.nps.gov/stli/)\n3. Black Tom — *National Archives*. [Link](https://www.archives.gov/)",
+  "references": [
+    {
+      "title": "Black Tom Explosion",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/articles/black-tom.htm"
+    },
+    {
+      "title": "Statue of Liberty",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/stli/"
+    },
+    {
+      "title": "Black Tom",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/"
+    }
+  ],
+  "image": {
+    "card": "/stories/qr-black-tom-liberty/card.jpg",
+    "hero": "/stories/qr-black-tom-liberty/card.jpg",
+    "alt": "Black Tom’s Blast That Scarred the Statue of Liberty",
+    "credit": "Library of Congress",
+    "sourcePageUrl": "https://www.loc.gov/pictures/item/2014698379/"
+  },
+  "relatedVideoId": null,
+  "createdAt": "2026-12-13T05:31:32.670Z"
+}

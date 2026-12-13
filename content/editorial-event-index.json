@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T01:58:33.853Z",
-  "publishedCount": 187,
-  "queueCount": 32,
+  "generatedAt": "2026-12-13T05:31:32.823Z",
+  "publishedCount": 188,
+  "queueCount": 31,
   "entries": [
     {
       "slug": "able-archer-83",
@@ -3364,6 +3364,33 @@
       "contentChars": 12509
     },
     {
+      "slug": "pure-food-act-aftermath-1906",
+      "title": "After The Jungle: How the Pure Food and Drug Act Actually Passed",
+      "excerpt": "Upton Sinclair wanted workers’ rights — readers wanted clean meat. Congress answered with the 1906 Pure Food and Drug Act. (Pure Food and Drug Act 1906)",
+      "format": "full",
+      "source": "published",
+      "eventYear": 1906,
+      "publishedAt": "2026-12-13T01:56:13.004Z",
+      "parentArticleSlug": null,
+      "editorialAngle": null,
+      "canonicalEventId": "pure-food-act-aftermath::1906",
+      "titleEventKey": "jungle-pure-food-drug-act-actually-passed::1906",
+      "places": [
+        "chicago"
+      ],
+      "namedHints": [
+        "jungle",
+        "pure",
+        "food",
+        "drug",
+        "act",
+        "actually",
+        "passed"
+      ],
+      "opening": "Upton Sinclair's \"The Jungle\" and the Call for Food Safety In 1906, the United States Congress passed the Pure Food and Drug Act, a landmark piece of legislation aimed at ensuring the safety of food and drugs consumed by the American public [1]. This act was largely a response to the public outcry following the publication of Upton Sinclair's novel, \"The Jungle.\" While Sinclair intended to highlight the plight of immigrant workers in the meatpacking industry, readers were more horrified by the unsanitary conditions of food production.",
+      "contentChars": 10968
+    },
+    {
       "slug": "qr-able-archer-one-detail",
       "title": "Why Able Archer Used Real Nuclear Release Procedures",
       "excerpt": "The 1983 NATO exercise’s realism — not just its name — is what rattled opposing intelligence watchers. (Able Archer 83 procedures)",
@@ -5843,30 +5870,6 @@
       "contentChars": 283
     },
     {
-      "slug": "qr-black-tom-liberty",
-      "title": "Black Tom’s Blast That Scarred the Statue of Liberty",
-      "excerpt": "The 1916 Black Tom munitions explosion damaged the Statue of Liberty’s skirt and closed her torch to visitors.",
-      "format": "quick-read",
-      "source": "queue-quick-read",
-      "eventYear": 1916,
-      "publishedAt": null,
-      "parentArticleSlug": "black-tom-explosion-1916",
-      "editorialAngle": "Statue of Liberty damage from Black Tom explosion",
-      "canonicalEventId": "black-tom-liberty::1916",
-      "titleEventKey": "black-tom-blast-scarred-statue-liberty::1916",
-      "places": [],
-      "namedHints": [
-        "black",
-        "toms",
-        "blast",
-        "scarred",
-        "statue",
-        "liberty"
-      ],
-      "opening": "The 1916 Black Tom munitions explosion damaged the Statue of Liberty’s skirt and closed her torch to visitors. Statue of Liberty damage from Black Tom — not the full sabotage investigation.",
-      "contentChars": 241
-    },
-    {
       "slug": "qr-triangle-fire-escape",
       "title": "The Fire Escape That Collapsed at Triangle",
       "excerpt": "At Triangle Shirtwaist, a rear fire escape peeled away from the building — dropping workers into the courtyard.",
@@ -5915,31 +5918,31 @@
       "contentChars": 251
     },
     {
-      "slug": "pure-food-act-aftermath-1906",
-      "title": "After The Jungle: How the Pure Food and Drug Act Actually Passed",
-      "excerpt": "Upton Sinclair wanted workers’ rights — readers wanted clean meat. Congress answered with the 1906 Pure Food and Drug Act. (Pure Food and Drug Act 1906)",
-      "format": "full",
+      "slug": "qr-black-tom-liberty",
+      "title": "Black Tom’s Blast That Scarred the Statue of Liberty",
+      "excerpt": "The 1916 Black Tom munitions explosion damaged the Statue of Liberty’s skirt and closed her torch to visitors. (Black Tom Statue of Liberty)",
+      "format": "quick-read",
       "source": "published",
-      "eventYear": 1906,
-      "publishedAt": "2026-12-13T01:56:13.004Z",
-      "parentArticleSlug": null,
-      "editorialAngle": null,
-      "canonicalEventId": "pure-food-act-aftermath::1906",
-      "titleEventKey": "jungle-pure-food-drug-act-actually-passed::1906",
+      "eventYear": 1916,
+      "publishedAt": "2026-12-13T05:31:32.670Z",
+      "parentArticleSlug": "black-tom-explosion-1916",
+      "editorialAngle": "Statue of Liberty damage from Black Tom explosion",
+      "canonicalEventId": "black-tom-liberty::1916",
+      "titleEventKey": "black-tom-blast-scarred-statue-liberty::1916",
       "places": [
-        "chicago"
+        "new jersey",
+        "new york"
       ],
       "namedHints": [
-        "jungle",
-        "pure",
-        "food",
-        "drug",
-        "act",
-        "actually",
-        "passed"
+        "black",
+        "toms",
+        "blast",
+        "scarred",
+        "statue",
+        "liberty"
       ],
-      "opening": "Upton Sinclair's \"The Jungle\" and the Call for Food Safety In 1906, the United States Congress passed the Pure Food and Drug Act, a landmark piece of legislation aimed at ensuring the safety of food and drugs consumed by the American public [1]. This act was largely a response to the public outcry following the publication of Upton Sinclair's novel, \"The Jungle.\" While Sinclair intended to highlight the plight of immigrant workers in the meatpacking industry, readers were more horrified by the unsanitary conditions of food production.",
-      "contentChars": 10968
+      "opening": "On July 30, 1916, a massive explosion rocked Black Tom Island in New Jersey, sending shockwaves that were felt as far away as Manhattan. The blast, which measured around 5.0 on the Richter scale, was caused by German agents sabotaging a munitions depot, and it resulted in significant damage to the nearby Statue of Liberty.",
+      "contentChars": 2408
     }
   ]
 }
