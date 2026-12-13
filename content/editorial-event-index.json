@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T03:07:48.868Z",
-  "publishedCount": 186,
-  "queueCount": 34,
+  "generatedAt": "2026-12-13T01:58:33.853Z",
+  "publishedCount": 187,
+  "queueCount": 32,
   "entries": [
     {
       "slug": "able-archer-83",
@@ -5043,6 +5043,31 @@
       "contentChars": 10161
     },
     {
+      "slug": "winter-olympics-1932",
+      "title": "The 1932 Winter Olympics: A Reflection of the Great Depression",
+      "excerpt": "Explore how the 1932 Winter Olympics in Lake Placid, New York, were influenced by the economic challenges of the Great Depression and the spirit of resilience.",
+      "format": "full",
+      "source": "published",
+      "eventYear": 1932,
+      "publishedAt": "2026-12-12T03:07:13.595Z",
+      "parentArticleSlug": null,
+      "editorialAngle": null,
+      "canonicalEventId": "winter-olympics::1932",
+      "titleEventKey": "winter-olympics-reflection-great-depression::1932",
+      "places": [
+        "new york"
+      ],
+      "namedHints": [
+        "winter",
+        "olympics",
+        "reflection",
+        "great",
+        "depression"
+      ],
+      "opening": "The 1932 Winter Olympics in Lake Placid: A Beacon of Hope Amidst the Great Depression In February 1932, Lake Placid, New York, hosted the third Winter Olympics, marking a significant moment in sports history [1]. Amid the backdrop of the Great Depression, which had begun in 1929 and devastated economies worldwide, these games were more than just a series of athletic competitions.",
+      "contentChars": 12833
+    },
+    {
       "slug": "wounded-knee-1973",
       "title": "Wounded Knee 1973: The 71-Day Siege That Put Native Rights on National TV",
       "excerpt": "AIM activists seized a town; the FBI surrounded them; and two federal agents died in the standoff’s aftermath.",
@@ -5306,58 +5331,6 @@
       ],
       "opening": "Militants seized the U.S. Embassy in Tehran in 1979 — holding Americans hostage for 444 days.",
       "contentChars": 301
-    },
-    {
-      "slug": "french-connection-heroin-bust",
-      "title": "The French Connection: How a Heroin Pipeline Was Broken in New York",
-      "excerpt": "NYPD and federal agents dismantled a Marseille-to-New York heroin route — a case later mythologized on film.",
-      "format": "full",
-      "source": "queue-full",
-      "eventYear": 1962,
-      "publishedAt": null,
-      "parentArticleSlug": null,
-      "editorialAngle": "The real investigation’s milestones, seizures documented by DEA/NYPD histories, courtroom outcomes, and what Hollywood compressed or invented.",
-      "canonicalEventId": "french-connection-heroin-bust::1962",
-      "titleEventKey": "french-connection-heroin-pipeline-broken-new-york::1962",
-      "places": [
-        "new york"
-      ],
-      "namedHints": [
-        "french",
-        "connection",
-        "heroin",
-        "pipeline",
-        "broken",
-        "new",
-        "york"
-      ],
-      "opening": "NYPD and federal agents dismantled a Marseille-to-New York heroin route — a case later mythologized on film. The real investigation’s milestones, seizures documented by DEA/NYPD histories, courtroom outcomes, and what Hollywood compressed or invented.",
-      "contentChars": 325
-    },
-    {
-      "slug": "pure-food-act-aftermath-1906",
-      "title": "After The Jungle: How the Pure Food and Drug Act Actually Passed",
-      "excerpt": "Upton Sinclair wanted workers’ rights — readers wanted clean meat. Congress answered with the 1906 Pure Food and Drug Act.",
-      "format": "full",
-      "source": "queue-full",
-      "eventYear": 1906,
-      "publishedAt": null,
-      "parentArticleSlug": null,
-      "editorialAngle": "Sinclair’s novel’s impact, Roosevelt’s commissioners, the Act’s provisions, Wiley’s enforcement, and limits of the first federal food law.",
-      "canonicalEventId": "pure-food-act-aftermath::1906",
-      "titleEventKey": "jungle-pure-food-drug-act-actually-passed::1906",
-      "places": [],
-      "namedHints": [
-        "jungle",
-        "pure",
-        "food",
-        "drug",
-        "act",
-        "actually",
-        "passed"
-      ],
-      "opening": "Upton Sinclair wanted workers’ rights — readers wanted clean meat. Congress answered with the 1906 Pure Food and Drug Act.",
-      "contentChars": 333
     },
     {
       "slug": "factory-investigating-commission-1911",
@@ -5942,29 +5915,31 @@
       "contentChars": 251
     },
     {
-      "slug": "winter-olympics-1932",
-      "title": "The 1932 Winter Olympics: A Reflection of the Great Depression",
-      "excerpt": "Explore how the 1932 Winter Olympics in Lake Placid, New York, were influenced by the economic challenges of the Great Depression and the spirit of resilience.",
+      "slug": "pure-food-act-aftermath-1906",
+      "title": "After The Jungle: How the Pure Food and Drug Act Actually Passed",
+      "excerpt": "Upton Sinclair wanted workers’ rights — readers wanted clean meat. Congress answered with the 1906 Pure Food and Drug Act. (Pure Food and Drug Act 1906)",
       "format": "full",
       "source": "published",
-      "eventYear": 1932,
-      "publishedAt": "2026-12-12T03:07:13.595Z",
+      "eventYear": 1906,
+      "publishedAt": "2026-12-13T01:56:13.004Z",
       "parentArticleSlug": null,
       "editorialAngle": null,
-      "canonicalEventId": "winter-olympics::1932",
-      "titleEventKey": "winter-olympics-reflection-great-depression::1932",
+      "canonicalEventId": "pure-food-act-aftermath::1906",
+      "titleEventKey": "jungle-pure-food-drug-act-actually-passed::1906",
       "places": [
-        "new york"
+        "chicago"
       ],
       "namedHints": [
-        "winter",
-        "olympics",
-        "reflection",
-        "great",
-        "depression"
+        "jungle",
+        "pure",
+        "food",
+        "drug",
+        "act",
+        "actually",
+        "passed"
       ],
-      "opening": "The 1932 Winter Olympics in Lake Placid: A Beacon of Hope Amidst the Great Depression In February 1932, Lake Placid, New York, hosted the third Winter Olympics, marking a significant moment in sports history [1]. Amid the backdrop of the Great Depression, which had begun in 1929 and devastated economies worldwide, these games were more than just a series of athletic competitions.",
-      "contentChars": 12833
+      "opening": "Upton Sinclair's \"The Jungle\" and the Call for Food Safety In 1906, the United States Congress passed the Pure Food and Drug Act, a landmark piece of legislation aimed at ensuring the safety of food and drugs consumed by the American public [1]. This act was largely a response to the public outcry following the publication of Upton Sinclair's novel, \"The Jungle.\" While Sinclair intended to highlight the plight of immigrant workers in the meatpacking industry, readers were more horrified by the unsanitary conditions of food production.",
+      "contentChars": 10968
     }
   ]
 }

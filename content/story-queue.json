@@ -7805,11 +7805,28 @@
       "imageSearchTerms": [
         "French Connection heroin New York"
       ],
-      "status": "pending",
+      "status": "editorial_review",
       "publishedSlug": null,
       "publishedAt": null,
       "eventYear": 1962,
-      "historicalEra": "postwar-cold-war"
+      "historicalEra": "postwar-cold-war",
+      "editorialHold": {
+        "action": "block",
+        "at": "2026-12-13T01:55:10.072Z",
+        "blocks": [
+          {
+            "code": "event_year_absent",
+            "message": "Declared eventYear 1962 does not appear in article body."
+          }
+        ],
+        "holds": [
+          {
+            "code": "opening_not_specific",
+            "message": "Opening should include a concrete date, figure, or factual detail unique to this event."
+          }
+        ],
+        "conflictSlug": null
+      }
     },
     {
       "id": "pure-food-act-aftermath-1906",
@@ -7852,11 +7869,12 @@
       "imageSearchTerms": [
         "Pure Food and Drug Act 1906"
       ],
-      "status": "pending",
-      "publishedSlug": null,
-      "publishedAt": null,
+      "status": "published",
+      "publishedSlug": "pure-food-act-aftermath-1906",
+      "publishedAt": "2026-12-13T01:58:33.703Z",
       "eventYear": 1906,
-      "historicalEra": "progressive-wwi"
+      "historicalEra": "progressive-wwi",
+      "seasonalPick": false
     },
     {
       "id": "factory-investigating-commission-1911",

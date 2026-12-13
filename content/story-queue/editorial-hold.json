@@ -207,6 +207,27 @@
       ],
       "heldAt": "2026-12-07T23:44:29.313Z",
       "status": "editorial_review"
+    },
+    {
+      "slug": "french-connection-heroin-bust",
+      "title": "The French Connection: How a Heroin Pipeline Was Broken in New York",
+      "format": "full",
+      "action": "block",
+      "queueId": "french-connection-heroin-bust",
+      "blocks": [
+        {
+          "code": "event_year_absent",
+          "message": "Declared eventYear 1962 does not appear in article body."
+        }
+      ],
+      "holds": [
+        {
+          "code": "opening_not_specific",
+          "message": "Opening should include a concrete date, figure, or factual detail unique to this event."
+        }
+      ],
+      "heldAt": "2026-12-13T01:55:10.074Z",
+      "status": "editorial_review"
     }
   ]
 }
