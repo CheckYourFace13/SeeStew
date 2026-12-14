@@ -9246,9 +9246,10 @@
           "url": "https://kinginstitute.stanford.edu/encyclopedia"
         }
       ],
-      "status": "pending",
-      "publishedSlug": null,
-      "publishedAt": null
+      "status": "published",
+      "publishedSlug": "civil-rights-winter-1965",
+      "publishedAt": "2026-12-14T01:40:46.936Z",
+      "seasonalPick": true
     },
     {
       "id": "winter-war-1776-1777",

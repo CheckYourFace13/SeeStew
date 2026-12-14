@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T05:31:32.823Z",
-  "publishedCount": 188,
-  "queueCount": 31,
+  "generatedAt": "2026-12-14T01:40:47.043Z",
+  "publishedCount": 189,
+  "queueCount": 32,
   "entries": [
     {
       "slug": "able-archer-83",
@@ -3441,6 +3441,33 @@
       "contentChars": 2216
     },
     {
+      "slug": "qr-black-tom-liberty",
+      "title": "Black Tom’s Blast That Scarred the Statue of Liberty",
+      "excerpt": "The 1916 Black Tom munitions explosion damaged the Statue of Liberty’s skirt and closed her torch to visitors. (Black Tom Statue of Liberty)",
+      "format": "quick-read",
+      "source": "published",
+      "eventYear": 1916,
+      "publishedAt": "2026-12-13T05:31:32.670Z",
+      "parentArticleSlug": "black-tom-explosion-1916",
+      "editorialAngle": "Statue of Liberty damage from Black Tom explosion",
+      "canonicalEventId": "black-tom-liberty::1916",
+      "titleEventKey": "black-tom-blast-scarred-statue-liberty::1916",
+      "places": [
+        "new jersey",
+        "new york"
+      ],
+      "namedHints": [
+        "black",
+        "toms",
+        "blast",
+        "scarred",
+        "statue",
+        "liberty"
+      ],
+      "opening": "On July 30, 1916, a massive explosion rocked Black Tom Island in New Jersey, sending shockwaves that were felt as far away as Manhattan. The blast, which measured around 5.0 on the Richter scale, was caused by German agents sabotaging a munitions depot, and it resulted in significant damage to the nearby Statue of Liberty.",
+      "contentChars": 2408
+    },
+    {
       "slug": "qr-challenger-o-ring-cold",
       "title": "The Cold Morning That Doomed Challenger’s O-Rings",
       "excerpt": "Engineers warned that freezing temperatures could fail Challenger’s booster seals — and the January launch went ahead anyway. (Challenger O-ring cold)",
@@ -5847,27 +5874,52 @@
       "contentChars": 229
     },
     {
-      "slug": "civil-rights-winter-1965",
-      "title": "Civil Rights Winter: Organizing for Change in 1965",
-      "excerpt": "Examine the lesser-known civil rights activities that took place during the winter of 1965, leading up to significant legislative changes.",
+      "slug": "winter-war-1776-1777",
+      "title": "The Winter War: George Washington's Struggles in the Revolutionary War",
+      "excerpt": "Explore the harsh winter of 1776-1777, where George Washington faced immense challenges while rallying his troops during the Revolutionary War.",
       "format": "full",
       "source": "queue-full",
-      "eventYear": 1965,
+      "eventYear": 1776,
       "publishedAt": null,
       "parentArticleSlug": null,
-      "editorialAngle": "Highlight grassroots organizing efforts and federal responses during a critical period.",
-      "canonicalEventId": "civil-rights-winter::1965",
-      "titleEventKey": "civil-rights-winter-organizing-change::1965",
+      "editorialAngle": "Focus on the winter encampments at Valley Forge and the impact of weather on troop morale and strategy.",
+      "canonicalEventId": "winter-war-1776::1776",
+      "titleEventKey": "winter-war-george-washington-struggles-revolutionary-war::1776",
+      "places": [
+        "washington"
+      ],
+      "namedHints": [
+        "winter",
+        "war",
+        "george",
+        "washington's",
+        "struggles",
+        "revolutionary"
+      ],
+      "opening": "Explore the harsh winter of 1776-1777, where George Washington faced immense challenges while rallying his troops during the Revolutionary War. Focus on the winter encampments at Valley Forge and the impact of weather on troop morale and strategy.",
+      "contentChars": 331
+    },
+    {
+      "slug": "the-1977-woodstock-festival",
+      "title": "The 1977 Woodstock Festival: A Cultural Milestone",
+      "excerpt": "Explore the legacy of the 1977 Woodstock Festival, which celebrated peace, love, and music amidst a turbulent era.",
+      "format": "full",
+      "source": "queue-full",
+      "eventYear": 1977,
+      "publishedAt": null,
+      "parentArticleSlug": null,
+      "editorialAngle": "Discuss the festival's significance in the context of 1970s counterculture and its lasting impact on music festivals.",
+      "canonicalEventId": "the-1977-woodstock-festival::1977",
+      "titleEventKey": "woodstock-festival-cultural-milestone::1977",
       "places": [],
       "namedHints": [
-        "civil",
-        "rights",
-        "winter",
-        "organizing",
-        "change"
+        "woodstock",
+        "festival",
+        "cultural",
+        "milestone"
       ],
-      "opening": "Examine the lesser-known civil rights activities that took place during the winter of 1965, leading up to significant legislative changes. Highlight grassroots organizing efforts and federal responses during a critical period.",
-      "contentChars": 283
+      "opening": "Explore the legacy of the 1977 Woodstock Festival, which celebrated peace, love, and music amidst a turbulent era. Discuss the festival's significance in the context of 1970s counterculture and its lasting impact on music festivals.",
+      "contentChars": 304
     },
     {
       "slug": "qr-triangle-fire-escape",
@@ -5918,31 +5970,32 @@
       "contentChars": 251
     },
     {
-      "slug": "qr-black-tom-liberty",
-      "title": "Black Tom’s Blast That Scarred the Statue of Liberty",
-      "excerpt": "The 1916 Black Tom munitions explosion damaged the Statue of Liberty’s skirt and closed her torch to visitors. (Black Tom Statue of Liberty)",
-      "format": "quick-read",
+      "slug": "civil-rights-winter-1965",
+      "title": "Civil Rights Winter: Organizing for Change in 1965",
+      "excerpt": "Examine the lesser-known civil rights activities that took place during the winter of 1965, leading up to significant legislative changes.",
+      "format": "full",
       "source": "published",
-      "eventYear": 1916,
-      "publishedAt": "2026-12-13T05:31:32.670Z",
-      "parentArticleSlug": "black-tom-explosion-1916",
-      "editorialAngle": "Statue of Liberty damage from Black Tom explosion",
-      "canonicalEventId": "black-tom-liberty::1916",
-      "titleEventKey": "black-tom-blast-scarred-statue-liberty::1916",
+      "eventYear": 1965,
+      "publishedAt": "2026-12-14T01:39:59.032Z",
+      "parentArticleSlug": null,
+      "editorialAngle": null,
+      "canonicalEventId": "civil-rights-winter::1965",
+      "titleEventKey": "civil-rights-winter-organizing-change::1965",
       "places": [
-        "new jersey",
-        "new york"
+        "selma",
+        "alabama",
+        "montgomery",
+        "dallas"
       ],
       "namedHints": [
-        "black",
-        "toms",
-        "blast",
-        "scarred",
-        "statue",
-        "liberty"
+        "civil",
+        "rights",
+        "winter",
+        "organizing",
+        "change"
       ],
-      "opening": "On July 30, 1916, a massive explosion rocked Black Tom Island in New Jersey, sending shockwaves that were felt as far away as Manhattan. The blast, which measured around 5.0 on the Richter scale, was caused by German agents sabotaging a munitions depot, and it resulted in significant damage to the nearby Statue of Liberty.",
-      "contentChars": 2408
+      "opening": "The Civil Rights Winter of 1965: Grassroots Organizing in Action During the winter of 1965, a series of grassroots organizing efforts unfolded across the United States, laying the groundwork for significant legislative changes in civil rights. This period saw activists mobilizing in various regions, particularly in the South, to address systemic injustices and advocate for voting rights.",
+      "contentChars": 11313
     }
   ]
 }
