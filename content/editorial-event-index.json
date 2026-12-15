@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T01:40:47.043Z",
-  "publishedCount": 189,
-  "queueCount": 32,
+  "generatedAt": "2026-12-15T07:32:04.608Z",
+  "publishedCount": 190,
+  "queueCount": 30,
   "entries": [
     {
       "slug": "able-archer-83",
@@ -876,6 +876,34 @@
       ],
       "opening": "The Chinese Exclusion Act of 1882: A Landmark in Immigration Restriction On May 6, 1882, the United States Congress enacted the Chinese Exclusion Act, a law that prohibited Chinese laborers from immigrating to the U.S. for ten years.",
       "contentChars": 13099
+    },
+    {
+      "slug": "civil-rights-winter-1965",
+      "title": "Civil Rights Winter: Organizing for Change in 1965",
+      "excerpt": "Examine the lesser-known civil rights activities that took place during the winter of 1965, leading up to significant legislative changes.",
+      "format": "full",
+      "source": "published",
+      "eventYear": 1965,
+      "publishedAt": "2026-12-14T01:39:59.032Z",
+      "parentArticleSlug": null,
+      "editorialAngle": null,
+      "canonicalEventId": "civil-rights-winter::1965",
+      "titleEventKey": "civil-rights-winter-organizing-change::1965",
+      "places": [
+        "selma",
+        "alabama",
+        "montgomery",
+        "dallas"
+      ],
+      "namedHints": [
+        "civil",
+        "rights",
+        "winter",
+        "organizing",
+        "change"
+      ],
+      "opening": "The Civil Rights Winter of 1965: Grassroots Organizing in Action During the winter of 1965, a series of grassroots organizing efforts unfolded across the United States, laying the groundwork for significant legislative changes in civil rights. This period saw activists mobilizing in various regions, particularly in the South, to address systemic injustices and advocate for voting rights.",
+      "contentChars": 11313
     },
     {
       "slug": "cocoanut-grove-fire-1942",
@@ -5387,61 +5415,6 @@
       "contentChars": 301
     },
     {
-      "slug": "factory-investigating-commission-1911",
-      "title": "The Factory Investigating Commission: How Triangle Forced New York to Rewrite Safety Law",
-      "excerpt": "After Triangle, New York’s Factory Investigating Commission held hearings that remade workplace codes.",
-      "format": "full",
-      "source": "queue-full",
-      "eventYear": 1911,
-      "publishedAt": null,
-      "parentArticleSlug": null,
-      "editorialAngle": "Frances Perkins and Al Smith’s commission, what witnesses revealed about locked doors and fire escapes, and which statutes followed — distinct from the fire narrative itself.",
-      "canonicalEventId": "factory-investigating-commission::1911",
-      "titleEventKey": "factory-investigating-commission-triangle-forced-new-york-rewrite::1911",
-      "places": [
-        "triangle",
-        "new york"
-      ],
-      "namedHints": [
-        "factory",
-        "investigating",
-        "commission",
-        "triangle",
-        "forced",
-        "new",
-        "york",
-        "rewrite",
-        "safety",
-        "law"
-      ],
-      "opening": "After Triangle, New York’s Factory Investigating Commission held hearings that remade workplace codes. Frances Perkins and Al Smith’s commission, what witnesses revealed about locked doors and fire escapes, and which statutes followed — distinct from the fire narrative itself.",
-      "contentChars": 362
-    },
-    {
-      "slug": "oregon-trail-whitman-massacre-1847",
-      "title": "The Whitman Massacre: A Mission, an Epidemic, and a Cascade of Violence",
-      "excerpt": "In 1847 Cayuse men killed missionaries Marcus and Narcissa Whitman — after a measles epidemic devastated Native communities.",
-      "format": "full",
-      "source": "queue-full",
-      "eventYear": 1847,
-      "publishedAt": null,
-      "parentArticleSlug": null,
-      "editorialAngle": "The mission’s context, disease and blame, the attack, trials that followed, and how the Cayuse War unfolded — without romanticizing or inventing dialogue.",
-      "canonicalEventId": "oregon-trail-whitman-massacre::1847",
-      "titleEventKey": "whitman-massacre-mission-epidemic-cascade-violence::1847",
-      "places": [],
-      "namedHints": [
-        "whitman",
-        "massacre",
-        "mission",
-        "epidemic",
-        "cascade",
-        "violence"
-      ],
-      "opening": "In 1847 Cayuse men killed missionaries Marcus and Narcissa Whitman — after a measles epidemic devastated Native communities. The mission’s context, disease and blame, the attack, trials that followed, and how the Cayuse War unfolded — without romanticizing or inventing dialogue.",
-      "contentChars": 328
-    },
-    {
       "slug": "haymarket-aftermath-trials",
       "title": "After Haymarket: The Trials, Executions, and Pardons That Remade Labor Politics",
       "excerpt": "The Haymarket bombing’s courtroom sequel — convictions, executions, and Altgeld’s pardons — shaped American labor for decades.",
@@ -5970,32 +5943,32 @@
       "contentChars": 251
     },
     {
-      "slug": "civil-rights-winter-1965",
-      "title": "Civil Rights Winter: Organizing for Change in 1965",
-      "excerpt": "Examine the lesser-known civil rights activities that took place during the winter of 1965, leading up to significant legislative changes.",
+      "slug": "oregon-trail-whitman-massacre-1847",
+      "title": "The Whitman Massacre: A Mission, an Epidemic, and a Cascade of Violence",
+      "excerpt": "In 1847 Cayuse men killed missionaries Marcus and Narcissa Whitman — after a measles epidemic devastated Native communities. (Whitman Massacre)",
       "format": "full",
       "source": "published",
-      "eventYear": 1965,
-      "publishedAt": "2026-12-14T01:39:59.032Z",
+      "eventYear": 1847,
+      "publishedAt": "2026-12-15T07:31:19.287Z",
       "parentArticleSlug": null,
       "editorialAngle": null,
-      "canonicalEventId": "civil-rights-winter::1965",
-      "titleEventKey": "civil-rights-winter-organizing-change::1965",
+      "canonicalEventId": "oregon-trail-whitman-massacre::1847",
+      "titleEventKey": "whitman-massacre-mission-epidemic-cascade-violence::1847",
       "places": [
-        "selma",
-        "alabama",
-        "montgomery",
-        "dallas"
+        "oregon",
+        "washington",
+        "missouri"
       ],
       "namedHints": [
-        "civil",
-        "rights",
-        "winter",
-        "organizing",
-        "change"
+        "whitman",
+        "massacre",
+        "mission",
+        "epidemic",
+        "cascade",
+        "violence"
       ],
-      "opening": "The Civil Rights Winter of 1965: Grassroots Organizing in Action During the winter of 1965, a series of grassroots organizing efforts unfolded across the United States, laying the groundwork for significant legislative changes in civil rights. This period saw activists mobilizing in various regions, particularly in the South, to address systemic injustices and advocate for voting rights.",
-      "contentChars": 11313
+      "opening": "The Whitman Massacre: A Tragic Convergence in 1847 Oregon In November 1847, a group of Cayuse men attacked the Whitman Mission in present-day Walla Walla, Washington, killing missionaries Marcus and Narcissa Whitman along with several others [1]. This violent act was not an isolated incident but rather the culmination of rising tensions between Native American tribes and white settlers, exacerbated by a devastating measles epidemic that struck the region [2].",
+      "contentChars": 11477
     }
   ]
 }

@@ -228,6 +228,24 @@
       ],
       "heldAt": "2026-12-13T01:55:10.074Z",
       "status": "editorial_review"
+    },
+    {
+      "slug": "factory-investigating-commission-1911",
+      "title": "The Factory Investigating Commission: How Triangle Forced New York to Rewrite Safety Law",
+      "format": "full",
+      "action": "hold_for_review",
+      "queueId": "factory-investigating-commission-1911",
+      "blocks": [],
+      "holds": [
+        {
+          "reason": "missing_image",
+          "errors": [
+            "missing image.card"
+          ]
+        }
+      ],
+      "heldAt": "2026-12-15T07:30:15.348Z",
+      "status": "editorial_review"
     }
   ]
 }
