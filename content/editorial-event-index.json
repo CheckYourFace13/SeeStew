@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T06:55:00.285Z",
-  "publishedCount": 192,
-  "queueCount": 28,
+  "generatedAt": "2026-12-16T20:01:03.998Z",
+  "publishedCount": 193,
+  "queueCount": 25,
   "entries": [
     {
       "slug": "able-archer-83",
@@ -3898,6 +3898,31 @@
       "contentChars": 2402
     },
     {
+      "slug": "qr-triangle-fire-escape",
+      "title": "The Fire Escape That Collapsed at Triangle",
+      "excerpt": "At Triangle Shirtwaist, a rear fire escape peeled away from the building — dropping workers into the courtyard. (Triangle fire escape collapse)",
+      "format": "quick-read",
+      "source": "published",
+      "eventYear": 1911,
+      "publishedAt": "2026-12-16T06:55:00.166Z",
+      "parentArticleSlug": "triangle-shirtwaist-fire-1911",
+      "editorialAngle": "Collapsing rear fire escape during Triangle Shirtwaist fire",
+      "canonicalEventId": "triangle-fire-escape::1911",
+      "titleEventKey": "fire-escape-collapsed-triangle::1911",
+      "places": [
+        "triangle",
+        "new york"
+      ],
+      "namedHints": [
+        "fire",
+        "escape",
+        "collapsed",
+        "triangle"
+      ],
+      "opening": "On March 25, 1911, at the Triangle Shirtwaist Factory in New York City, a catastrophic fire claimed the lives of 146 workers, many of whom were young immigrant women. One of the most harrowing aspects of this tragedy was the failure of the building's rear fire escape, which collapsed under the weight of fleeing workers, sending them tumbling into the courtyard below.",
+      "contentChars": 2501
+    },
+    {
       "slug": "qr-triangle-locked-door",
       "title": "Why the Triangle Shirtwaist Exit Was Locked",
       "excerpt": "Managers said theft prevention — survivors and investigators said the lock trapped workers in the fire. (Triangle Shirtwaist locked door)",
@@ -5473,56 +5498,6 @@
       "contentChars": 301
     },
     {
-      "slug": "haymarket-aftermath-trials",
-      "title": "After Haymarket: The Trials, Executions, and Pardons That Remade Labor Politics",
-      "excerpt": "The Haymarket bombing’s courtroom sequel — convictions, executions, and Altgeld’s pardons — shaped American labor for decades.",
-      "format": "full",
-      "source": "queue-full",
-      "eventYear": 1886,
-      "publishedAt": null,
-      "parentArticleSlug": null,
-      "editorialAngle": "Focus on the legal aftermath rather than the bombing night: evidence controversies, the executed anarchists, Governor Altgeld’s 1893 pardons, and May Day’s memory.",
-      "canonicalEventId": "haymarket-aftermath-trials::1886",
-      "titleEventKey": "haymarket-trials-executions-pardons-remade-labor-politics::1886",
-      "places": [],
-      "namedHints": [
-        "haymarket",
-        "trials",
-        "executions",
-        "pardons",
-        "remade",
-        "labor",
-        "politics"
-      ],
-      "opening": "The Haymarket bombing’s courtroom sequel — convictions, executions, and Altgeld’s pardons — shaped American labor for decades. Focus on the legal aftermath rather than the bombing night: evidence controversies, the executed anarchists, Governor Altgeld’s 1893 pardons, and May Day’s memory.",
-      "contentChars": 353
-    },
-    {
-      "slug": "gulf-of-tonkin-resolution-aftermath",
-      "title": "After the Gulf of Tonkin: How a Resolution Became a Blank Check for War",
-      "excerpt": "Congress’s 1964 Gulf of Tonkin Resolution handed Johnson sweeping war authority — long before the second “attack” was fully understood.",
-      "format": "full",
-      "source": "queue-full",
-      "eventYear": 1964,
-      "publishedAt": null,
-      "parentArticleSlug": null,
-      "editorialAngle": "The resolution’s text and vote, how administrations used it, the later NSA/historical reassessment of Aug. 4, and the 1970 repeal — distinct from the naval incidents article.",
-      "canonicalEventId": "gulf-of-tonkin-resolution-aftermath::1964",
-      "titleEventKey": "gulf-tonkin-resolution-became-blank-check-war::1964",
-      "places": [],
-      "namedHints": [
-        "gulf",
-        "tonkin",
-        "resolution",
-        "became",
-        "blank",
-        "check",
-        "war"
-      ],
-      "opening": "Congress’s 1964 Gulf of Tonkin Resolution handed Johnson sweeping war authority — long before the second “attack” was fully understood. The resolution’s text and vote, how administrations used it, the later NSA/historical reassessment of Aug.",
-      "contentChars": 383
-    },
-    {
       "slug": "federal-reserve-creation-1913",
       "title": "The Creation of the Federal Reserve System (1913)",
       "excerpt": "Explore the establishment of the Federal Reserve and its lasting impact on the American economy.",
@@ -5543,29 +5518,6 @@
       ],
       "opening": "Explore the establishment of the Federal Reserve and its lasting impact on the American economy. Understanding the motivations and consequences behind the creation of the Federal Reserve.",
       "contentChars": 253
-    },
-    {
-      "slug": "women-suffrage-movement",
-      "title": "The Women's Suffrage Movement: A Fight for Equality",
-      "excerpt": "Delve into the struggle for women's right to vote in the United States and its impact on society.",
-      "format": "full",
-      "source": "queue-full",
-      "eventYear": 1920,
-      "publishedAt": null,
-      "parentArticleSlug": null,
-      "editorialAngle": "Examining the key figures, events, and strategies that led to the passage of the 19th Amendment.",
-      "canonicalEventId": "women-suffrage-movement::1920",
-      "titleEventKey": "women-suffrage-movement-fight-equality::1920",
-      "places": [],
-      "namedHints": [
-        "women's",
-        "suffrage",
-        "movement",
-        "fight",
-        "equality"
-      ],
-      "opening": "Delve into the struggle for women's right to vote in the United States and its impact on society. Examining the key figures, events, and strategies that led to the passage of the 19th Amendment.",
-      "contentChars": 276
     },
     {
       "slug": "civil-rights-movement",
@@ -5951,29 +5903,29 @@
       "contentChars": 251
     },
     {
-      "slug": "qr-triangle-fire-escape",
-      "title": "The Fire Escape That Collapsed at Triangle",
-      "excerpt": "At Triangle Shirtwaist, a rear fire escape peeled away from the building — dropping workers into the courtyard. (Triangle fire escape collapse)",
-      "format": "quick-read",
+      "slug": "women-suffrage-movement",
+      "title": "The Women's Suffrage Movement: A Fight for Equality",
+      "excerpt": "Delve into the struggle for women's right to vote in the United States and its impact on society. (women's suffrage)",
+      "format": "full",
       "source": "published",
-      "eventYear": 1911,
-      "publishedAt": "2026-12-16T06:55:00.166Z",
-      "parentArticleSlug": "triangle-shirtwaist-fire-1911",
-      "editorialAngle": "Collapsing rear fire escape during Triangle Shirtwaist fire",
-      "canonicalEventId": "triangle-fire-escape::1911",
-      "titleEventKey": "fire-escape-collapsed-triangle::1911",
+      "eventYear": 1920,
+      "publishedAt": "2026-12-16T19:58:58.458Z",
+      "parentArticleSlug": null,
+      "editorialAngle": null,
+      "canonicalEventId": "women-suffrage-movement::1920",
+      "titleEventKey": "women-suffrage-movement-fight-equality::1920",
       "places": [
-        "triangle",
         "new york"
       ],
       "namedHints": [
-        "fire",
-        "escape",
-        "collapsed",
-        "triangle"
+        "women's",
+        "suffrage",
+        "movement",
+        "fight",
+        "equality"
       ],
-      "opening": "On March 25, 1911, at the Triangle Shirtwaist Factory in New York City, a catastrophic fire claimed the lives of 146 workers, many of whom were young immigrant women. One of the most harrowing aspects of this tragedy was the failure of the building's rear fire escape, which collapsed under the weight of fleeing workers, sending them tumbling into the courtyard below.",
-      "contentChars": 2501
+      "opening": "The Fight for Women's Suffrage in the United States In the early 20th century, the struggle for women's suffrage reached a pivotal moment in the United States. After decades of activism, on June 4, 1919, Congress passed the 19th Amendment, granting women the right to vote.",
+      "contentChars": 16819
     }
   ]
 }

@@ -246,6 +246,42 @@
       ],
       "heldAt": "2026-12-15T07:30:15.348Z",
       "status": "editorial_review"
+    },
+    {
+      "slug": "haymarket-aftermath-trials",
+      "title": "After Haymarket: The Trials, Executions, and Pardons That Remade Labor Politics",
+      "format": "full",
+      "action": "hold_for_review",
+      "queueId": "haymarket-aftermath-trials",
+      "blocks": [],
+      "holds": [
+        {
+          "reason": "missing_image",
+          "errors": [
+            "missing image.card"
+          ]
+        }
+      ],
+      "heldAt": "2026-12-16T19:54:01.586Z",
+      "status": "editorial_review"
+    },
+    {
+      "slug": "gulf-of-tonkin-resolution-aftermath",
+      "title": "After the Gulf of Tonkin: How a Resolution Became a Blank Check for War",
+      "format": "full",
+      "action": "hold_for_review",
+      "queueId": "gulf-of-tonkin-resolution-aftermath",
+      "blocks": [],
+      "holds": [
+        {
+          "reason": "missing_image",
+          "errors": [
+            "missing image.card"
+          ]
+        }
+      ],
+      "heldAt": "2026-12-16T19:57:55.986Z",
+      "status": "editorial_review"
     }
   ]
 }

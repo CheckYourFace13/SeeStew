@@ -8025,11 +8025,24 @@
       "imageSearchTerms": [
         "Haymarket trial pardons 1886"
       ],
-      "status": "pending",
+      "status": "editorial_review",
       "publishedSlug": null,
       "publishedAt": null,
       "eventYear": 1886,
-      "historicalEra": "reconstruction-gilded-age"
+      "historicalEra": "reconstruction-gilded-age",
+      "editorialHold": {
+        "action": "hold_for_review",
+        "at": "2026-12-16T19:54:01.584Z",
+        "blocks": [],
+        "holds": [
+          {
+            "reason": "missing_image",
+            "errors": [
+              "missing image.card"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "gulf-of-tonkin-resolution-aftermath",
@@ -8072,11 +8085,24 @@
       "imageSearchTerms": [
         "Gulf of Tonkin Resolution 1964"
       ],
-      "status": "pending",
+      "status": "editorial_review",
       "publishedSlug": null,
       "publishedAt": null,
       "eventYear": 1964,
-      "historicalEra": "postwar-cold-war"
+      "historicalEra": "postwar-cold-war",
+      "editorialHold": {
+        "action": "hold_for_review",
+        "at": "2026-12-16T19:57:55.984Z",
+        "blocks": [],
+        "holds": [
+          {
+            "reason": "missing_image",
+            "errors": [
+              "missing image.card"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "federal-reserve-creation-1913",
@@ -8164,9 +8190,10 @@
           "url": "https://www.smithsonianmag.com/history/womens-suffrage-timeline-180960292/"
         }
       ],
-      "status": "pending",
-      "publishedSlug": null,
-      "publishedAt": null
+      "status": "published",
+      "publishedSlug": "women-suffrage-movement",
+      "publishedAt": "2026-12-16T20:01:03.889Z",
+      "seasonalPick": false
     },
     {
       "id": "civil-rights-movement",
