@@ -1,0 +1,45 @@
+{
+  "slug": "qr-triangle-fire-escape",
+  "title": "The Fire Escape That Collapsed at Triangle",
+  "excerpt": "At Triangle Shirtwaist, a rear fire escape peeled away from the building — dropping workers into the courtyard. (Triangle fire escape collapse)",
+  "seoTitle": "Triangle fire escape collapse",
+  "seoDescription": "At Triangle Shirtwaist, a rear fire escape peeled away from the building — dropping workers into the courtyard. (Triangle fire escape collapse)",
+  "readMinutes": 2,
+  "category": "Crime",
+  "format": "quick-read",
+  "eventYear": 1911,
+  "historicalEra": "progressive-wwi",
+  "parentArticleSlug": "triangle-shirtwaist-fire-1911",
+  "editorialAngle": "Collapsing rear fire escape during Triangle Shirtwaist fire",
+  "canonicalEventId": "triangle-fire-escape::1911",
+  "relatedArticleSlugs": [
+    "triangle-shirtwaist-fire-1911"
+  ],
+  "content": "On March 25, 1911, at the Triangle Shirtwaist Factory in New York City, a catastrophic fire claimed the lives of 146 workers, many of whom were young immigrant women. One of the most harrowing aspects of this tragedy was the failure of the building's rear fire escape, which collapsed under the weight of fleeing workers, sending them tumbling into the courtyard below. This mechanical failure contributed to the high death toll and highlighted the dire safety conditions in industrial workplaces of the era.\n\nThe Triangle Shirtwaist Factory was located on the top three floors of the Asch Building in Manhattan. It was a sweatshop, notorious for its poor working conditions, where workers faced long hours, low wages, and hazardous environments. When the fire broke out, workers attempted to escape through the rear fire escape, which was supposed to provide a safe exit. However, the escape was poorly constructed and inadequately maintained. As workers rushed to escape the flames, the fire escape, made of iron, buckled and detached from the building, leading to a horrifying drop for those who had relied on it for safety [1].\n\nThis incident was not just a tragic accident; it was a wake-up call for labor rights and workplace safety. The fire exposed the negligence of factory owners, who prioritized profit over the safety of their employees. In the aftermath, public outrage grew, leading to significant changes in labor laws and safety regulations across the United States. Investigations revealed that many exit doors were locked to prevent theft, trapping workers inside and exacerbating the disaster [2]. The Triangle fire became a catalyst for the labor movement, prompting reforms that would improve working conditions in factories nationwide.\n\nThe failure of the fire escape at Triangle serves as a stark reminder of the consequences of inadequate safety measures. It underscored the importance of proper building codes and the need for accountability among employers. The tragedy not only claimed lives but also ignited a movement that would lead to the establishment of more rigorous safety standards, ensuring that such a disaster would not be repeated.\n\nIn the years following the fire, New York State enacted numerous labor laws, including regulations on fire safety, building codes, and workers' rights. The Triangle Shirtwaist Factory fire remains a pivotal moment in American history, illustrating the critical need for workplace safety and the ongoing struggle for workers' rights.\n\n## Sources\n\n1. Triangle Shirtwaist Factory Fire — *U.S. Department of Labor*. [Link](https://www.dol.gov/general/aboutdol/history/trianglefire)\n2. Remembering the Triangle Fire — *Cornell ILR*. [Link](https://trianglefire.ilr.cornell.edu/)\n3. Triangle fire — *Library of Congress*. [Link](https://www.loc.gov/)",
+  "references": [
+    {
+      "title": "Triangle Shirtwaist Factory Fire",
+      "publisher": "U.S. Department of Labor",
+      "url": "https://www.dol.gov/general/aboutdol/history/trianglefire"
+    },
+    {
+      "title": "Remembering the Triangle Fire",
+      "publisher": "Cornell ILR",
+      "url": "https://trianglefire.ilr.cornell.edu/"
+    },
+    {
+      "title": "Triangle fire",
+      "publisher": "Library of Congress",
+      "url": "https://www.loc.gov/"
+    }
+  ],
+  "image": {
+    "card": "/stories/qr-triangle-fire-escape/card.jpg",
+    "hero": "/stories/qr-triangle-fire-escape/card.jpg",
+    "alt": "The Fire Escape That Collapsed at Triangle",
+    "credit": "Library of Congress",
+    "sourcePageUrl": "https://blogs.loc.gov/teachers/2014/03/the-triangle-shirtwaist-factory-fire-exploring-tragedy-and-reform-with-primary-sources/"
+  },
+  "relatedVideoId": null,
+  "createdAt": "2026-12-16T06:55:00.166Z"
+}

@@ -1003,11 +1003,14 @@
       "imageSearchTerms": [
         "Triangle Shirtwaist fire escape"
       ],
-      "status": "pending",
+      "status": "published",
       "format": "quick-read",
       "eventYear": 1911,
       "historicalEra": "progressive-wwi",
-      "canonicalEventId": "triangle-fire-escape::1911"
+      "canonicalEventId": "triangle-fire-escape::1911",
+      "publishedSlug": "qr-triangle-fire-escape",
+      "publishedAt": "2026-12-16T06:55:00.166Z",
+      "seasonalPick": false
     },
     {
       "id": "qr-kent-state-guard-orders",

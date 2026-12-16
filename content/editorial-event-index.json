@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T04:42:37.473Z",
-  "publishedCount": 191,
-  "queueCount": 29,
+  "generatedAt": "2026-12-16T06:55:00.285Z",
+  "publishedCount": 192,
+  "queueCount": 28,
   "entries": [
     {
       "slug": "able-archer-83",
@@ -5178,6 +5178,36 @@
       "contentChars": 12833
     },
     {
+      "slug": "winter-war-1776-1777",
+      "title": "The Winter War: George Washington's Struggles in the Revolutionary War",
+      "excerpt": "Explore the harsh winter of 1776-1777, where George Washington faced immense challenges while rallying his troops during the Revolutionary War.",
+      "format": "full",
+      "source": "published",
+      "eventYear": 1776,
+      "publishedAt": "2026-12-16T04:41:47.730Z",
+      "parentArticleSlug": null,
+      "editorialAngle": null,
+      "canonicalEventId": "winter-war-1776::1776",
+      "titleEventKey": "winter-war-george-washington-struggles-revolutionary-war::1776",
+      "places": [
+        "washington",
+        "pennsylvania",
+        "boston",
+        "new york",
+        "new jersey"
+      ],
+      "namedHints": [
+        "winter",
+        "war",
+        "george",
+        "washington's",
+        "struggles",
+        "revolutionary"
+      ],
+      "opening": "The Harsh Winter of 1776-1777: George Washington's Struggles at Valley Forge During the winter of 1776-1777, General George Washington faced one of the most formidable challenges of the American Revolutionary War. As his Continental Army retreated from the British forces, they found themselves encamped at Valley Forge, Pennsylvania, where they endured a brutal winter marked by extreme cold, food shortages, and dwindling morale.",
+      "contentChars": 10638
+    },
+    {
       "slug": "wounded-knee-1973",
       "title": "Wounded Knee 1973: The 71-Day Siege That Put Native Rights on National TV",
       "excerpt": "AIM activists seized a town; the FBI surrounded them; and two federal agents died in the standoff’s aftermath.",
@@ -5897,30 +5927,6 @@
       "contentChars": 304
     },
     {
-      "slug": "qr-triangle-fire-escape",
-      "title": "The Fire Escape That Collapsed at Triangle",
-      "excerpt": "At Triangle Shirtwaist, a rear fire escape peeled away from the building — dropping workers into the courtyard.",
-      "format": "quick-read",
-      "source": "queue-quick-read",
-      "eventYear": 1911,
-      "publishedAt": null,
-      "parentArticleSlug": "triangle-shirtwaist-fire-1911",
-      "editorialAngle": "Collapsing rear fire escape during Triangle Shirtwaist fire",
-      "canonicalEventId": "triangle-fire-escape::1911",
-      "titleEventKey": "fire-escape-collapsed-triangle::1911",
-      "places": [
-        "triangle"
-      ],
-      "namedHints": [
-        "fire",
-        "escape",
-        "collapsed",
-        "triangle"
-      ],
-      "opening": "At Triangle Shirtwaist, a rear fire escape peeled away from the building — dropping workers into the courtyard. Fire-escape failure as a distinct mechanical detail — companion to the locked-door Quick Read, not a repeat.",
-      "contentChars": 282
-    },
-    {
       "slug": "qr-kent-state-guard-orders",
       "title": "What the Guard Was Ordered to Do at Kent State",
       "excerpt": "On May 4, 1970, Ohio National Guard troops on campus opened fire — after orders and a tense advance that still fuels debate.",
@@ -5945,34 +5951,29 @@
       "contentChars": 251
     },
     {
-      "slug": "winter-war-1776-1777",
-      "title": "The Winter War: George Washington's Struggles in the Revolutionary War",
-      "excerpt": "Explore the harsh winter of 1776-1777, where George Washington faced immense challenges while rallying his troops during the Revolutionary War.",
-      "format": "full",
+      "slug": "qr-triangle-fire-escape",
+      "title": "The Fire Escape That Collapsed at Triangle",
+      "excerpt": "At Triangle Shirtwaist, a rear fire escape peeled away from the building — dropping workers into the courtyard. (Triangle fire escape collapse)",
+      "format": "quick-read",
       "source": "published",
-      "eventYear": 1776,
-      "publishedAt": "2026-12-16T04:41:47.730Z",
-      "parentArticleSlug": null,
-      "editorialAngle": null,
-      "canonicalEventId": "winter-war-1776::1776",
-      "titleEventKey": "winter-war-george-washington-struggles-revolutionary-war::1776",
+      "eventYear": 1911,
+      "publishedAt": "2026-12-16T06:55:00.166Z",
+      "parentArticleSlug": "triangle-shirtwaist-fire-1911",
+      "editorialAngle": "Collapsing rear fire escape during Triangle Shirtwaist fire",
+      "canonicalEventId": "triangle-fire-escape::1911",
+      "titleEventKey": "fire-escape-collapsed-triangle::1911",
       "places": [
-        "washington",
-        "pennsylvania",
-        "boston",
-        "new york",
-        "new jersey"
+        "triangle",
+        "new york"
       ],
       "namedHints": [
-        "winter",
-        "war",
-        "george",
-        "washington's",
-        "struggles",
-        "revolutionary"
+        "fire",
+        "escape",
+        "collapsed",
+        "triangle"
       ],
-      "opening": "The Harsh Winter of 1776-1777: George Washington's Struggles at Valley Forge During the winter of 1776-1777, General George Washington faced one of the most formidable challenges of the American Revolutionary War. As his Continental Army retreated from the British forces, they found themselves encamped at Valley Forge, Pennsylvania, where they endured a brutal winter marked by extreme cold, food shortages, and dwindling morale.",
-      "contentChars": 10638
+      "opening": "On March 25, 1911, at the Triangle Shirtwaist Factory in New York City, a catastrophic fire claimed the lives of 146 workers, many of whom were young immigrant women. One of the most harrowing aspects of this tragedy was the failure of the building's rear fire escape, which collapsed under the weight of fleeing workers, sending them tumbling into the courtyard below.",
+      "contentChars": 2501
     }
   ]
 }
