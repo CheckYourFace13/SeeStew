@@ -4220,6 +4220,210 @@
       ],
       "fullPending": 30,
       "qrPending": 2
+    },
+    {
+      "at": "2026-12-16T01:50:42.158Z",
+      "dryRun": false,
+      "discover": true,
+      "seasonal": [
+        {
+          "id": "christmas",
+          "daysUntilPeak": 10,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "new-years",
+          "daysUntilPeak": 17,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "mlk-day",
+          "daysUntilPeak": 34,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "fall-history",
+          "daysUntilPeak": -40,
+          "discoveryActive": false,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "winter-history",
+          "daysUntilPeak": 50,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "black-history-month",
+          "daysUntilPeak": 61,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": false
+        }
+      ],
+      "seededFull": 0,
+      "seededQr": 0,
+      "discoveredFull": [],
+      "discoveredQr": [],
+      "rejected": [
+        {
+          "id": "winter-war-1776",
+          "reasons": [
+            "overlap hold_for_review vs winter-war-1776-1777: ambiguous_overlap"
+          ]
+        },
+        {
+          "id": "great-blizzard-1888",
+          "reasons": [
+            "source URL probe failed: https://www.weather.gov/okx/BlizzardOf1888 → HTTP 404; https://www.nyhistory.org/exhibitions/great-blizzard-1888 → HTTP 403; https://www.ametsoc.org/ams/index.cfm/about-ams/ams-history/ams-archives/the-blizzard-of-1888/ → HTTP 403"
+          ]
+        },
+        {
+          "id": "chicago-race-riots-1919",
+          "reasons": [
+            "source URL probe failed: https://www.chicagohistory.org/chicago-race-riot-1919/ → HTTP 403; https://nmaahc.si.edu/explore/stories/red-summer-1919 → HTTP 403; https://www.loc.gov/exhibits/american-lives/race-riots-of-1919.html → This operation was aborted; https://www.historians.org/publications-and-directories/perspectives-on-history/december-2019/the-chicago-race-riot-of-1919 → HTTP 403"
+          ]
+        },
+        {
+          "id": "michigan-ice-storm-1976",
+          "reasons": [
+            "source URL probe failed: https://www.weather.gov/dtx/ice_storm_1976 → HTTP 404; https://www.michigan.gov/dnr/0,4570,7-153-10370_12145_12146-21446--,00.html → HTTP 404; https://www.michigan.gov/hal/0,1607,7-160-17445_17446-46346--,00.html → HTTP 404"
+          ]
+        },
+        {
+          "id": "red-summer-1919",
+          "reasons": [
+            "source URL probe failed: https://nmaahc.si.edu/explore/stories/red-summer-1919 → HTTP 403; https://www.loc.gov/exhibits/american-lives/the-red-summer.html → This operation was aborted; https://www.historians.org/publications-and-directories/perspectives-on-history/december-2019/the-red-summer-of-1919 → HTTP 403; https://www.chicagohistory.org/red-summer/ → HTTP 404"
+          ]
+        },
+        {
+          "id": "winter-olympics-1932",
+          "reasons": [
+            "id already in queue: winter-olympics-1932"
+          ]
+        },
+        {
+          "id": "tuskegee-airmen-wwii",
+          "reasons": [
+            "source URL probe failed: https://www.nps.gov/articles/tuskegee-airmen.htm → HTTP 404; https://airandspace.si.edu/explore-and-learn/topics/tuskegee-airmen → HTTP 404; https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104568/tuskegee-airmen → This operation was aborted; https://www.loc.gov/exhibits/tuskegee/tuskegee.html → This operation was aborted"
+          ]
+        },
+        {
+          "id": "qr-001",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-002",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-003",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-004",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-005",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        }
+      ],
+      "fullPending": 28,
+      "qrPending": 2
     }
   ]
 }
