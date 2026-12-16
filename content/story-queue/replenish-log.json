@@ -4424,6 +4424,190 @@
       ],
       "fullPending": 28,
       "qrPending": 2
+    },
+    {
+      "at": "2026-12-16T16:38:12.405Z",
+      "dryRun": false,
+      "discover": true,
+      "seasonal": [
+        {
+          "id": "christmas",
+          "daysUntilPeak": 9,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "new-years",
+          "daysUntilPeak": 16,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "mlk-day",
+          "daysUntilPeak": 33,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "fall-history",
+          "daysUntilPeak": -40,
+          "discoveryActive": false,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "winter-history",
+          "daysUntilPeak": 50,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "black-history-month",
+          "daysUntilPeak": 61,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": false
+        }
+      ],
+      "seededFull": 0,
+      "seededQr": 0,
+      "discoveredFull": [],
+      "discoveredQr": [],
+      "rejected": [
+        {
+          "id": "winter-war-disaster-1777",
+          "reasons": [
+            "overlap hold_for_review vs winter-war-1776-1777: ambiguous_overlap"
+          ]
+        },
+        {
+          "id": "new-york-city-blizzard-1888",
+          "reasons": [
+            "source URL probe failed: https://www.weather.gov/okx/Blizzardof1888 → HTTP 404; https://nyhistory.org/exhibit/the-great-blizzard-of-1888 → HTTP 403; https://www.nytimes.com/1988/03/13/nyregion/the-blizzard-of-1888-a-new-york-city-disaster.html → HTTP 403; https://weather.com/news/news/blizzard-of-1888 → HTTP 404"
+          ]
+        },
+        {
+          "id": "chicago-race-riots-1919",
+          "reasons": [
+            "overlap hold_for_review vs chicago-race-riot-1919: ambiguous_overlap"
+          ]
+        },
+        {
+          "id": "west-point-eggnog-riot-1826",
+          "reasons": [
+            "source URL probe failed: https://www.westpoint.edu/museum/eggnog-riot → HTTP 403; https://www.usma.edu/eggnog-riot → HTTP 403; https://www.nytimes.com/2001/12/23/nyregion/the-west-point-eggnog-riot-of-1826.html → HTTP 403"
+          ]
+        },
+        {
+          "id": "winter-soldiers-1776",
+          "reasons": [
+            "source URL probe failed: https://www.loc.gov/item/2004662190/ → HTTP 403; https://www.nps.gov/revwar/american_revolution.htm → HTTP 404; https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/washingtons-army-the-winter-of-1776/ → HTTP 403; https://www.battlefields.org/learn/articles/winter-1776-turning-point-american-revolution → HTTP 404"
+          ]
+        },
+        {
+          "id": "winter-olympics-1932",
+          "reasons": [
+            "id already in queue: winter-olympics-1932"
+          ]
+        },
+        {
+          "id": "winter-civil-rights-1963",
+          "reasons": [
+            "source URL probe failed: https://www.nps.gov/articles/civil-rights-movement-1963.htm → HTTP 404; https://www.loc.gov/exhibits/civil-rights-timeline/civil-rights-movement-timeline.html → HTTP 404; https://nmaahc.si.edu/explore/stories/collection/winter-protests-civil-rights-movement → HTTP 403; https://www.americanhistorymag.com/civil-rights-protests-1963 → HTTP 403"
+          ]
+        },
+        {
+          "id": "qr-001",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-002",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-003",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-004",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-005",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        }
+      ],
+      "fullPending": 27,
+      "qrPending": 1
     }
   ]
 }
