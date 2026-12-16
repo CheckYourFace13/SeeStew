@@ -9306,9 +9306,10 @@
           "url": "https://history.army.mil/html/books/revwar/index.html"
         }
       ],
-      "status": "pending",
-      "publishedSlug": null,
-      "publishedAt": null
+      "status": "published",
+      "publishedSlug": "winter-war-1776-1777",
+      "publishedAt": "2026-12-16T04:42:37.377Z",
+      "seasonalPick": true
     },
     {
       "id": "the-1977-woodstock-festival",

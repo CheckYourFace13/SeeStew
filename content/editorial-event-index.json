@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T07:32:04.608Z",
-  "publishedCount": 190,
-  "queueCount": 30,
+  "generatedAt": "2026-12-16T04:42:37.473Z",
+  "publishedCount": 191,
+  "queueCount": 29,
   "entries": [
     {
       "slug": "able-archer-83",
@@ -3027,6 +3027,34 @@
       "contentChars": 11647
     },
     {
+      "slug": "oregon-trail-whitman-massacre-1847",
+      "title": "The Whitman Massacre: A Mission, an Epidemic, and a Cascade of Violence",
+      "excerpt": "In 1847 Cayuse men killed missionaries Marcus and Narcissa Whitman — after a measles epidemic devastated Native communities. (Whitman Massacre)",
+      "format": "full",
+      "source": "published",
+      "eventYear": 1847,
+      "publishedAt": "2026-12-15T07:31:19.287Z",
+      "parentArticleSlug": null,
+      "editorialAngle": null,
+      "canonicalEventId": "oregon-trail-whitman-massacre::1847",
+      "titleEventKey": "whitman-massacre-mission-epidemic-cascade-violence::1847",
+      "places": [
+        "oregon",
+        "washington",
+        "missouri"
+      ],
+      "namedHints": [
+        "whitman",
+        "massacre",
+        "mission",
+        "epidemic",
+        "cascade",
+        "violence"
+      ],
+      "opening": "The Whitman Massacre: A Tragic Convergence in 1847 Oregon In November 1847, a group of Cayuse men attacked the Whitman Mission in present-day Walla Walla, Washington, killing missionaries Marcus and Narcissa Whitman along with several others [1]. This violent act was not an isolated incident but rather the culmination of rising tensions between Native American tribes and white settlers, exacerbated by a devastating measles epidemic that struck the region [2].",
+      "contentChars": 11477
+    },
+    {
       "slug": "osage-murders-reign-of-terror",
       "title": "The Osage Murders: When Oil Wealth Made Native Headrights Worth Killing For",
       "excerpt": "Dozens of Osage citizens died under suspicious circumstances in 1920s Oklahoma — a conspiracy for oil money.",
@@ -5847,32 +5875,6 @@
       "contentChars": 229
     },
     {
-      "slug": "winter-war-1776-1777",
-      "title": "The Winter War: George Washington's Struggles in the Revolutionary War",
-      "excerpt": "Explore the harsh winter of 1776-1777, where George Washington faced immense challenges while rallying his troops during the Revolutionary War.",
-      "format": "full",
-      "source": "queue-full",
-      "eventYear": 1776,
-      "publishedAt": null,
-      "parentArticleSlug": null,
-      "editorialAngle": "Focus on the winter encampments at Valley Forge and the impact of weather on troop morale and strategy.",
-      "canonicalEventId": "winter-war-1776::1776",
-      "titleEventKey": "winter-war-george-washington-struggles-revolutionary-war::1776",
-      "places": [
-        "washington"
-      ],
-      "namedHints": [
-        "winter",
-        "war",
-        "george",
-        "washington's",
-        "struggles",
-        "revolutionary"
-      ],
-      "opening": "Explore the harsh winter of 1776-1777, where George Washington faced immense challenges while rallying his troops during the Revolutionary War. Focus on the winter encampments at Valley Forge and the impact of weather on troop morale and strategy.",
-      "contentChars": 331
-    },
-    {
       "slug": "the-1977-woodstock-festival",
       "title": "The 1977 Woodstock Festival: A Cultural Milestone",
       "excerpt": "Explore the legacy of the 1977 Woodstock Festival, which celebrated peace, love, and music amidst a turbulent era.",
@@ -5943,32 +5945,34 @@
       "contentChars": 251
     },
     {
-      "slug": "oregon-trail-whitman-massacre-1847",
-      "title": "The Whitman Massacre: A Mission, an Epidemic, and a Cascade of Violence",
-      "excerpt": "In 1847 Cayuse men killed missionaries Marcus and Narcissa Whitman — after a measles epidemic devastated Native communities. (Whitman Massacre)",
+      "slug": "winter-war-1776-1777",
+      "title": "The Winter War: George Washington's Struggles in the Revolutionary War",
+      "excerpt": "Explore the harsh winter of 1776-1777, where George Washington faced immense challenges while rallying his troops during the Revolutionary War.",
       "format": "full",
       "source": "published",
-      "eventYear": 1847,
-      "publishedAt": "2026-12-15T07:31:19.287Z",
+      "eventYear": 1776,
+      "publishedAt": "2026-12-16T04:41:47.730Z",
       "parentArticleSlug": null,
       "editorialAngle": null,
-      "canonicalEventId": "oregon-trail-whitman-massacre::1847",
-      "titleEventKey": "whitman-massacre-mission-epidemic-cascade-violence::1847",
+      "canonicalEventId": "winter-war-1776::1776",
+      "titleEventKey": "winter-war-george-washington-struggles-revolutionary-war::1776",
       "places": [
-        "oregon",
         "washington",
-        "missouri"
+        "pennsylvania",
+        "boston",
+        "new york",
+        "new jersey"
       ],
       "namedHints": [
-        "whitman",
-        "massacre",
-        "mission",
-        "epidemic",
-        "cascade",
-        "violence"
+        "winter",
+        "war",
+        "george",
+        "washington's",
+        "struggles",
+        "revolutionary"
       ],
-      "opening": "The Whitman Massacre: A Tragic Convergence in 1847 Oregon In November 1847, a group of Cayuse men attacked the Whitman Mission in present-day Walla Walla, Washington, killing missionaries Marcus and Narcissa Whitman along with several others [1]. This violent act was not an isolated incident but rather the culmination of rising tensions between Native American tribes and white settlers, exacerbated by a devastating measles epidemic that struck the region [2].",
-      "contentChars": 11477
+      "opening": "The Harsh Winter of 1776-1777: George Washington's Struggles at Valley Forge During the winter of 1776-1777, General George Washington faced one of the most formidable challenges of the American Revolutionary War. As his Continental Army retreated from the British forces, they found themselves encamped at Valley Forge, Pennsylvania, where they endured a brutal winter marked by extreme cold, food shortages, and dwindling morale.",
+      "contentChars": 10638
     }
   ]
 }
