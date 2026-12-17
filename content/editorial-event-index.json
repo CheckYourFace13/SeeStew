@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T16:31:16.069Z",
-  "publishedCount": 194,
-  "queueCount": 22,
+  "generatedAt": "2026-12-17T18:51:26.782Z",
+  "publishedCount": 195,
+  "queueCount": 21,
   "entries": [
     {
       "slug": "able-archer-83",
@@ -1365,6 +1365,40 @@
       ],
       "opening": "The Flint Water Crisis: A Cost-Cutting Measure with Dire Consequences In April 2014, the city of Flint, Michigan, made a controversial decision that would lead to a public health crisis affecting thousands of its residents. In an effort to save money, city officials switched the drinking water source from Lake Huron to the Flint River.",
       "contentChars": 11675
+    },
+    {
+      "slug": "freedom-riders-1961",
+      "title": "The Freedom Rides: Testing Supreme Court Rulings on Interstate Buses",
+      "excerpt": "Interracial teams rode buses into the Deep South in 1961 — and met firebombs, beatings, and federal intervention. (Freedom Riders 1961)",
+      "format": "full",
+      "source": "published",
+      "eventYear": 1961,
+      "publishedAt": "2026-12-17T16:28:55.474Z",
+      "parentArticleSlug": null,
+      "editorialAngle": null,
+      "canonicalEventId": "freedom-riders::1961",
+      "titleEventKey": "freedom-rides-testing-supreme-court-rulings-interstate-buses::1961",
+      "places": [
+        "alabama",
+        "mississippi",
+        "virginia",
+        "washington",
+        "orleans",
+        "north carolina",
+        "tennessee"
+      ],
+      "namedHints": [
+        "freedom",
+        "rides",
+        "testing",
+        "supreme",
+        "court",
+        "rulings",
+        "interstate",
+        "buses"
+      ],
+      "opening": "The Freedom Rides of 1961: A Bold Challenge to Segregation In the spring of 1961, a group of courageous activists known as the Freedom Riders embarked on a mission to challenge segregation on interstate buses in the Deep South. Organized by the Congress of Racial Equality (CORE), these interracial teams sought to test the enforcement of Supreme Court rulings that declared segregation in interstate travel unconstitutional.",
+      "contentChars": 11039
     },
     {
       "slug": "fu-go-balloon-bombs",
@@ -5828,11 +5862,11 @@
     {
       "slug": "qr-kent-state-guard-orders",
       "title": "What the Guard Was Ordered to Do at Kent State",
-      "excerpt": "On May 4, 1970, Ohio National Guard troops on campus opened fire — after orders and a tense advance that still fuels debate.",
+      "excerpt": "On May 4, 1970, Ohio National Guard troops on campus opened fire — after orders and a tense advance that still fuels debate. (Kent State National Guard orders)",
       "format": "quick-read",
-      "source": "queue-quick-read",
+      "source": "published",
       "eventYear": 1970,
-      "publishedAt": null,
+      "publishedAt": "2026-12-17T18:51:26.691Z",
       "parentArticleSlug": "kent-state-shootings-1970",
       "editorialAngle": "National Guard orders and advance before Kent State shootings",
       "canonicalEventId": "kent-state-orders::1970",
@@ -5846,42 +5880,8 @@
         "kent",
         "state"
       ],
-      "opening": "On May 4, 1970, Ohio National Guard troops on campus opened fire — after orders and a tense advance that still fuels debate. Orders and the moments before the volley — not a full campus-politics essay.",
-      "contentChars": 251
-    },
-    {
-      "slug": "freedom-riders-1961",
-      "title": "The Freedom Rides: Testing Supreme Court Rulings on Interstate Buses",
-      "excerpt": "Interracial teams rode buses into the Deep South in 1961 — and met firebombs, beatings, and federal intervention. (Freedom Riders 1961)",
-      "format": "full",
-      "source": "published",
-      "eventYear": 1961,
-      "publishedAt": "2026-12-17T16:28:55.474Z",
-      "parentArticleSlug": null,
-      "editorialAngle": null,
-      "canonicalEventId": "freedom-riders::1961",
-      "titleEventKey": "freedom-rides-testing-supreme-court-rulings-interstate-buses::1961",
-      "places": [
-        "alabama",
-        "mississippi",
-        "virginia",
-        "washington",
-        "orleans",
-        "north carolina",
-        "tennessee"
-      ],
-      "namedHints": [
-        "freedom",
-        "rides",
-        "testing",
-        "supreme",
-        "court",
-        "rulings",
-        "interstate",
-        "buses"
-      ],
-      "opening": "The Freedom Rides of 1961: A Bold Challenge to Segregation In the spring of 1961, a group of courageous activists known as the Freedom Riders embarked on a mission to challenge segregation on interstate buses in the Deep South. Organized by the Congress of Racial Equality (CORE), these interracial teams sought to test the enforcement of Supreme Court rulings that declared segregation in interstate travel unconstitutional.",
-      "contentChars": 11039
+      "opening": "On May 4, 1970, at Kent State University in Ohio, members of the Ohio National Guard fired into a crowd of students, killing four and injuring nine others. This tragic event unfolded after a series of escalating tensions surrounding protests against the Vietnam War, particularly following the U.S.",
+      "contentChars": 2330
     }
   ]
 }

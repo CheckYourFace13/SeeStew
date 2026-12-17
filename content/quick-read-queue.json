@@ -1047,11 +1047,14 @@
       "imageSearchTerms": [
         "Kent State Guard 1970"
       ],
-      "status": "pending",
+      "status": "published",
       "format": "quick-read",
       "eventYear": 1970,
       "historicalEra": "postwar-cold-war",
-      "canonicalEventId": "kent-state-orders::1970"
+      "canonicalEventId": "kent-state-orders::1970",
+      "publishedSlug": "qr-kent-state-guard-orders",
+      "publishedAt": "2026-12-17T18:51:26.692Z",
+      "seasonalPick": false
     }
   ]
 }
