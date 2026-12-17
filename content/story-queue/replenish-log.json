@@ -4608,6 +4608,198 @@
       ],
       "fullPending": 27,
       "qrPending": 1
+    },
+    {
+      "at": "2026-12-17T12:15:53.764Z",
+      "dryRun": false,
+      "discover": true,
+      "seasonal": [
+        {
+          "id": "christmas",
+          "daysUntilPeak": 8,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "new-years",
+          "daysUntilPeak": 15,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "mlk-day",
+          "daysUntilPeak": 32,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "fall-history",
+          "daysUntilPeak": -41,
+          "discoveryActive": false,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "winter-history",
+          "daysUntilPeak": 49,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": true
+        },
+        {
+          "id": "valentines",
+          "daysUntilPeak": 59,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": false
+        },
+        {
+          "id": "black-history-month",
+          "daysUntilPeak": 60,
+          "discoveryActive": true,
+          "publishActive": true,
+          "featureActive": false
+        }
+      ],
+      "seededFull": 0,
+      "seededQr": 0,
+      "discoveredFull": [],
+      "discoveredQr": [],
+      "rejected": [
+        {
+          "id": "winter-warriors-1776",
+          "reasons": [
+            "only 1 credible sources (need 2+)"
+          ]
+        },
+        {
+          "id": "new-york-city-blizzard-1888",
+          "reasons": [
+            "source URL probe failed: https://www.weather.gov/okx/Blizzard1888 → HTTP 404; https://nyhistory.org/exhibit/the-great-blizzard-of-1888 → HTTP 403; https://www.loc.gov/item/ihas.200035091/ → HTTP 403; https://www.weatherwise.com/archives/1888-blizzard → This operation was aborted"
+          ]
+        },
+        {
+          "id": "civil-rights-sit-ins-1960",
+          "reasons": [
+            "non-https source"
+          ]
+        },
+        {
+          "id": "chicago-heat-wave-1995",
+          "reasons": [
+            "source URL probe failed: https://press.uchicago.edu/ucp/books/book/chicago/H/bo3638120.html → HTTP 404; https://www.cdc.gov/disasters/extremeheat/heatwave.html → HTTP 404; https://www.chicago.gov/city/en/depts/cdph/provdrs/health/alerts/1995_heat_wave.html → HTTP 404; https://www.noaa.gov/urban-heat-waves-chicago-experience → HTTP 403"
+          ]
+        },
+        {
+          "id": "the-egg-nog-riot-1826",
+          "reasons": [
+            "source URL probe failed: https://www.westpoint.edu/history/Pages/Eggnog-Riot.aspx → HTTP 403; https://www.usma.edu/academics/SitePages/EggnogRiot.aspx → HTTP 403; https://www.nytimes.com/2006/12/24/us/24eggnog.html → HTTP 403; https://www.smithsonianmag.com/history/the-eggnog-riot-of-1826-1008341/ → HTTP 404"
+          ]
+        },
+        {
+          "id": "the-1918-influenza-pandemic",
+          "reasons": [
+            "source URL probe failed: https://www.cdc.gov/flu/pandemic-resources/1918-pandemic.html → HTTP 404; https://www.archives.gov/exhibits/influenza-1918 → HTTP 404; https://americanhistory.si.edu/collections/search/object/nmah_1385685 → HTTP 403"
+          ]
+        },
+        {
+          "id": "the-1936-dust-bowl",
+          "reasons": [
+            "source URL probe failed: https://www.nps.gov/articles/dust-bowl.htm → HTTP 404; https://www.usgs.gov/special-topic/water-science-school/science/great-plains-drought-1930s → HTTP 404; https://www.loc.gov/teachers/classroommaterials/presentationsandactivities/presentations/dustbowl/ → This operation was aborted; https://www.archives.gov/exhibits/dustbowl/ → HTTP 404"
+          ]
+        },
+        {
+          "id": "qr-001",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-002",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-003",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        },
+        {
+          "id": "qr-004",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined",
+            "parent not published: battle-of-bulge-1944"
+          ]
+        },
+        {
+          "id": "qr-005",
+          "reasons": [
+            "title too short",
+            "hook too short",
+            "missing category",
+            "angle too short",
+            "only 0 credible sources (need 2+)",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "non-https source",
+            "source missing title",
+            "source missing publisher",
+            "duplicate URL undefined"
+          ]
+        }
+      ],
+      "fullPending": 24,
+      "qrPending": 1
     }
   ]
 }
