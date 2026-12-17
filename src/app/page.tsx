@@ -93,6 +93,9 @@ export default async function HomePage() {
             <Link href="/on-this-day" className="underline hover:text-brand-bright">
               On This Day
             </Link>
+            <Link href="/hubs/forgotten-history" className="underline hover:text-brand-bright">
+              Forgotten History
+            </Link>
           </nav>
           {topics.length > 0 && (
             <nav

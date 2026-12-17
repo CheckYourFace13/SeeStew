@@ -35,7 +35,12 @@ export default function TopicsPage() {
       <p className="mt-3 max-w-3xl text-lg text-ink-muted">
         Explore hard-to-believe American history by subject — forgotten disasters, military
         near-misses, political scandals, and shocking true stories. Only topics with published
-        stories appear here. Every piece lists named sources.
+        stories appear here. Every piece lists named sources. For stories that fell out of
+        the survey course, start with the{" "}
+        <Link href="/hubs/forgotten-history" className="text-brand-mid underline">
+          Forgotten History
+        </Link>{" "}
+        hub.
       </p>
 
       {topics.length === 0 ? (

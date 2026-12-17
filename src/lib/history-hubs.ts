@@ -5,6 +5,12 @@
 
 import type { Article } from "./articles";
 import {
+  FORGOTTEN_HISTORY_ENTRIES,
+  FORGOTTEN_HISTORY_INTRO,
+  FORGOTTEN_HISTORY_MAX,
+  forgottenHistoryHooks,
+} from "./forgotten-history";
+import {
   HISTORICAL_ERAS,
   eraForYear,
   resolveEventYear,
@@ -26,6 +32,17 @@ export type HistoryHub = {
   articleSlugs?: string[];
   /** Optional featured stories called out under the hub intro. */
   featuredArticleSlugs?: string[];
+  /** Unique hooks for curated list entries. Missing slugs fall back to the article text. */
+  articleHooks?: Record<string, string>;
+  /** Render the article list under historical-era headings. */
+  groupByEra?: boolean;
+  /**
+   * After the curated slugs, append newer full articles that pass quality checks,
+   * stopping at this total so the page cannot grow without a bound.
+   */
+  autoFillMax?: number;
+  /** Short cross-link rendered under the intro. */
+  seeAlso?: { slug: string; label: string };
 };
 
 const DECADE_COPY: Record<number, { title: string; description: string; intro: string }> = {
@@ -306,6 +323,10 @@ function allHubDefinitions(): HistoryHub[] {
       "Essential SeeStew disaster stories that often get skipped in survey courses — with named sources.",
     intro:
       "Not a ranked casualty list. These are well-documented disasters that still surprise many readers — each article ends with sources.",
+    seeAlso: {
+      slug: "forgotten-history",
+      label: "Forgotten History",
+    },
     articleSlugs: [
       "great-molasses-flood-1919",
       "johnstown-flood-1889",
@@ -317,6 +338,18 @@ function allHubDefinitions(): HistoryHub[] {
       "bath-school-disaster-1927",
       "lake-peigneur-1980",
     ],
+  });
+  defs.push({
+    slug: "forgotten-history",
+    kind: "list",
+    title: "Forgotten History: Untold Stories from American History",
+    description:
+      "Overlooked American court fights, scandals, campaigns, discoveries, and disasters, grouped by era, each with named sources.",
+    intro: FORGOTTEN_HISTORY_INTRO,
+    articleSlugs: FORGOTTEN_HISTORY_ENTRIES.map((entry) => entry.slug),
+    articleHooks: forgottenHistoryHooks(),
+    groupByEra: true,
+    autoFillMax: FORGOTTEN_HISTORY_MAX,
   });
 
   return defs;
@@ -359,12 +392,38 @@ export function getHistoryHub(slug: string): HistoryHub | undefined {
   return allHubDefinitions().find((h) => h.slug === slug);
 }
 
+function wordCount(text: string | undefined): number {
+  return (text || "").trim().split(/\s+/).filter(Boolean).length;
+}
+
+function withAutoFill(hub: HistoryHub, curated: Article[], articles: Article[]): Article[] {
+  const max = hub.autoFillMax ?? curated.length;
+  if (curated.length >= max) return curated.slice(0, max);
+  const have = new Set(curated.map((a) => a.slug));
+  const eventIds = new Set(
+    curated.map((a) => a.canonicalEventId).filter((id): id is string => Boolean(id))
+  );
+  const room = max - curated.length;
+  const extras = articles
+    .filter((a) => !have.has(a.slug))
+    .filter((a) => a.format !== "quick-read")
+    .filter((a) => (a.references?.length ?? 0) >= 3)
+    .filter((a) => Boolean(a.historicalEra) || a.eventYear != null)
+    .filter((a) => wordCount(a.content) >= 800)
+    .filter((a) => !a.canonicalEventId || !eventIds.has(a.canonicalEventId))
+    .sort((a, b) => (b.createdAt ?? "").localeCompare(a.createdAt ?? ""))
+    .slice(0, room);
+  return [...curated, ...extras];
+}
+
 export function getArticlesForHub(hub: HistoryHub, articles: Article[]): Article[] {
   if (hub.articleSlugs?.length) {
     const bySlug = new Map(articles.map((a) => [a.slug, a]));
-    return hub.articleSlugs
+    const curated = hub.articleSlugs
       .map((s) => bySlug.get(s))
       .filter((a): a is Article => a != null);
+    if (hub.autoFillMax == null) return curated;
+    return withAutoFill(hub, curated, articles);
   }
   if (hub.kind === "decade" && hub.decade != null) {
     return articles.filter((a) => {

@@ -58,8 +58,9 @@ FACTUAL ACCURACY (critical — this is a nonfiction history site):
 - Do not attribute the "breaking" of a story to a specific journalist or outlet unless it is a firmly established, verifiable fact.
 - When in doubt, leave it out. A shorter, accurate sentence is always better than a confident-sounding invented one.
 
-STYLE — write like a human historian, not an AI. Do NOT use these clichés:
-"stands as a (dark) chapter", "serves as a (chilling/stark/poignant/cautionary) reminder", "this article delves/explores into", "would forever alter/change the landscape", "left an indelible mark", "testament to", "in the annals of", "rich tapestry", "plays a pivotal role", "not only... but also...". Vary sentence structure; prefer plain, specific language.
+STYLE — write like a human historian, not an AI. Do NOT use these clichés or stock intensifiers:
+"stands as a (dark) chapter", "serves as a (chilling/stark/poignant/cautionary) reminder", "this article delves/explores into", "would forever alter/change the landscape", "left an indelible mark", "testament to", "in the annals of", "rich tapestry", "pivotal" (as in "pivotal moment" or "pivotal role"), "crucial" as filler ("played a crucial role", "crucial reminder"), "underscored the importance/need", "not just X; it was Y" when the contrast is vague, "not only... but also...".
+Do not use em dashes. Vary sentence structure. Prefer a named person, place, date, or document over an abstract judgment. Keep a word when it is concrete (a physical landscape, a necessary test, a specific military result).
 
 CITATIONS:
 - Use inline markers [1], [2], [3], etc. after factual claims in the body.
@@ -90,7 +91,7 @@ CITATIONS:
 - At least ${QR_MIN_CITATIONS} distinct citation markers in the body.
 - End with ## Sources listing every provided source in order.
 
-STYLE: plain, specific, human. Avoid AI clichés ("dark chapter", "stands as a reminder", "delves into").`;
+STYLE: plain, specific, human. No em dashes. Avoid AI clichés ("dark chapter", "stands as a reminder", "delves into", "testament to", "pivotal moment", "played a crucial role", "underscored the importance", "not just X; it was Y").`;
 
 function stripControlChars(s) {
   return s.replace(/[\x00-\x08\x0B\x0C\x0E-\x1F]/g, "");
