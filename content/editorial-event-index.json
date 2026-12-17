@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T20:01:03.998Z",
-  "publishedCount": 193,
-  "queueCount": 25,
+  "generatedAt": "2026-12-17T16:31:16.069Z",
+  "publishedCount": 194,
+  "queueCount": 22,
   "entries": [
     {
       "slug": "able-archer-83",
@@ -5233,6 +5233,31 @@
       "contentChars": 10638
     },
     {
+      "slug": "women-suffrage-movement",
+      "title": "The Women's Suffrage Movement: A Fight for Equality",
+      "excerpt": "Delve into the struggle for women's right to vote in the United States and its impact on society. (women's suffrage)",
+      "format": "full",
+      "source": "published",
+      "eventYear": 1920,
+      "publishedAt": "2026-12-16T19:58:58.458Z",
+      "parentArticleSlug": null,
+      "editorialAngle": null,
+      "canonicalEventId": "women-suffrage-movement::1920",
+      "titleEventKey": "women-suffrage-movement-fight-equality::1920",
+      "places": [
+        "new york"
+      ],
+      "namedHints": [
+        "women's",
+        "suffrage",
+        "movement",
+        "fight",
+        "equality"
+      ],
+      "opening": "The Fight for Women's Suffrage in the United States In the early 20th century, the struggle for women's suffrage reached a pivotal moment in the United States. After decades of activism, on June 4, 1919, Congress passed the 19th Amendment, granting women the right to vote.",
+      "contentChars": 16819
+    },
+    {
       "slug": "wounded-knee-1973",
       "title": "Wounded Knee 1973: The 71-Day Siege That Put Native Rights on National TV",
       "excerpt": "AIM activists seized a town; the FBI surrounded them; and two federal agents died in the standoff’s aftermath.",
@@ -5318,56 +5343,6 @@
       "contentChars": 10085
     },
     {
-      "slug": "lusitania-sinking-1915",
-      "title": "The Lusitania Sinking and the American Debate Over War",
-      "excerpt": "A German U-boat sank Lusitania in 1915 — killing Americans aboard and shifting U.S. opinion toward intervention.",
-      "format": "full",
-      "source": "queue-full",
-      "eventYear": 1915,
-      "publishedAt": null,
-      "parentArticleSlug": null,
-      "editorialAngle": "The May 7 attack, passenger and cargo controversies as documented, Wilson’s notes to Germany, and how the sinking shaped neutrality politics — without inventing munitions claims.",
-      "canonicalEventId": "lusitania-sinking::1915",
-      "titleEventKey": "lusitania-sinking-american-debate-war::1915",
-      "places": [],
-      "namedHints": [
-        "lusitania",
-        "sinking",
-        "american",
-        "debate",
-        "war"
-      ],
-      "opening": "A German U-boat sank Lusitania in 1915 — killing Americans aboard and shifting U.S. opinion toward intervention.",
-      "contentChars": 347
-    },
-    {
-      "slug": "hindenburg-disaster-1937",
-      "title": "The Hindenburg Disaster at Lakehurst: Live Radio and a Burning Airship",
-      "excerpt": "The German airship Hindenburg burst into flames docking in New Jersey — captured in newsreels and Herbert Morrison’s radio cry.",
-      "format": "full",
-      "source": "queue-full",
-      "eventYear": 1937,
-      "publishedAt": null,
-      "parentArticleSlug": null,
-      "editorialAngle": "The May 6, 1937 approach, what investigators documented about ignition theories, American dead and injured, and why the disaster ended passenger zeppelin travel.",
-      "canonicalEventId": "hindenburg-disaster::1937",
-      "titleEventKey": "hindenburg-disaster-lakehurst-live-radio-burning-airship::1937",
-      "places": [
-        "new jersey"
-      ],
-      "namedHints": [
-        "hindenburg",
-        "disaster",
-        "lakehurst",
-        "live",
-        "radio",
-        "burning",
-        "airship"
-      ],
-      "opening": "The German airship Hindenburg burst into flames docking in New Jersey — captured in newsreels and Herbert Morrison’s radio cry. The May 6, 1937 approach, what investigators documented about ignition theories, American dead and injured, and why the disaster ended passenger zeppelin travel.",
-      "contentChars": 363
-    },
-    {
       "slug": "executive-order-9981-1948",
       "title": "Executive Order 9981: Truman’s Order to Desegregate the Armed Forces",
       "excerpt": "In 1948 Truman ordered equality of treatment in the military — a landmark step that still took years to implement.",
@@ -5390,34 +5365,6 @@
       ],
       "opening": "In 1948 Truman ordered equality of treatment in the military — a landmark step that still took years to implement. A.",
       "contentChars": 323
-    },
-    {
-      "slug": "freedom-riders-1961",
-      "title": "The Freedom Rides: Testing Supreme Court Rulings on Interstate Buses",
-      "excerpt": "Interracial teams rode buses into the Deep South in 1961 — and met firebombs, beatings, and federal intervention.",
-      "format": "full",
-      "source": "queue-full",
-      "eventYear": 1961,
-      "publishedAt": null,
-      "parentArticleSlug": null,
-      "editorialAngle": "CORE’s plan after Boynton, the Anniston firebombing, Birmingham and Montgomery violence, RFK and the Interstate Commerce Commission order.",
-      "canonicalEventId": "freedom-riders::1961",
-      "titleEventKey": "freedom-rides-testing-supreme-court-rulings-interstate-buses::1961",
-      "places": [
-        "montgomery"
-      ],
-      "namedHints": [
-        "freedom",
-        "rides",
-        "testing",
-        "supreme",
-        "court",
-        "rulings",
-        "interstate",
-        "buses"
-      ],
-      "opening": "Interracial teams rode buses into the Deep South in 1961 — and met firebombs, beatings, and federal intervention. CORE’s plan after Boynton, the Anniston firebombing, Birmingham and Montgomery violence, RFK and the Interstate Commerce Commission order.",
-      "contentChars": 313
     },
     {
       "slug": "freedom-summer-1964",
@@ -5903,29 +5850,38 @@
       "contentChars": 251
     },
     {
-      "slug": "women-suffrage-movement",
-      "title": "The Women's Suffrage Movement: A Fight for Equality",
-      "excerpt": "Delve into the struggle for women's right to vote in the United States and its impact on society. (women's suffrage)",
+      "slug": "freedom-riders-1961",
+      "title": "The Freedom Rides: Testing Supreme Court Rulings on Interstate Buses",
+      "excerpt": "Interracial teams rode buses into the Deep South in 1961 — and met firebombs, beatings, and federal intervention. (Freedom Riders 1961)",
       "format": "full",
       "source": "published",
-      "eventYear": 1920,
-      "publishedAt": "2026-12-16T19:58:58.458Z",
+      "eventYear": 1961,
+      "publishedAt": "2026-12-17T16:28:55.474Z",
       "parentArticleSlug": null,
       "editorialAngle": null,
-      "canonicalEventId": "women-suffrage-movement::1920",
-      "titleEventKey": "women-suffrage-movement-fight-equality::1920",
+      "canonicalEventId": "freedom-riders::1961",
+      "titleEventKey": "freedom-rides-testing-supreme-court-rulings-interstate-buses::1961",
       "places": [
-        "new york"
+        "alabama",
+        "mississippi",
+        "virginia",
+        "washington",
+        "orleans",
+        "north carolina",
+        "tennessee"
       ],
       "namedHints": [
-        "women's",
-        "suffrage",
-        "movement",
-        "fight",
-        "equality"
+        "freedom",
+        "rides",
+        "testing",
+        "supreme",
+        "court",
+        "rulings",
+        "interstate",
+        "buses"
       ],
-      "opening": "The Fight for Women's Suffrage in the United States In the early 20th century, the struggle for women's suffrage reached a pivotal moment in the United States. After decades of activism, on June 4, 1919, Congress passed the 19th Amendment, granting women the right to vote.",
-      "contentChars": 16819
+      "opening": "The Freedom Rides of 1961: A Bold Challenge to Segregation In the spring of 1961, a group of courageous activists known as the Freedom Riders embarked on a mission to challenge segregation on interstate buses in the Deep South. Organized by the Congress of Racial Equality (CORE), these interracial teams sought to test the enforcement of Supreme Court rulings that declared segregation in interstate travel unconstitutional.",
+      "contentChars": 11039
     }
   ]
 }

@@ -282,6 +282,42 @@
       ],
       "heldAt": "2026-12-16T19:57:55.986Z",
       "status": "editorial_review"
+    },
+    {
+      "slug": "lusitania-sinking-1915",
+      "title": "The Lusitania Sinking and the American Debate Over War",
+      "format": "full",
+      "action": "hold_for_review",
+      "queueId": "lusitania-sinking-1915",
+      "blocks": [],
+      "holds": [
+        {
+          "reason": "missing_image",
+          "errors": [
+            "missing image.card"
+          ]
+        }
+      ],
+      "heldAt": "2026-12-17T16:24:18.971Z",
+      "status": "editorial_review"
+    },
+    {
+      "slug": "hindenburg-disaster-1937",
+      "title": "The Hindenburg Disaster at Lakehurst: Live Radio and a Burning Airship",
+      "format": "full",
+      "action": "hold_for_review",
+      "queueId": "hindenburg-disaster-1937",
+      "blocks": [],
+      "holds": [
+        {
+          "reason": "missing_image",
+          "errors": [
+            "missing image.card"
+          ]
+        }
+      ],
+      "heldAt": "2026-12-17T16:28:09.840Z",
+      "status": "editorial_review"
     }
   ]
 }

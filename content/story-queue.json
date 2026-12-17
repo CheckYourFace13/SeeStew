@@ -7140,11 +7140,24 @@
       "imageSearchTerms": [
         "Lusitania sinking 1915"
       ],
-      "status": "pending",
+      "status": "editorial_review",
       "publishedSlug": null,
       "publishedAt": null,
       "eventYear": 1915,
-      "historicalEra": "progressive-wwi"
+      "historicalEra": "progressive-wwi",
+      "editorialHold": {
+        "action": "hold_for_review",
+        "at": "2026-12-17T16:24:18.968Z",
+        "blocks": [],
+        "holds": [
+          {
+            "reason": "missing_image",
+            "errors": [
+              "missing image.card"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "hindenburg-disaster-1937",
@@ -7187,11 +7200,24 @@
       "imageSearchTerms": [
         "Hindenburg Lakehurst 1937"
       ],
-      "status": "pending",
+      "status": "editorial_review",
       "publishedSlug": null,
       "publishedAt": null,
       "eventYear": 1937,
-      "historicalEra": "twenties-depression"
+      "historicalEra": "twenties-depression",
+      "editorialHold": {
+        "action": "hold_for_review",
+        "at": "2026-12-17T16:28:09.837Z",
+        "blocks": [],
+        "holds": [
+          {
+            "reason": "missing_image",
+            "errors": [
+              "missing image.card"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "executive-order-9981-1948",
@@ -7329,11 +7355,12 @@
       "imageSearchTerms": [
         "Freedom Riders 1961"
       ],
-      "status": "pending",
-      "publishedSlug": null,
-      "publishedAt": null,
+      "status": "published",
+      "publishedSlug": "freedom-riders-1961",
+      "publishedAt": "2026-12-17T16:31:15.949Z",
       "eventYear": 1961,
-      "historicalEra": "postwar-cold-war"
+      "historicalEra": "postwar-cold-war",
+      "seasonalPick": true
     },
     {
       "id": "birmingham-church-bombing-1963",
