@@ -8310,9 +8310,10 @@
           "url": "https://www.ushistory.org/us/54.asp"
         }
       ],
-      "status": "pending",
-      "publishedSlug": null,
-      "publishedAt": null
+      "status": "published",
+      "publishedSlug": "moon-landing-1969",
+      "publishedAt": "2026-12-18T16:09:51.463Z",
+      "seasonalPick": false
     },
     {
       "id": "sacco-vanzetti-case",
